@@ -59,7 +59,7 @@ export const KIND_LABEL: Record<OrgKind, string> = {
   company: 'Company',
 };
 
-export const ORGS_CHECKED = '2026-10-05';
+export const ORGS_CHECKED = '2026-11-29';
 
 export const ORGS: Org[] = [
   {
@@ -72,10 +72,10 @@ export const ORGS: Org[] = [
     status: 'active',
     summary:
       'Funds rescues of North Korean refugees from China to safety in Southeast Asia, then supports them as they resettle. Also runs storytelling and campaigns.',
-    note: '1,400+ rescues so far, 17 in 2025. About $3,000 per rescue.',
+    note: '1,400+ rescues so far (1,404 listed on its rescue page; 17 in 2025). Gives $3,000 as an example rescue cost; actual costs vary by route.',
     help: [
-      { label: 'Donate to a rescue', url: 'https://libertyinnorthkorea.org/donate' },
-      { label: 'Start a fundraiser', url: 'https://libertyinnorthkorea.org' },
+      { label: 'Donate to LiNK', url: 'https://libertyinnorthkorea.org/donate' },
+      { label: 'Start a fundraiser', url: 'https://fundraise.libertyinnorthkorea.org/' },
     ],
     socials: {
       x: 'https://x.com/LibertyinNK',
@@ -93,9 +93,9 @@ export const ORGS: Org[] = [
     founded: 2016,
     status: 'active',
     summary:
-      'Collects used USB drives, loads them with films, Korean Wikipedia and news, and gets them into North Korea through partner groups.',
-    note: 'Still running in 2026: 140,000+ drives donated or pledged.',
-    help: [{ label: 'Mail your old USB drives', url: 'https://flashdrivesforfreedom.org' }],
+      'Collects used USB drives and SD cards (currently at its New York intake address only), loads them with films, Korean Wikipedia and news, and sends them into North Korea through partner groups.',
+    note: 'Active as of Oct 2026: HRF reports 140,259 drives donated or pledged (a combined donation and pledge count, not independently verified delivery).',
+    help: [{ label: 'Current mailing instructions', url: 'https://flashdrivesforfreedom.org/' }],
     socials: {
       x: 'https://x.com/hrf',
       instagram: 'https://www.instagram.com/hrf/',
@@ -111,7 +111,7 @@ export const ORGS: Org[] = [
     founded: 2014,
     status: 'at-risk',
     summary: 'Produces radio broadcasts and media aimed at listeners inside North Korea, much of it made by escapees.',
-    note: 'One of the few broadcasters left after Radio Free Asia’s Korean service closed in July 2025. Affected by 2025 US grant cuts.',
+    note: 'Still active in late 2026 after 2025 US grant cuts. RFA Korean halted in July 2025 and resumed reporting with limited self-financed shortwave in 2026 without federal transmitters.',
     help: [],
     socials: {
       instagram: 'https://www.instagram.com/uni__media',
@@ -193,7 +193,7 @@ export const ORGS: Org[] = [
     founded: 2001,
     status: 'active',
     summary: 'Research and advocacy. Its satellite imagery reports on individual prison camps (and The Hidden Gulag) are the standard reference.',
-    help: [{ label: 'Reports', url: 'https://www.hrnk.org/publications/hrnk-publications.php' }],
+    help: [{ label: 'Reports', url: 'https://www.hrnk.org/documentation/' }],
     socials: {
       x: 'https://x.com/committeehrnk',
       youtube: 'https://www.youtube.com/committeehrnk',
@@ -226,8 +226,8 @@ export const ORGS: Org[] = [
     based: 'Seoul',
     founded: 2006,
     status: 'active',
-    summary: 'Founded by escapees. Runs education programs and one-on-one tutoring for North Koreans in South Korea, plus advocacy.',
-    help: [{ label: 'Volunteer as a tutor', url: 'https://www.pscore.org' }],
+    summary: 'Founded by escapees. Runs education programs and 1:1 or small-group tutoring (in-person in Seoul or online) for North Korean defector youth, plus advocacy.',
+    help: [{ label: 'Volunteer or tutor', url: 'https://pscore.org/get-involved/join-us/' }],
     socials: {
       x: 'https://x.com/PSCORE911',
       instagram: 'https://www.instagram.com/pscorekorea/',
@@ -245,9 +245,10 @@ export const ORGS: Org[] = [
     founded: 2013,
     status: 'active',
     summary:
-      'Matches North Korean escapees with volunteer English tutors and public speaking coaches. Refugees pick their own tutors. 600+ refugees and 1,200+ volunteers so far.',
+      'Provides free, individualized English public-speaking mentorship for North Korean refugees and runs a Keynote Speakers Network of 30+ refugee speakers.',
+    note: 'Speech mentor intake paused as of Nov 2026 (reopens before each speech contest); general volunteer form open.',
     help: [
-      { label: 'Volunteer to tutor', url: 'https://lovefsi.org' },
+      { label: 'Get involved / request a speaker', url: 'https://lovefsi.org/get-involved/' },
       { label: 'Donate', url: 'https://donate.lovefsi.com/' },
     ],
     socials: {
@@ -279,29 +280,27 @@ export const ORGS: Org[] = [
     name: 'Durihana',
     url: 'https://www.durihana.com',
     category: 'rescue',
-    based: 'Seoul',
+    based: 'Cheonan, South Korea',
     founded: 1999,
     status: 'unclear',
-    summary: 'Christian group that has helped North Koreans escape through China and runs a school for young escapees in Seoul.',
+    summary: 'Christian group that has helped North Koreans escape through China and runs a school for young escapees.',
     lang: 'Korean',
     help: [],
     socials: {
       x: 'https://x.com/durihanamission',
       instagram: 'https://www.instagram.com/durihana1999/',
-      youtube: 'https://www.youtube.com/@tvdurihana478',
       facebook: 'https://www.facebook.com/durihana.ac',
     },
   },
   {
     id: 'nauh',
     name: 'NAUH (Now, Action & Unity for Human Rights)',
-    url: 'https://www.nauh.or.kr',
+    url: 'https://nauh.or.kr/eng/',
     category: 'rescue',
     based: 'Seoul',
     founded: 2010,
-    status: 'unclear',
-    summary: 'Escapee-led group founded by Ji Seong-ho. Rescue support, information work and advocacy.',
-    lang: 'Korean',
+    status: 'active',
+    summary: 'Escapee-led group founded by Ji Seong-ho. Rescue support, resettlement programs, information work and advocacy.',
     help: [],
   },
   {
@@ -441,7 +440,7 @@ export const ORGS: Org[] = [
     status: 'active',
     summary:
       'Security researcher who has tracked North Korean hackers since 2016. Keeps an open list of every heist attributed to Lazarus and its sister units, and exposes North Korean IT workers hired by crypto projects.',
-    note: '295+ incidents and $6.9 billion+ in stolen crypto logged, from 2016 to the $350M Bitget theft in September 2026.',
+    note: '296 incidents and $13.6 billion+ in stolen crypto logged, from 2016 through the $6.36 billion Binance hack in October 2026.',
     help: [{ label: 'The Lazarus heist list', url: 'https://github.com/tayvano/lazarus-bluenoroff-research' }],
     noSite: true,
   },

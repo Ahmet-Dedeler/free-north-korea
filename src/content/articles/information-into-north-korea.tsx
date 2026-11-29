@@ -10,7 +10,7 @@ const article: Article = {
   description:
     'USB drives, SD cards, radio and balloons: how foreign media reaches North Koreans, what changed after the 2025 funding cuts, and how to support it.',
   teaser: 'USB drives, SD cards, shortwave radio and balloons. What still works after the 2025 cuts, and how to support it.',
-  updated: '2026-10-05',
+  updated: '2026-11-29',
   minutes: 6,
   body: () => (
     <>
@@ -33,17 +33,21 @@ const article: Article = {
         anyone. Watching a normal evening in Seoul kind of does that by itself.
       </p>
       <p>
-        <OrgLink id="flash-drives-for-freedom">Flash Drives for Freedom</OrgLink> (Human Rights Foundation) collects donated drives and
-        says over 140,000 have been donated or pledged. It's still active in 2026 (a lot of people assume it stopped).
+        <OrgLink id="flash-drives-for-freedom">Flash Drives for Freedom</OrgLink> (Human Rights Foundation) currently receives mail-in USB
+        drives and SD cards at its New York address only (check its site for current instructions) and reports 140,259 drives donated or
+        pledged as of October 2026. That counter combines donations and pledges and is not an independent measure of verified delivery
+        inside North Korea.
       </p>
 
       <h2 id="radio">Radio</h2>
       <p>
         Official radios are fixed to state channels, but modified or smuggled ones pick up shortwave and medium-wave broadcasts at night.
-        And this is the channel that got cut the most in 2025: Radio Free Asia's Korean service shut down on July 17, 2025 after its US
-        grants were terminated, Voice of America was gutted, and South Korea's new government ended its own broadcasts and border
-        loudspeakers in June 2025. So independent broadcasters like{' '}
-        <OrgLink id="unification-media-group">Unification Media Group</OrgLink> are now a much bigger share of what's left.
+        This is the channel that got cut the hardest in 2025: Radio Free Asia's Korean service shut down on July 17, 2025 after its US
+        grants were terminated, Voice of America went dark for months after March 2025 cuts, and South Korea's government ended its own
+        broadcasts and border loudspeakers in June 2025. In 2026, RFA resumed Korean digital reporting and limited self-financed shortwave
+        broadcasts without USAGM's federal transmitters, and VOA Korean partially resumed shortwave programming with reduced staffing.
+        Independent broadcasters like <OrgLink id="unification-media-group">Unification Media Group</OrgLink> remain a vital part of what
+        reaches listeners inside the country.
       </p>
 
       <h2 id="balloons">Balloons</h2>
@@ -99,7 +103,7 @@ const article: Article = {
   faq: [
     {
       q: 'Is Flash Drives for Freedom still active?',
-      a: 'Yes. The Human Rights Foundation project was still collecting drives in 2026 and reports more than 140,000 drives donated or pledged.',
+      a: 'Yes. As of October 2026, the Human Rights Foundation project accepts donated drives at its New York address only (check its site for current instructions) and reports 140,259 drives donated or pledged (a combined donation and pledge figure, not independently verified delivery).',
     },
     {
       q: 'What happens to North Koreans caught with foreign media?',
@@ -107,11 +111,14 @@ const article: Article = {
     },
     {
       q: 'Did radio broadcasts into North Korea stop?',
-      a: 'Many did. Radio Free Asia’s Korean service shut down in July 2025 after US funding was cut, and South Korea ended its government broadcasts and border loudspeakers in June 2025. Some independent broadcasters continue.',
+      a: 'Major services were cut sharply in 2025: Radio Free Asia’s Korean service shut down in July 2025 after US grants ended, VOA went dark for months, and South Korea ended its government broadcasts and border loudspeakers in June 2025. In 2026, RFA resumed Korean reporting and limited self-financed shortwave without federal USAGM transmitters, VOA partially resumed Korean shortwave, and independent groups like Unification Media Group continue.',
     },
   ],
   sources: [
-    { label: 'Flash Drives for Freedom', url: 'https://flashdrivesforfreedom.org/' },
+    { label: 'Flash Drives for Freedom (current intake instructions)', url: 'https://flashdrivesforfreedom.org/' },
+    { label: 'Reuters (Jan 16, 2026): Radio Free Asia to resume Korean broadcasts', url: 'https://www.reuters.com/world/asia-pacific/radio-free-asia-resume-korean-broadcasts-reach-north-2026-01-16/' },
+    { label: 'RFA (Sept 29, 2026): limited self-financed shortwave without USAGM transmitters', url: 'https://www.rfa.org/english/about/releases/2026/09/29/rfa-builds-on-major-milestone/' },
+    { label: 'NK TechLab (Oct 29, 2026): VOA resumes Korean shortwave schedule', url: 'https://www.nktechlab.org/2026/10/29/voa-begins-24-7-broadcasting-to-north-korea/' },
     { label: "HRW: North Korea's window on the world is at risk of closing", url: 'https://www.hrw.org/news/2025/07/21/north-koreas-window-on-the-world-is-at-risk-of-closing' },
     { label: 'Human Rights Watch: "lost decade" (UN report, Sept 2025)', url: 'https://www.hrw.org/news/2025/09/16/north-korea-lost-decade-of-rights-abuses' },
     { label: 'Wikipedia: Law on Rejecting Reactionary Ideology and Culture', url: 'https://en.wikipedia.org/wiki/Law_on_Rejecting_Reactionary_Ideology_and_Culture' },

@@ -11,7 +11,7 @@ const article: Article = {
   description:
     'The realistic ways North Korea could become free: information, an elite split, reform, collapse or outside pressure. What seems to move things in 2026, and what you can do.',
   teaser: 'Five ways the regime could end or open up, roughly how likely each one is, and which ones normal people can actually push on.',
-  updated: '2026-10-05',
+  updated: '2026-11-29',
   minutes: 8,
   body: () => (
     <>
@@ -98,7 +98,7 @@ const article: Article = {
       </p>
       <Stats
         items={[
-          { icon: Bitcoin, value: '$1.5B', label: 'stolen from Bybit by North Korean hackers', note: 'Feb 2025', tone: 'danger' },
+          { icon: Bitcoin, value: '$6.3B', label: 'stolen from Binance by North Korean hackers', note: 'Oct 2026, FBI (after $1.5B Bybit, 2025)', tone: 'danger' },
           { icon: Undo2, value: '500-600', label: 'escapees China sent back in one sweep', note: 'Oct 2023, estimate', tone: 'danger' },
           { icon: Radiation, value: '~60', label: 'nuclear warheads', note: 'SIPRI, Jan 2026' },
         ]}
@@ -121,10 +121,10 @@ const article: Article = {
 
       <h2>So what can one person do?</h2>
       <p>
-        More than you'd think, honestly, because the stuff that works here is cheap and badly underfunded. In 2025 the US cut Radio Free
-        Asia's Korean service (it shut down in July 2025) and froze grants to North Korea human rights groups, and South Korea stopped its
-        own broadcasts and asked activists to stop sending balloons. So the pipeline into the country is weaker right now than it's been
-        in years.
+        More than you'd think, honestly, because the stuff that works here is cheap and badly underfunded. In 2025 the US cut funding for
+        Radio Free Asia's Korean service (it shut down in July 2025 before resuming reporting and limited self-financed shortwave in 2026
+        without USAGM transmitters) and froze grants to North Korea human rights groups, and South Korea stopped its own broadcasts and
+        asked activists to stop sending balloons. So the pipeline into the country is weaker right now than it's been in years.
       </p>
       <HelpMenu base="/learn/how-to-help-north-koreans" />
       <p>
@@ -152,7 +152,7 @@ const article: Article = {
     },
     {
       q: 'How can an ordinary person help free North Korea?',
-      a: 'Fund refugee rescues (about $3,000 each through Liberty in North Korea), donate USB drives or money for sending information into the country, support documentation groups that record abuses, and ask your government to fund broadcasting into North Korea and press China to stop forced repatriation.',
+      a: 'Support refugee rescues (Liberty in North Korea cites about $3,000 as an example rescue cost, though costs vary by route), donate USB drives or money for sending information into the country, support documentation groups that record abuses, and ask your government to fund broadcasting into North Korea and press China to stop forced repatriation.',
     },
     {
       q: 'Does North Korea still want reunification with South Korea?',
@@ -163,7 +163,9 @@ const article: Article = {
     { label: 'SIPRI Yearbook 2026, World nuclear forces', url: 'https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now' },
     { label: 'Human Rights Watch: North Korea "lost decade" (UN report, Sept 2025)', url: 'https://www.hrw.org/news/2025/09/16/north-korea-lost-decade-of-rights-abuses' },
     { label: "HRW: North Korea's window on the world is at risk of closing (2025)", url: 'https://www.hrw.org/news/2025/07/21/north-koreas-window-on-the-world-is-at-risk-of-closing' },
+    { label: 'NBC News / Reuters: FBI says North Korea was behind $6.3 billion Binance hack (Oct 2026)', url: 'https://www.nbcnews.com/business/business-news/fbi-says-north-korea-was-6-billion-binance-crypto-hack-rcna606758' },
     { label: 'FBI: North Korea responsible for $1.5 billion Bybit hack (Feb 2025)', url: 'https://www.ic3.gov/PSA/2025/PSA250226' },
+    { label: 'RFA (Sept 29, 2026): limited self-financed shortwave without USAGM transmitters', url: 'https://www.rfa.org/english/about/releases/2026/09/29/rfa-builds-on-major-milestone/' },
     { label: "NBC News: 600 North Koreans deported from China have 'vanished' (TJWG, Dec 2023)", url: 'https://www.nbcnews.com/news/world/north-koreans-deported-china-vanished-rcna128280' },
     { label: 'Wikipedia: Law on Rejecting Reactionary Ideology and Culture (2020)', url: 'https://en.wikipedia.org/wiki/Law_on_Rejecting_Reactionary_Ideology_and_Culture' },
     { label: 'Wikipedia: Fall of the Berlin Wall', url: 'https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall' },

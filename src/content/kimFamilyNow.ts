@@ -14,8 +14,8 @@ export const KIM_FAMILY_NOW: Record<string, NowLine> = {
     source: { name: 'The Japan Times (NIS briefing)', url: 'https://japantimes.co.jp/news/2026/09/30/asia-pacific/north-korea-leader-obese-seoul-spy' },
   },
   'kim-ju-ae': {
-    text: 'Named successor, South Korea’s NIS said in Feb 2026.',
-    source: { name: 'BBC News', url: 'https://www.bbc.com/news/articles/cn0e1g7kwglo' },
+    text: 'Name confirmed as Kim Ju Ae by South Korea’s NIS in Oct 2026; assessed as designated successor.',
+    source: { name: 'UPI (NIS parliamentary audit)', url: 'https://www.upi.com/Top_News/World-News/2026/10/29/national-intelligence-service-north-korea-kim-jong-un-kim-ju-ae/4281793318693/' },
   },
   'kim-yo-jong': {
     text: 'Heads the party’s General Affairs Department since Feb 2026. Politburo alternate.',

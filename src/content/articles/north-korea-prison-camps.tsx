@@ -12,7 +12,7 @@ const article: Article = {
   description:
     "North Korea's political prison camps (kwanliso) held an estimated 80,000-120,000 people (UN, 2014). The known camps on a map, how people end up there, and who documents them.",
   teaser: 'The kwanliso system: where the camps are, why whole families end up inside, and what satellite imagery and survivors show.',
-  updated: '2026-10-05',
+  updated: '2026-11-29',
   minutes: 7,
   body: () => (
     <>
@@ -126,7 +126,7 @@ const article: Article = {
   ],
   sources: [
     { label: 'UN Commission of Inquiry on human rights in the DPRK (2014)', url: 'https://www.ohchr.org/en/hr-bodies/hrc/co-idprk/commission-inquiry-on-h-rin-dprk' },
-    { label: 'HRNK: The Hidden Gulag and camp imagery reports', url: 'https://www.hrnk.org/publications/hrnk-publications.php' },
+    { label: 'HRNK: The Hidden Gulag and camp imagery reports', url: 'https://www.hrnk.org/documentation/' },
     { label: 'Human Rights Watch: "lost decade" (2025)', url: 'https://www.hrw.org/news/2025/09/16/north-korea-lost-decade-of-rights-abuses' },
     { label: 'UPI: TJWG on changes in camps under Kim Jong Un (2026)', url: 'https://www.upi.com/Top_News/World-News/2026/07/09/north-korean-human-rights-group/9241783643366/' },
   ],

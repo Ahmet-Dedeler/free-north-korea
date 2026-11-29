@@ -45,6 +45,8 @@ const EN_KEPT = [
   'GitHub',
   'NKDB',
   'TJWG',
+  'PSCORE',
+  'FSI',
   'TNKR',
   'LiNK',
   'USB',

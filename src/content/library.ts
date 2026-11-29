@@ -364,7 +364,7 @@ export const SHELVES: { id: ShelfId; title: string; intro: string; items: Item[]
         title: 'The Hidden Gulag (2nd ed.)',
         by: 'David Hawk, HRNK',
         year: 2012,
-        url: 'https://www.hrnk.org/publications/hrnk-publications.php',
+        url: 'https://www.hrnk.org/documentation/',
         note: 'Camp by camp, with satellite imagery and testimony.',
       },
       {
@@ -385,7 +385,7 @@ export const SHELVES: { id: ShelfId; title: string; intro: string; items: Item[]
         title: 'Parallel Gulag: North Korea’s "An-jeon-bu" Police Detention Facilities',
         by: 'David Hawk & Amanda Mortwedt Oh, HRNK',
         year: 2017,
-        url: 'https://www.hrnk.org/publications/hrnk-publications.php',
+        url: 'https://www.hrnk.org/documentation/',
         note: 'Satellite imagery and defector testimony mapping the ordinary police holding centres and labour training camps across the country.',
       },
       {

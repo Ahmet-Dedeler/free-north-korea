@@ -29,9 +29,9 @@ export const ACT_GROUPS: {
   },
   {
     steps: [
-      { href: 'https://lovefsi.org', ext: true, org: 'fsi' },
+      { href: 'https://pscore.org/get-involved/join-us/', ext: true, org: 'pscore' },
       { href: '/organizations', icon: 'coins' },
-      { href: 'https://libertyinnorthkorea.org', ext: true, org: 'liberty-in-north-korea' },
+      { href: 'https://fundraise.libertyinnorthkorea.org/', ext: true, org: 'liberty-in-north-korea' },
     ],
   },
 ];
@@ -60,7 +60,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
   en: {
     metaTitle: 'How to Help North Korea: Things You Can Do Today',
     metaDescription:
-      'Practical ways to help North Koreans, sorted by how much time you have: mail USB drives, fund a $3,000 rescue, tutor escapees online, contact lawmakers, contribute code.',
+      'Practical ways to help North Koreans, sorted by how much time you have: mail USB drives, support refugee rescues, tutor defector youth, contact lawmakers, contribute code.',
     eyebrow: 'Take action',
     h1: 'What you can do, sorted by how much time you have',
     lede: 'North Korea feels too big to touch. But the useful work is cheap, specific and badly underfunded right now, so small help actually moves things. Pick one and do it today.',
@@ -70,8 +70,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: 'Small, but real.',
         steps: [
           {
-            title: 'Give to a rescue',
-            text: 'Each rescue from China to safety costs about $3,000. $25 is a real share of one.',
+            title: 'Support refugee rescues',
+            text: 'Liberty in North Korea gives $3,000 as an example rescue cost from China to safety, noting costs vary by route. General donations support its rescue and resettlement work.',
             cta: 'Liberty in North Korea',
           },
           {
@@ -92,12 +92,12 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         steps: [
           {
             title: 'Mail old USB drives or microSD cards',
-            text: 'Flash Drives for Freedom wipes them, loads films, Wikipedia and news, and gets them into North Korea. Still running in 2026.',
+            text: 'Flash Drives for Freedom (HRF) accepts drives at its New York address, wipes and loads them, and works with partner groups to send them in. Check current instructions on its site.',
             cta: 'Flash Drives for Freedom',
           },
           {
             title: 'Write to your representatives',
-            text: 'Ask them to restore funding for Korean-language broadcasting (Radio Free Asia’s Korean service shut down in 2025), support human rights groups that lost grants, and press China to stop forcibly returning escapees.',
+            text: 'Ask them to restore funding for Korean-language broadcasting (RFA Korean halted in July 2025 and resumed reporting with limited self-financed shortwave in 2026 without federal transmitters), support groups that lost grants, and press China to stop forced returns.',
             cta: 'Background to cite',
           },
           {
@@ -112,9 +112,9 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: 'The highest-impact thing most people can do is consistent, boring help.',
         steps: [
           {
-            title: 'Tutor an escapee in English',
-            text: 'Freedom Speakers International (formerly TNKR) matches volunteers with North Koreans in South Korea. Refugees pick their tutors.',
-            cta: 'Freedom Speakers International',
+            title: 'Tutor defector youth with PSCORE',
+            text: 'PSCORE offers flexible 1:1 and small-group tutoring in Seoul or online for North Korean defector students. (FSI’s speech mentor intake is paused as of Nov 2026.)',
+            cta: 'PSCORE',
           },
           {
             title: 'Give monthly to a group that lost funding',
@@ -123,8 +123,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           },
           {
             title: 'Run a fundraiser',
-            text: 'A school club or a birthday fundraiser can cover a full rescue. LiNK has kits for this.',
-            cta: 'LiNK',
+            text: 'A school club or birthday campaign can raise funds directly on LiNK’s fundraising platform. LiNK cites $3,000 as an example rescue cost, though costs vary by route.',
+            cta: 'Fundraise with LiNK',
           },
         ],
       },
@@ -147,7 +147,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
       },
       {
         who: 'Students',
-        what: 'Start a LiNK chapter, write a paper with escapee interviews, or run a screening of Beyond Utopia.',
+        what: 'Start a LiNK team, use already-published escapee testimony in research, host an organization-run speaker event (such as through FSI), or screen Beyond Utopia.',
       },
       {
         who: 'Lawyers & policy people',
@@ -175,7 +175,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
   ko: {
     metaTitle: '북한을 자유롭게 하도록 돕는 방법: 오늘 할 수 있는 일',
     metaDescription:
-      '북한 사람을 돕는 구체적인 방법을, 가진 시간별로 나눴습니다. USB 보내기, $3,000 구출 후원, 온라인으로 탈북민에게 영어 가르치기, 의원에게 연락하기, 코드 기여.',
+      '북한 사람을 돕는 구체적인 방법을, 가진 시간별로 나눴습니다. USB 보내기, 탈북민 구출 후원, 탈북 청소년 학습 지도, 의원에게 연락하기, 코드 기여.',
     eyebrow: '행동',
     h1: '할 수 있는 일, 가진 시간별로',
     lede: '북한은 손대기에는 너무 크게 느껴집니다. 하지만 쓸모 있는 일은 지금 비용이 적고, 내용이 구체적이며, 자금이 심하게 부족합니다. 그래서 작은 도움이 실제로 일을 움직입니다. 하나를 골라 오늘 해 주세요.',
@@ -185,8 +185,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: '작지만, 진짜입니다.',
         steps: [
           {
-            title: '구출에 후원하기',
-            text: '중국에서 안전한 곳까지의 구출 한 건은 약 $3,000입니다. $25는 그 한 건의 실제 몫입니다.',
+            title: '탈북민 구출 후원하기',
+            text: 'Liberty in North Korea는 중국에서 안전한 곳까지의 구출 예시 비용으로 3,000달러를 제시하며, 실제 비용은 경로에 따라 다릅니다. 일반 기부는 구출과 정착 활동 전반을 돕습니다.',
             cta: 'Liberty in North Korea',
           },
           {
@@ -207,12 +207,12 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         steps: [
           {
             title: '쓰던 USB나 microSD 카드 보내기',
-            text: 'Flash Drives for Freedom이 내용을 지우고, 영화와 위키백과와 뉴스를 담아 북한으로 들여보냅니다. 2026년에도 운영 중입니다.',
+            text: 'Flash Drives for Freedom(HRF)은 현재 뉴욕 주소로만 드라이브를 받아 초기화한 뒤 콘텐츠를 담아 협력 단체와 북한으로 보냅니다. 최신 접수 안내를 사이트에서 확인해 주세요.',
             cta: 'Flash Drives for Freedom',
           },
           {
             title: '의원에게 편지 쓰기',
-            text: '한국어 방송 예산을 복원하고 (자유아시아방송 한국어 서비스는 2025년에 문을 닫았습니다), 지원금을 잃은 인권 단체를 지원하고, 중국이 탈북민을 강제송환하지 않도록 압박해 달라고 요청해 주세요.',
+            text: '한국어 대북 방송 예산 복원(자유아시아방송 한국어 서비스는 2025년 7월 중단된 뒤 2026년 연방 송신기 없이 자체 재원으로 제한적인 단파 방송과 보도를 재개했습니다), 지원금을 잃은 인권 단체 지원, 중국의 강제송환 중단 압박을 요청해 주세요.',
             cta: '인용할 배경',
           },
           {
@@ -227,9 +227,9 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: '대부분 사람이 할 수 있는 일 가운데, 효과가 가장 큰 것은 꾸준하고 지루한 도움입니다.',
         steps: [
           {
-            title: '탈북민에게 영어 가르치기',
-            text: 'Freedom Speakers International(옛 TNKR)이 자원봉사자와 한국에 있는 북한 사람을 연결합니다. 난민이 튜터를 고릅니다.',
-            cta: 'Freedom Speakers International',
+            title: 'PSCORE에서 탈북 청소년 학습 지도하기',
+            text: 'PSCORE는 탈북 학생을 대상으로 서울 대면 또는 온라인 일대일·소그룹 학습 지도를 운영합니다(FSI 스피치 멘토 접수는 2026년 11월 기준 일시 중단 상태입니다).',
+            cta: 'PSCORE',
           },
           {
             title: '자금을 잃은 단체에 매달 후원하기',
@@ -238,8 +238,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           },
           {
             title: '모금하기',
-            text: '학교 동아리나 생일 모금으로 구출 한 건 전체를 댈 수 있습니다. LiNK에는 이를 위한 키트가 있습니다.',
-            cta: 'LiNK',
+            text: '학교 동아리나 생일 모금은 LiNK 공식 모금 플랫폼에서 바로 열 수 있습니다. LiNK는 예시 구출 비용으로 3,000달러를 제시하며 실제 비용은 경로에 따라 다릅니다.',
+            cta: 'LiNK에서 모금하기',
           },
         ],
       },
@@ -265,7 +265,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
       },
       {
         who: '학생',
-        what: 'LiNK 지부를 만들거나, 탈북민을 인터뷰한 논문을 쓰거나, Beyond Utopia 상영회를 열어 주세요.',
+        what: 'LiNK 팀을 만들거나, 이미 공개된 탈북민 증언을 연구에 활용하거나, 단체 주관 연사 행사(예: FSI)를 열거나, Beyond Utopia 상영회를 열어 주세요.',
       },
       {
         who: '법률가와 정책을 다루는 사람',
@@ -293,7 +293,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
   ja: {
     metaTitle: '北朝鮮を自由にする手助け：今日できること',
     metaDescription:
-      '北朝鮮の人を助ける具体的な方法を、使える時間で分けました。USBを送る、$3,000の救出を支える、オンラインで脱北者に英語を教える、議員に連絡する、コードを書く。',
+      '北朝鮮の人を助ける具体的な方法を、使える時間で分けました。USBを送る、難民救出を支える、脱北した若者の学習支援、議員に連絡する、コードを書く。',
     eyebrow: '行動',
     h1: 'できること。使える時間で分けています',
     lede: '北朝鮮は、触れられないほど大きく感じます。でも、役に立つ仕事は今、費用が少なく、中身が具体的で、資金がひどく足りていません。だから小さな助けが実際に物事を動かします。一つ選んで、今日やってください。',
@@ -303,8 +303,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: '小さいけれど、本物です。',
         steps: [
           {
-            title: '救出に寄付する',
-            text: '中国から安全な場所までの救出1件は、約$3,000です。$25は、その1件の本物の分担です。',
+            title: '難民の救出を支える',
+            text: 'Liberty in North Koreaは中国から安全な場所への救出費用の例として3,000ドルを挙げていますが、実際の費用はルートにより異なります。一般寄付は救出と定住支援全体を支えます。',
             cta: 'Liberty in North Korea',
           },
           {
@@ -325,12 +325,12 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         steps: [
           {
             title: '使わなくなったUSBやmicroSDカードを送る',
-            text: 'Flash Drives for Freedomが中身を消去し、映画、ウィキペディア、ニュースを入れて、北朝鮮に届けます。2026年も続いています。',
+            text: 'Flash Drives for Freedom（HRF）は現在ニューヨークの受付先でのみ受け付け、初期化してコンテンツを入れ、協力団体と北朝鮮へ送っています。最新の郵送案内をサイトで確認してください。',
             cta: 'Flash Drives for Freedom',
           },
           {
             title: '議員に手紙を書く',
-            text: '韓国語放送の予算を戻すこと（自由アジア放送の韓国語サービスは2025年に閉鎖しました）、助成金を失った人権団体を支えること、中国が脱北者を強制送還しないよう圧力をかけることを、頼んでください。',
+            text: '朝鮮語放送の予算回復（自由アジア放送の朝鮮語サービスは2025年7月に停止し、2026年に連邦送信機なしで自己資金による限定的な短波放送と報道を再開しました）、助成金を失った人権団体の支援、中国への強制送還停止の圧力を頼んでください。',
             cta: '引用できる背景',
           },
           {
@@ -345,9 +345,9 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: 'ほとんどの人にとって効果が一番大きいのは、続いていて退屈な助けです。',
         steps: [
           {
-            title: '脱北者に英語を教える',
-            text: 'Freedom Speakers International（旧TNKR）は、ボランティアと韓国にいる北朝鮮の人を結びつけます。難民が自分のチューターを選びます。',
-            cta: 'Freedom Speakers International',
+            title: 'PSCOREで脱北した若者の学習を支える',
+            text: 'PSCOREは脱北者の学生向けに、ソウルでの対面またはオンラインでの柔軟な1対1・少人数チューターを提供しています（FSIのスピーチメンター募集は2026年11月時点で一時停止中です）。',
+            cta: 'PSCORE',
           },
           {
             title: '資金を失った団体に毎月寄付する',
@@ -356,8 +356,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           },
           {
             title: '募金をする',
-            text: '学校のクラブか、誕生日の募金で、救出1件をまかなえます。LiNKには、そのためのキットがあります。',
-            cta: 'LiNK',
+            text: '学校のクラブや誕生日の募金は、LiNKの公式募金プラットフォームで直接始められます。LiNKは救出費用の例として3,000ドルを挙げていますが、費用はルートにより異なります。',
+            cta: 'LiNKで募金する',
           },
         ],
       },
@@ -383,7 +383,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
       },
       {
         who: '学生',
-        what: 'LiNKの支部を作るか、脱北者への聞き取りで論文を書くか、Beyond Utopiaの上映会をしてください。',
+        what: 'LiNKのチームを作るか、公開済みの脱北者証言を研究に使うか、団体主催の講演イベント（FSIなど）を開くか、Beyond Utopiaの上映会をしてください。',
       },
       {
         who: '法律と政策の人',
@@ -411,7 +411,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
   zh: {
     metaTitle: '怎样帮忙让朝鲜获得自由：今天能做的事',
     metaDescription:
-      '帮助朝鲜人的具体做法，按你有多少时间来分：寄U盘、资助一次$3,000的营救、在线辅导脱北者、联系议员、贡献代码。',
+      '帮助朝鲜人的具体做法，按你有多少时间来分：寄U盘、支持难民营救、辅导脱北青少年、联系议员、贡献代码。',
     eyebrow: '行动',
     h1: '你能做的事，按你有多少时间来排',
     lede: '朝鲜大得好像碰不到。但有用的工作现在花钱少、内容具体，而且资金严重不足，所以一点小帮助确实能起作用。挑一件，今天就做。',
@@ -421,8 +421,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: '小，但是实在。',
         steps: [
           {
-            title: '资助一次营救',
-            text: '从中国到安全地带，一次营救大约$3,000。$25是其中实实在在的一份。',
+            title: '支持难民营救',
+            text: 'Liberty in North Korea 以3,000美元作为从中国到安全地带的单次营救成本示例，并说明实际费用因路线而异。一般捐款用于支持其营救和安置工作。',
             cta: 'Liberty in North Korea',
           },
           {
@@ -443,12 +443,12 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         steps: [
           {
             title: '寄出旧U盘或microSD卡',
-            text: 'Flash Drives for Freedom 会清空它们，装上电影、维基百科和新闻，再送进朝鲜。2026年仍在做。',
+            text: 'Flash Drives for Freedom（HRF）目前仅在纽约地址接收存储设备，清空并装入内容后由合作团体送进朝鲜。请在官网查看最新邮寄说明。',
             cta: 'Flash Drives for Freedom',
           },
           {
             title: '给议员写信',
-            text: '请他们恢复韩语广播的经费（自由亚洲电台的韩语节目已于2025年停播），支持失去拨款的人权机构，并敦促中国停止强制遣返脱北者。',
+            text: '请他们恢复韩语广播的经费（自由亚洲电台韩语部于2025年7月停播后，2026年在没有联邦发射台的条件下以自筹资金恢复了报道和有限的短波广播），支持失去拨款的人权机构，并敦促中国停止强制遣返。',
             cta: '可引用的背景',
           },
           {
@@ -463,9 +463,9 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         intro: '对大多数人来说，作用最大的是持续的、乏味的帮助。',
         steps: [
           {
-            title: '给一名脱北者辅导英语',
-            text: 'Freedom Speakers International（原TNKR）把志愿者和在韩国的朝鲜人配对。难民自己选导师。',
-            cta: 'Freedom Speakers International',
+            title: '通过 PSCORE 辅导脱北青少年',
+            text: 'PSCORE 为脱北学生提供首尔面授或在线的灵活一对一和小组辅导（FSI 的演讲导师报名截至2026年11月暂停）。',
+            cta: 'PSCORE',
           },
           {
             title: '按月捐给失去资金的机构',
@@ -474,8 +474,8 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           },
           {
             title: '办一场募捐',
-            text: '学校社团或生日募捐，就可以凑够一次完整的营救。LiNK 有为此准备的套件。',
-            cta: 'LiNK',
+            text: '学校社团或生日募捐可以直接在 LiNK 的筹款平台上发起。LiNK 以3,000美元作为单次营救费用示例，实际费用因路线而异。',
+            cta: '在 LiNK 发起筹款',
           },
         ],
       },
@@ -498,7 +498,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
       },
       {
         who: '学生',
-        what: '成立一个 LiNK 分部，写一篇有脱北者访谈的论文，或者办一场 Beyond Utopia 放映。',
+        what: '组建一个 LiNK 团队，在研究中使用已公开发表的脱北者证词，举办由机构组织的讲者活动（如通过 FSI），或者办一场 Beyond Utopia 放映。',
       },
       {
         who: '律师和政策方面的人',

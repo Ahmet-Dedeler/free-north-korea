@@ -10,21 +10,22 @@ const article: Article = {
   h1: 'How North Koreans escape',
   description:
     'How people escape North Korea in 2026: crossing into China, the 3,000-mile route through Southeast Asia, broker costs, forced repatriation, and arrival in South Korea.',
-  teaser: 'The river crossing, hiding in China, the 3,000-mile route to Southeast Asia, and why only 224 people made it in 2025.',
-  updated: '2026-10-05',
+  teaser: 'The river crossing, hiding in China, the 3,000-mile route to Southeast Asia, and why only 223 people made it in 2025 and 63 in the first half of 2026.',
+  updated: '2026-11-29',
   minutes: 6,
   body: () => (
     <>
       <p className="lede">
-        In 2025, 224 North Koreans reached South Korea. Before the pandemic it was over 1,000 a year, and in 2009 it was nearly 3,000. So
-        did people stop wanting to leave? Probably not. The border and China both got a lot harder to get through.
+        In 2025, 223 North Koreans reached South Korea, and only 63 arrived in the first half of 2026 (down about 34% from the first half
+        of 2025). Before the pandemic it was over 1,000 a year, and in 2009 it was nearly 3,000. So did people stop wanting to leave?
+        Probably not. The border and China both got a lot harder to get through.
       </p>
 
       <Stats
         items={[
-          { icon: TrendingDown, value: '224', label: 'arrived in South Korea in 2025', note: 'Unification Ministry', tone: 'danger' },
-          { icon: UserRound, value: '198', label: 'of them were women', note: '2025' },
-          { icon: Users, value: '34,538', label: 'arrivals in total', note: 'by end of 2025' },
+          { icon: TrendingDown, value: '223', label: 'arrived in South Korea in 2025 (63 in H1 2026)', note: 'Unification Ministry', tone: 'danger' },
+          { icon: UserRound, value: '198', label: 'of the 2025 arrivals were women (59 of 63 in H1 2026)', note: 'Unification Ministry' },
+          { icon: Users, value: '34,600', label: 'arrivals in total', note: 'through June 2026' },
         ]}
       />
 
@@ -45,9 +46,9 @@ const article: Article = {
 
       <h2 id="china">Step 2: hiding in China</h2>
       <p>
-        China treats North Koreans as illegal economic migrants, not refugees, and sends them back. Women (198 of the 224 in 2025) are
-        often trafficked into forced marriages or the sex trade, and many live in China for years without papers. Facial recognition, ID
-        checks on buses and trains and phone tracking make just moving around really hard now.
+        China treats North Koreans as illegal economic migrants, not refugees, and sends them back. Women (198 of the 223 in 2025, and 59
+        of the 63 in the first half of 2026) are often trafficked into forced marriages or the sex trade, and many live in China for years
+        without papers. Facial recognition, ID checks on buses and trains and phone tracking make just moving around really hard now.
       </p>
       <p>
         If they're caught, they're sent back (<Link href="/learn/china-forced-repatriation-north-koreans">why China does this</Link>). In October 2023 China sent back an estimated 500-600 people in one operation. Back home
@@ -60,7 +61,8 @@ const article: Article = {
         The usual route runs about 3,000 miles south through China into Southeast Asia, often Laos and then Thailand, where escapees can
         turn themselves in and eventually get sent to South Korea (Mongolia used to be another option). It takes weeks: safe houses,
         buses, jungle crossings at night. This is the part that rescue groups like{' '}
-        <OrgLink id="liberty-in-north-korea">Liberty in North Korea</OrgLink> pay for, about $3,000 per person.
+        <OrgLink id="liberty-in-north-korea">Liberty in North Korea</OrgLink> fund; LiNK gives about $3,000 as an example rescue cost,
+        noting that actual costs vary by route.
       </p>
 
       <h2 id="south-korea">Step 4: South Korea</h2>
@@ -81,8 +83,8 @@ const article: Article = {
       <Tldr
         items={[
           'Almost everyone crosses a river into China, hides, then travels ~3,000 miles to Southeast Asia and on to South Korea.',
-          'Only 224 made it in 2025, down from ~3,000 in 2009, because the border and China’s surveillance got so much harder.',
-          'About $3,000 funds one rescue. Getting caught in China means being sent back.',
+          'Only 223 made it in 2025 and 63 in the first half of 2026, down from ~3,000 in 2009, because the border and China’s surveillance got so much harder.',
+          'LiNK cites about $3,000 as an example rescue cost (costs vary by route). Getting caught in China means being sent back.',
         ]}
       />
     </>
@@ -90,7 +92,7 @@ const article: Article = {
   faq: [
     {
       q: 'How many North Koreans escape each year?',
-      a: 'In 2025, 224 North Koreans reached South Korea, according to the Unification Ministry. That is far below the pre-pandemic level of about 1,000 a year and the 2009 peak of 2,914.',
+      a: 'In 2025, 223 North Koreans reached South Korea, followed by 63 in the first half of 2026, according to the Unification Ministry. That is far below the pre-pandemic level of about 1,000 a year and the 2009 peak of 2,914.',
     },
     {
       q: 'Why does China send North Korean refugees back?',
@@ -102,7 +104,8 @@ const article: Article = {
     },
   ],
   sources: [
-    { label: 'UPI: defector arrivals fell to 224 in 2025', url: 'https://www.upi.com/Top_News/World-News/2026/01/20/nkorea-defectors-entering-fell-to-244-in-2025-down-from-previous-year/9381768962888/' },
+    { label: 'Ministry of Unification: Policy on North Korean Defectors statistics', url: 'https://unikorea.go.kr/web/eng_unikorea/contents/statistics_defectors' },
+    { label: 'Yonhap (Aug 6, 2026): 63 N. Korean defectors arrive in S. Korea in 1st half of 2026', url: 'https://en.yna.co.kr/view/AEN20260806007400315' },
     { label: 'Wikipedia: North Korean defectors (yearly arrivals)', url: 'https://en.wikipedia.org/wiki/North_Korean_defectors' },
     { label: "NBC News: 600 North Koreans deported from China have 'vanished' (TJWG, Dec 2023)", url: 'https://www.nbcnews.com/news/world/north-koreans-deported-china-vanished-rcna128280' },
     { label: 'Liberty in North Korea: refugee rescues', url: 'https://libertyinnorthkorea.org/refugee-rescues' },

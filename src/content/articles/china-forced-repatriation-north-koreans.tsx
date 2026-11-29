@@ -11,7 +11,7 @@ const article: Article = {
   description:
     'China has forcibly returned at least 1,076 North Koreans since 2020, including 500 to 600 in one night in October 2023. Why it does it, what happens to people sent back, and what would stop it.',
   teaser: 'At least 1,076 people sent back since 2020: why China returns North Koreans, and what waits for them at home.',
-  updated: '2026-10-11',
+  updated: '2026-11-29',
   minutes: 7,
   body: () => (
     <>
@@ -89,6 +89,7 @@ const article: Article = {
           { date: '2024', title: 'Workers and families', text: '108 overseas workers in January, 60 people from Jilin and Liaoning in April.' },
           { date: '2024–25', title: 'Trafficked women', text: '212 trafficked women held in Kunming and other Chinese cities (2024), and 20 of 22 women held in Inner Mongolia, are sent back.' },
           { date: 'Oct 2025', title: 'At least 1,076', text: 'Human Rights Watch counts at least 406 returns since 2024 and 1,076 since 2020.', tone: 'danger' },
+          { date: 'Oct 2026', title: 'Fate still unknown', text: 'Three years after the Oct 2023 mass returns, UN independent experts warn that the whereabouts and treatment of many returnees remain unknown.', tone: 'warn' },
         ]}
       />
 
@@ -125,8 +126,8 @@ const article: Article = {
       <BorderMap />
       <p>
         On the Chinese side, cameras, facial recognition and paid informants make it hard to move or hide. On the North Korean side, the new
-        fences and shoot-on-sight orders stay in place. In 2009, 2,914 North Koreans reached South Korea. In 2021 it was 63, and in 2025 it
-        was 224. The full route is in <Link href="/learn/how-north-koreans-escape">how North Koreans escape</Link>.
+        fences and shoot-on-sight orders stay in place. In 2009, 2,914 North Koreans reached South Korea. In 2021 it was 63, in 2025 it
+        was 223, and in the first half of 2026 it fell to 63. The full route is in <Link href="/learn/how-north-koreans-escape">how North Koreans escape</Link>.
       </p>
 
       <h2 id="stop-it">What would stop it</h2>
@@ -167,6 +168,7 @@ const article: Article = {
     },
   ],
   sources: [
+    { label: 'UN News (Oct 21, 2026): Fate unknown of many returned to DPR Korea from China', url: 'https://news.un.org/en/story/2026/10/1168645' },
     { label: 'Human Rights Watch: China: No Letup in Forced Returns to North Korea (Oct 2025)', url: 'https://www.hrw.org/news/2025/10/15/china-no-letup-in-forced-returns-to-north-korea' },
     { label: 'Human Rights Watch: China Forcibly Returns 60 Refugees to North Korea (May 2024)', url: 'https://www.hrw.org/news/2024/05/08/china-forcibly-returns-60-refugees-north-korea' },
     { label: 'Human Rights Watch: North Korea: Sealing China Border Worsens Crisis (Mar 2024)', url: 'https://www.hrw.org/news/2024/03/07/north-korea-sealing-china-border-worsens-crisis' },

@@ -305,7 +305,7 @@ export default function MilitaryPage({ lang }: { lang: Lang }) {
             <b>{t.values.stolen}</b>
             <span>
               {t.cyber.stolenBefore}
-              <span lang="en">Bybit</span>
+              <span lang="en">Binance</span>
               {t.cyber.stolenAfter}
             </span>
           </div>

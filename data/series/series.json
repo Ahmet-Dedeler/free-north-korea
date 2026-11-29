@@ -1,11 +1,11 @@
 {
  "_doc": "Built by scripts/build-series.ts. Do not edit by hand; hand-checked numbers go in data/series/curated/.",
- "built": "2026-11-23",
+ "built": "2026-11-29",
  "sources": {
   "owid": "2026-11-02",
-  "dailynk": "2026-11-23",
-  "government": "2026-11-23",
-  "local": "2026-11-23"
+  "dailynk": "2026-11-29",
+  "government": "2026-11-29",
+  "local": "2026-11-29"
  },
  "series": [
   {
@@ -8651,7 +8651,7 @@
      ],
      [
       2026,
-      0.6788
+      0.6679
      ]
     ]
    },
@@ -8660,8 +8660,8 @@
     "url": "https://lpdaac.usgs.gov/products/mod13q1v061/",
     "license": "NASA open data"
    },
-   "fetched": "2026-10-12",
-   "updated": "2026-09-14",
+   "fetched": "2026-11-29",
+   "updated": "2026-10-16",
    "note": "Mean NDVI from May to September over cropland (MODIS land cover of 2020, croplands and cropland mosaic), from 16-day MODIS composites with snow and cloud removed. Low years match reported droughts and floods: the springs of 2001, 2012, 2014 and 2015, the summers of 2007 and 2020. Greenness is not harvest."
   },
   {
@@ -8714,6 +8714,14 @@
      [
       "2026-09-14",
       0.6742
+     ],
+     [
+      "2026-09-30",
+      0.5697
+     ],
+     [
+      "2026-10-16",
+      0.4422
      ]
     ],
     "ten-year-average": [
@@ -8760,6 +8768,14 @@
      [
       "2026-09-14",
       0.675
+     ],
+     [
+      "2026-09-30",
+      0.5423
+     ],
+     [
+      "2026-10-16",
+      0.4127
      ]
     ]
    },
@@ -8768,9 +8784,9 @@
     "url": "https://lpdaac.usgs.gov/products/mod13q1v061/",
     "license": "NASA open data"
    },
-   "fetched": "2026-10-12",
-   "updated": "2026-09-14",
-   "note": "Mean NDVI over cropland, every 16 days from April. The average is 2016-2025, the same 16 days of each year. The latest composite starts 2026-09-14."
+   "fetched": "2026-11-29",
+   "updated": "2026-10-16",
+   "note": "Mean NDVI over cropland, every 16 days from April. The average is 2016-2025, the same 16 days of each year. The latest composite starts 2026-10-16."
   },
   {
    "id": "defector-arrivals",
@@ -8971,7 +8987,7 @@
      ],
      [
       2025,
-      26
+      25
      ]
     ]
    },
@@ -8980,14 +8996,14 @@
     "url": "https://www.data.go.kr/data/15106185/fileData.do",
     "license": "KOGL Type 1 (public)"
    },
-   "fetched": "2026-11-23",
+   "fetched": "2026-11-29",
    "updated": "2026-09-30",
    "note": "Counted when people reach South Korea, which can be years after they left North Korea. 2002 onward; earlier years are only published as multi-year totals.",
    "pointSources": [
     {
      "t": 2025,
-     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260120/224-n-korean-defectors-enter-s-korea-in-2025",
-     "note": "Unification Ministry figures reported 2026-01-20: 224 people, cumulative 34,538. One outlet (SPN 서울평양뉴스) reported 223 with 25 men; the year-end official file will settle it."
+     "url": "https://unikorea.go.kr/web/eng_unikorea/contents/statistics_defectors",
+     "note": "Ministry of Unification statistics table (checked 2026-11-29): 223 people in 2025 (25 men, 198 women), cumulative 34,537. Preliminary Jan 2026 press reports had 224. First half of 2026: 63 arrivals (4 men, 59 women), cumulative 34,600."
     }
    ]
   },
@@ -21701,7 +21717,7 @@
     "url": "https://fts.unocha.org/countries/115/summary/2025",
     "license": "CC BY 4.0"
    },
-   "fetched": "2026-11-23",
+   "fetched": "2026-11-29",
    "note": "Money reported to the UN as received for humanitarian work in North Korea, by the year it was meant for. 2026 is the year so far."
   },
   {
@@ -24057,7 +24073,7 @@
     "url": "https://github.com/nagix/nk-missile-tests",
     "license": "MIT"
    },
-   "fetched": "2026-11-23",
+   "fetched": "2026-11-29",
    "updated": "2026-10-29",
    "note": "Each missile counts once, so a salvo of four is four. Medium range includes intermediate-range and hypersonic glide missiles; \"other\" is submarine-launched missiles, satellite launches and unknown types. 2026 runs to 2026-10-29."
   },
@@ -28585,7 +28601,7 @@
     "name": "Daily NK market price survey",
     "url": "https://www.dailynk.com/english/category/market-indicators/"
    },
-   "fetched": "2026-11-23",
+   "fetched": "2026-11-29",
    "note": "Prices before the November 2009 currency reform were in old won; we divided them by 100 so the line is continuous.",
    "id": "rice-price",
    "title": "Market price of rice",
@@ -33347,7 +33363,7 @@
     "name": "Daily NK market price survey",
     "url": "https://www.dailynk.com/english/category/market-indicators/"
    },
-   "fetched": "2026-11-23",
+   "fetched": "2026-11-29",
    "note": "Prices before the November 2009 currency reform were in old won; we divided them by 100 so the line is continuous.",
    "id": "won-per-dollar",
    "title": "Market exchange rate: North Korean won per US dollar",

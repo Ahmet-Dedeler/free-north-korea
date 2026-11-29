@@ -192,25 +192,25 @@ const ESCAPE_TEXT: Record<Lang, [string, string][]> = {
   en: [
     ['Cross the river', 'Tumen or Yalu into China, usually with a broker who pays off guards.'],
     ['Hide in China', 'No legal status. Caught means sent back: ~500-600 in one operation in Oct 2023.'],
-    ['~3,000 miles south', 'Safe houses, buses and jungle crossings into Laos and Thailand. ~$3,000 per rescue.'],
+    ['~3,000 miles south', 'Safe houses, buses and jungle crossings into Laos and Thailand. LiNK cites ~$3,000 as an example rescue cost (varies by route).'],
     ['South Korea', 'Questioning, then about three months at Hanawon before starting over.'],
   ],
   ko: [
     ['강을 건넌다', '두만강이나 압록강을 건너 중국으로. 보통 경비대에 돈을 쥐여주는 브로커를 통한다.'],
     ['중국에서 숨어 지낸다', '법적 신분이 없다. 잡히면 강제송환 (2023년 10월 한 번에 약 500~600명).'],
-    ['남쪽으로 약 4,800km', '은신처, 버스, 정글을 거쳐 라오스와 태국으로. 구출 1건에 약 3,000달러.'],
+    ['남쪽으로 약 4,800km', '은신처, 버스, 정글을 거쳐 라오스와 태국으로. LiNK는 예시 구출 비용으로 약 3,000달러를 제시한다(경로에 따라 다름).'],
     ['한국', '합동신문을 받고 하나원에서 약 3개월을 보낸 뒤 새로 시작한다.'],
   ],
   ja: [
     ['川を渡る', '豆満江か鴨緑江を渡って中国へ。たいていは警備兵に賄賂を渡すブローカーを使う。'],
     ['中国で隠れて暮らす', '法的な身分がない。捕まれば送還（2023年10月には一度に推定500〜600人）。'],
-    ['南へ約4,800km', '隠れ家、バス、ジャングルを抜けてラオスとタイへ。救出1件あたり約3,000ドル。'],
+    ['南へ約4,800km', '隠れ家、バス、ジャングルを抜けてラオスとタイへ。LiNKは救出費用の例として約3,000ドルを挙げている（ルートにより異なる）。'],
     ['韓国', '取り調べのあと、ハナ院で約3か月過ごしてから新しい生活を始める。'],
   ],
   zh: [
     ['过河', '渡过图们江或鸭绿江进入中国，通常要靠向边防兵行贿的中间人。'],
     ['藏身中国', '没有合法身份。被抓就会被遣返：2023年10月一次就送回约500到600人。'],
-    ['南下约4,800公里', '经过安全屋、长途汽车和丛林，进入老挝和泰国。每救一人约3,000美元。'],
+    ['南下约4,800公里', '经过安全屋、长途汽车和丛林，进入老挝和泰国。LiNK给出的示例营救费用约3,000美元（因路线而异）。'],
     ['韩国', '先接受审查，再在统一院（Hanawon）住约三个月，然后开始新生活。'],
   ],
 };
@@ -281,8 +281,8 @@ const ARRIVALS: [number, number | null, number | null, number][] = [
   [2021, 23, 40, 63],
   [2022, 32, 35, 67],
   [2023, 164, 32, 196],
-  [2024, null, null, 236],
-  [2025, 198, 26, 224],
+  [2024, 210, 26, 236],
+  [2025, 198, 25, 223],
 ];
 
 const ARRIVALS_TEXT: Record<Lang, { people: (n: string) => string; women: string; men: string; covid: string; caption: string }> = {
@@ -291,28 +291,28 @@ const ARRIVALS_TEXT: Record<Lang, { people: (n: string) => string; women: string
     women: 'Women',
     men: 'Men',
     covid: 'Border sealed for COVID, 2020',
-    caption: 'North Koreans arriving in South Korea per year. 34,538 in total by the end of 2025.',
+    caption: 'North Koreans arriving in South Korea per year. 34,537 in total by the end of 2025 (plus 63 in the first half of 2026: 34,600 total).',
   },
   ko: {
     people: (n) => `${n}명`,
     women: '여성',
     men: '남성',
     covid: '2020년 코로나로 국경 봉쇄',
-    caption: '연도별 탈북민 한국 입국 인원. 2025년 말까지 누적 34,538명.',
+    caption: '연도별 탈북민 한국 입국 인원. 2025년 말까지 누적 34,537명(2026년 상반기 63명 포함 누적 34,600명).',
   },
   ja: {
     people: (n) => `${n}人`,
     women: '女性',
     men: '男性',
     covid: '2020年 コロナで国境封鎖',
-    caption: '韓国に到着した脱北者の年別人数。2025年末までの累計は34,538人。',
+    caption: '韓国に到着した脱北者の年別人数。2025年末までの累計は34,537人（2026年上半期の63人を含め累計34,600人）。',
   },
   zh: {
     people: (n) => `${n}人`,
     women: '女性',
     men: '男性',
     covid: '2020年因新冠封锁边境',
-    caption: '每年抵达韩国的朝鲜人数。截至2025年底累计34,538人。',
+    caption: '每年抵达韩国的朝鲜人数。截至2025年底累计34,537人（加上2026年上半年的63人，累计34,600人）。',
   },
 };
 
@@ -379,23 +379,23 @@ const CHANNELS: { icon: LucideIcon; tone: 'ok' | 'warn' | 'danger'; anchor: stri
 ];
 const CHANNEL_TEXT: Record<Lang, [string, string, string][]> = {
   en: [
-    ['USB drives & microSD', 'Main channel', 'Copied hand to hand and played on cheap "notel" players. 140,000+ drives donated or pledged to Flash Drives for Freedom.'],
-    ['Radio', 'Hit hardest in 2025', 'RFA Korean shut down July 2025, VOA gutted, South Korea ended its broadcasts in June 2025.'],
+    ['USB drives & microSD', 'Main channel', 'Copied hand to hand and played on cheap "notel" players. HRF reports 140,259 drives donated or pledged to Flash Drives for Freedom (Oct 2026).'],
+    ['Radio', 'Cut sharply in 2025', 'RFA Korean halted July 2025 and resumed reporting with limited self-financed shortwave in 2026 without federal transmitters; VOA was sharply cut before partial resumption; South Korea ended its broadcasts in June 2025.'],
     ['Balloons', 'Mostly paused', 'South Korea began enforcing a launch ban in 2025. The most visible method, probably not the most effective.'],
   ],
   ko: [
-    ['USB와 마이크로SD', '주요 통로', '손에서 손으로 복사되고 값싼 "노텔"로 재생된다. Flash Drives for Freedom에 기부·약정된 USB만 14만 개 이상.'],
-    ['라디오', '2025년 가장 큰 타격', 'RFA 한국어 방송은 2025년 7월 중단, VOA는 대폭 축소, 한국 정부도 2025년 6월 대북 방송을 중단했다.'],
+    ['USB와 마이크로SD', '주요 통로', '손에서 손으로 복사되고 값싼 "노텔"로 재생된다. HRF는 Flash Drives for Freedom에 기부·약정된 드라이브를 140,259개로 집계한다(2026년 10월 기준).'],
+    ['라디오', '2025년 큰 타격', 'RFA 한국어 서비스는 2025년 7월 중단 후 2026년 연방 송신기 없이 자체 재원으로 제한적인 단파 방송과 보도를 재개했고, VOA도 대폭 축소 뒤 부분 재개했다. 한국 정부는 2025년 6월 대북 방송을 중단했다.'],
     ['풍선', '대부분 중단', '2025년 한국 정부가 살포 금지를 집행하기 시작했다. 가장 눈에 띄는 방법이지만 아마 가장 효과적인 방법은 아니다.'],
   ],
   ja: [
-    ['USBとmicroSD', '主なルート', '手から手へコピーされ、安い「ノーテル」で再生される。Flash Drives for Freedomへの寄付・寄付予定は14万本以上。'],
-    ['ラジオ', '2025年に最も打撃', 'RFA朝鮮語放送は2025年7月に停止、VOAは大幅縮小、韓国政府も2025年6月に対北放送をやめた。'],
+    ['USBとmicroSD', '主なルート', '手から手へコピーされ、安い「ノーテル」で再生される。HRFはFlash Drives for Freedomへの寄付・寄付予定を140,259本と報告している（2026年10月時点）。'],
+    ['ラジオ', '2025年に大きな打撃', 'RFA朝鮮語サービスは2025年7月に停止後、2026年に連邦送信機なしで自己資金による限定的な短波放送と報道を再開し、VOAも大幅縮小後に部分再開した。韓国政府は2025年6月に対北放送をやめた。'],
     ['風船', 'ほぼ停止', '韓国政府が2025年に打ち上げ禁止の取り締まりを始めた。いちばん目立つ方法だが、たぶん一番効果的な方法ではない。'],
   ],
   zh: [
-    ['U盘和microSD卡', '主要渠道', '在人与人之间手手相传地拷贝，用便宜的“Notel”播放器播放。捐给或承诺捐给 Flash Drives for Freedom 的U盘超过14万个。'],
-    ['广播', '2025年受打击最重', '自由亚洲电台韩语节目2025年7月停播，美国之音被大幅削减，韩国政府也在2025年6月停止了对朝广播。'],
+    ['U盘和microSD卡', '主要渠道', '在人与人之间手手相传地拷贝，用便宜的“Notel”播放器播放。HRF报告捐给或承诺捐给 Flash Drives for Freedom 的存储设备为140,259个（截至2026年10月）。'],
+    ['广播', '2025年受重创', '自由亚洲电台韩语部2025年7月停播后，于2026年在没有联邦发射台的条件下自筹资金恢复报道和有限短波广播；美国之音大幅削减后部分恢复；韩国政府于2025年6月停止对朝广播。'],
     ['气球', '基本停止', '韩国政府2025年开始执行放飞禁令。这是最显眼的方法，但很可能不是最有效的。'],
   ],
 };
@@ -433,30 +433,30 @@ const HELP: { icon: LucideIcon; anchor: string }[] = [
 ];
 const HELP_TEXT: Record<Lang, [string, string][]> = {
   en: [
-    ['Fund a rescue', '~$3,000 per person'],
+    ['Support rescues', 'LiNK cites ~$3,000 (varies)'],
     ['Send information in', 'Mail an old USB drive'],
-    ['Help escapees', 'An hour a week of tutoring'],
+    ['Help escapees', 'Tutoring and resettlement'],
     ['Keep the evidence', 'Fund documentation groups'],
     ['Use your voice', 'Call your representatives'],
   ],
   ko: [
-    ['구출 비용 후원', '1명당 약 3,000달러'],
-    ['정보 보내기', '안 쓰는 USB 한 개 우편으로'],
-    ['탈북민 돕기', '일주일에 한 시간 튜터링'],
+    ['구출 후원', 'LiNK 예시 약 3,000달러(변동)'],
+    ['정보 보내기', '안 쓰는 USB 우편으로'],
+    ['탈북민 돕기', '학습 지도와 정착 지원'],
     ['증거 남기기', '기록 단체 후원'],
     ['목소리 내기', '지역 의원에게 연락'],
   ],
   ja: [
-    ['救出を支援する', '1人あたり約3,000ドル'],
+    ['救出を支える', 'LiNKの例は約3,000ドル（変動）'],
     ['情報を送る', '使わないUSBを郵送'],
-    ['脱北者を助ける', '週1時間のチューター'],
+    ['脱北者を助ける', '学習支援と定住サポート'],
     ['証拠を残す', '記録団体を支援'],
     ['声を上げる', '議員に連絡する'],
   ],
   zh: [
-    ['资助营救', '每人约3,000美元'],
+    ['支持营救', 'LiNK示例约3,000美元（因路线异）'],
     ['把信息送进去', '寄出一个旧U盘'],
-    ['帮助脱北者', '每周一小时辅导'],
+    ['帮助脱北者', '辅导与安置支持'],
     ['保存证据', '资助记录机构'],
     ['发出声音', '联系你的议员'],
   ],

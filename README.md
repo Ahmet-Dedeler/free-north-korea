@@ -30,7 +30,7 @@ be freed" gave you close to nothing. So this puts it all in one place, open sour
 
 | | | | | |
 |:-:|:-:|:-:|:-:|:-:|
-| **179** counties mapped | **24** political prison camps & prisons | **358** missile tests since 1984 | **28** open datasets | **159** sources watched weekly |
+| **179** counties mapped | **24** political prison camps & prisons | **375** missile tests since 1984 | **28** open datasets | **158** sources watched weekly |
 
 ## What's inside
 

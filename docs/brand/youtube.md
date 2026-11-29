@@ -51,9 +51,9 @@ overlap it.
 
 They come from our own data, and the script reads them fresh every time:
 
-- **360 missile launches since 1984**: the missile dataset (`public/data/test.en.json`).
+- **375 missile launches since 1984**: the missile dataset (`public/data/test.en.json`).
 - **17 sites watched from space**: the Sentinel-2 manifest (`data/sentinel.json`).
-- **369 Sentinel-2 images**: the same manifest, every image of every site.
+- **378 Sentinel-2 images**: the same manifest, every image of every site.
 
 The X banner (`docs/brand/x.md`) carries the same three numbers, so the two accounts say the same
 thing. `scripts/brand/shared.mjs` holds the reading, so the two banners cannot disagree.

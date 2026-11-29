@@ -10,7 +10,7 @@ const article: Article = {
   description:
     'Four civilian drone flights over Kaesong and the Pyongsan uranium mill, a whistleblower, military intelligence money, and a court that rejected the "benefiting the enemy" charge. What happened, and what it says about who is allowed to act.',
   teaser: 'Four drone flights into North Korea, prison camps and Starlink dreams, intelligence money, and a treason-style charge a court threw out.',
-  updated: '2026-10-18',
+  updated: '2026-11-29',
   minutes: 9,
   body: () => (
     <>
@@ -126,7 +126,8 @@ const article: Article = {
           { date: 'Jan 10, 2026', title: 'North Korea publishes the wreck', text: 'Flight logs, photos, threats. Seoul denies any military flight.', tone: 'danger' },
           { date: 'Jan 16, 2026', title: 'The wastewater story', text: 'Oh tells Channel A he flew alone to check uranium pollution. The whistleblower report lands the same month.', tone: 'warn' },
           { date: 'Feb 2, 2026', title: 'MBC airs the chat logs', text: 'The prison camp quote and the Pyongyang boasts become public.' },
-          { date: 'Sep 16, 2026', title: 'Verdict', text: 'Aviation Safety Act: guilty, suspended sentences. General Benefiting of the Enemy: not guilty.', tone: 'ok' },
+          { date: 'Sep 16, 2026', title: 'First-instance verdict', text: 'Aviation Safety Act: guilty, suspended sentences. General Benefiting of the Enemy: not guilty.', tone: 'ok' },
+          { date: 'Nov 11, 2026', title: 'Appeal opens', text: 'The Seoul High Court holds the first appellate hearing after the September ruling was appealed.', tone: 'warn' },
         ]}
       />
       <p>
@@ -137,8 +138,9 @@ const article: Article = {
         months and the other two 6 months each, all suspended for 2 years. On the enemy-benefiting charge it said not proven: it was
         never established that the drone even carried an SD card, North Korea's published photos show none, so the court would not
         assume that useful military information (routes, altitudes, flight profiles) had leaked, and giving the North a propaganda
-        pretext does not by itself prove harm to South Korea's military interests. One of the three judges would have convicted on
-        that charge too. Oh, who had been held, walked out that day.
+        pretext does not by itself prove harm to South Korea's military interests. One of the three judges dissented on that acquittal.
+        Oh, who had been held, walked out that day. The case moved to the Seoul High Court on appeal, with the first appellate hearing
+        held on November 11, 2026.
       </p>
       <Stats
         items={[
@@ -205,10 +207,11 @@ const article: Article = {
         unreported drone across the MDL, seems fair enough to me.
       </p>
       <p>
-        But look at the whole picture and it is hard to feel good about it. In 2025 the US cut Radio Free Asia's Korean service and
-        South Korea's government ended its own broadcasts and leaned on balloon activists to stop. The loud, official channels into
-        North Korea mostly went quiet. And in that same period, probably the most technically serious civilian attempt anyone has
-        made to document the camps and break the information blockade was being run by three graduates out of a university startup
+        But look at the whole picture and it is hard to feel good about it. In 2025 the US cut funding for Radio Free Asia's Korean
+        service (it shut down in July 2025 before resuming reduced reporting and limited self-financed shortwave in 2026 without federal
+        transmitters) and South Korea's government ended its own broadcasts and leaned on balloon activists to stop. The loud, official
+        channels into North Korea mostly went quiet. And in that same period, probably the most technically serious civilian attempt anyone
+        has made to document the camps and break the information blockade was being run by three graduates out of a university startup
         room, partly with intelligence money nobody would own up to. The state funded them in secret, then charged them with helping
         the enemy, then lost that charge in court. That is not a strategy. That is a government that does not know what it thinks.
       </p>
@@ -243,7 +246,7 @@ const article: Article = {
         items={[
           'Four civilian drone flights over Kaesong and the Pyongsan uranium mill (Sep 2025 to Jan 2026) were the work of three Sejong University graduates at Estel Engineering, one of whom openly wanted to film the prison camps and push outside information in.',
           'A PhD specialist they asked for help, plus 21 months of group chat logs, blew up their "curiosity" cover story; intelligence officers had quietly funded them with about 13 million won through two news sites.',
-          'In September 2026 the court gave suspended sentences for flying an unreported drone, and acquitted them of benefiting the enemy. Starlink would not work in North Korea today (geofence, power, surveillance, locked phones), but switching it on is a policy choice, and preparing that choice is overdue.',
+          'In September 2026 the court gave suspended sentences for flying an unreported drone and acquitted them of benefiting the enemy; the Seoul High Court appeal opened on November 11, 2026. Starlink would not work in North Korea today (geofence, power, surveillance, locked phones), but switching it on is a policy choice, and preparing that choice is overdue.',
         ]}
       />
     </>
@@ -255,7 +258,7 @@ const article: Article = {
     },
     {
       q: 'What were they convicted of?',
-      a: 'On September 16, 2026 the Seoul Central District Court convicted all three under the Aviation Safety Act for flying an unreported drone over the military demarcation line (Oh Jong-taek 8 months, Jang Han-yong and Kim Chung-shin 6 months each, all suspended for 2 years). It acquitted them of General Benefiting of the Enemy, finding it unproven that the drone carried an SD card or that useful military information reached North Korea.',
+      a: 'On September 16, 2026 the Seoul Central District Court convicted all three under the Aviation Safety Act for flying an unreported drone over the military demarcation line (Oh Jong-taek 8 months, Jang Han-yong and Kim Chung-shin 6 months each, all suspended for 2 years). It acquitted them of General Benefiting of the Enemy, finding it unproven that the drone carried an SD card or that useful military information reached North Korea. The Seoul High Court opened the appellate trial on November 11, 2026.',
     },
     {
       q: 'Did they want to free North Korea?',
@@ -275,6 +278,7 @@ const article: Article = {
     { label: 'Yonhap (Jan 10, 2026): North Korea publishes the downed drone and flight log; Seoul denies a military flight', url: 'https://www.yna.co.kr/view/AKR20260110027151504' },
     { label: 'News1 (Sep 16, 2026): verdict, suspended sentences, benefiting-the-enemy acquittal and the court reasoning', url: 'https://www.news1.kr/society/court-prosecution/6292388' },
     { label: 'SBS News (Sep 16, 2026): acquittal reasoning, no proven SD card, prosecutors had sought 5 and 3 years', url: 'https://news.sbs.co.kr/news/endPage.do?news_id=N1008756829' },
+    { label: 'YTN (Nov 11, 2026): Seoul High Court opens first appellate hearing', url: 'https://www.ytn.co.kr/_ln/0103_202611110019566147' },
     { label: 'News1 profile of Kim Chung-shin (June 7, 2025, Daum mirror): drones, collecting, and satellite internet quotes', url: 'https://v.daum.net/v/Kc2GW0qy3t' },
     { label: 'MBC News (Feb 2, 2026, Naver): the group chat and the prison camp quote', url: 'https://n.news.naver.com/article/214/0001478197?sid=100' },
     { label: 'Wikipedia: Starlink in the Russo-Ukrainian War (coverage switched on and geofenced by policy, incl. Crimea)', url: 'https://en.wikipedia.org/wiki/Starlink_in_the_Russo-Ukrainian_War' },

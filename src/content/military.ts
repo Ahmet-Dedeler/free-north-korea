@@ -23,7 +23,7 @@ export type CityId = (typeof CITY_POINTS)[number]['id'];
 
 /** `range` in km: [shortest, longest]. A null max means the bar stays open ("reaches the whole US"). */
 export const MISSILE_SPECS = [
-  { id: 'icbm-solid', type: 'ICBM' as const, names: ['Hwasong-18', 'Hwasong-19'] as const, range: [13000, null] as const },
+  { id: 'icbm-solid', type: 'ICBM' as const, names: ['Hwasong-18', 'Hwasong-19', 'Hwasong-20'] as const, range: [13000, null] as const },
   { id: 'icbm-liquid', type: 'ICBM' as const, names: ['Hwasong-15', 'Hwasong-17'] as const, range: [13000, 13000] as const },
   { id: 'irbm', type: 'HGV' as const, names: ['Hwasong-12', 'Hwasong-16B'] as const, range: [4500, 4500] as const },
   { id: 'slbm', type: 'SLBM' as const, names: ['Pukguksong series'] as const, range: [1000, 2000] as const },
@@ -41,10 +41,11 @@ export const MILITARY_SOURCE_URLS = [
   'https://missilethreat.csis.org/country/dprk/',
   'https://www.nti.org/analysis/articles/cns-north-korea-missile-test-database/',
   'https://en.wikipedia.org/wiki/List_of_nuclear_weapons_tests_of_North_Korea',
+  'https://www.nbcnews.com/business/business-news/fbi-says-north-korea-was-6-billion-binance-crypto-hack-rcna606758',
 ] as const;
 
 type MissileClassText = { cls: string; label: string; note: string };
-type SourceNames = readonly [string, string, string, string, string, string, string];
+type SourceNames = readonly [string, string, string, string, string, string, string, string];
 type NukeNotes = readonly [string, string, string, string, string, string];
 
 interface MilitaryText {
@@ -162,7 +163,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       seoul: '~25M',
       killed: '~6,000',
       casualties: '7,000+',
-      stolen: '$1.5B',
+      stolen: '$6.3B',
     },
     tiles: {
       warheads: 'nuclear warheads',
@@ -278,7 +279,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
     cyber: {
       title: 'Cyber and crypto theft',
       stolenBefore: 'stolen from the ',
-      stolenAfter: ' exchange in February 2025, the largest crypto theft ever',
+      stolenAfter: ' exchange in October 2026 (FBI attribution), surpassing the $1.5B Bybit theft in 2025 as the largest crypto theft ever',
       beforeLazarus: 'Hacking groups often called ',
       afterLazarus: ' steal crypto on a scale no one else does. Thousands of North Korean ',
       itWorkers: 'IT workers',
@@ -298,6 +299,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       'CSIS Missile Threat: North Korea',
       'CNS Missile Test Database',
       'Nuclear tests of North Korea',
+      'FBI attributes $6.3B Binance hack to North Korea (Oct 2026)',
     ],
     reviewed: (date) => `Last reviewed ${date}.`,
   },
@@ -319,7 +321,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       seoul: '약 2,500만',
       killed: '약 6,000',
       casualties: '7,000+',
-      stolen: '15억 달러',
+      stolen: '63억 달러',
     },
     tiles: {
       warheads: '핵탄두',
@@ -434,8 +436,8 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
     },
     cyber: {
       title: '사이버 공격과 암호화폐 탈취',
-      stolenBefore: '2025년 2월 ',
-      stolenAfter: ' 거래소에서 도난당한 금액으로, 사상 최대의 암호화폐 탈취입니다.',
+      stolenBefore: '2026년 10월 ',
+      stolenAfter: ' 거래소에서 도난당한 금액(FBI 지목)으로, 2025년 바이비트 15억 달러 탈취를 넘어선 사상 최대의 암호화폐 탈취입니다.',
       beforeLazarus: '흔히 ',
       afterLazarus: '라고 불리는 해킹 조직은 다른 누구와도 비교가 안 되는 규모로 암호화폐를 훔칩니다. 수천 명의 북한 ',
       itWorkers: 'IT 인력',
@@ -455,6 +457,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       'CSIS 미사일 위협: 북한',
       'CNS 미사일 시험 데이터베이스',
       '북한의 핵실험',
+      'FBI, 63억 달러 바이낸스 해킹 북한 소행 지목 (2026년 10월)',
     ],
     reviewed: (date) => `마지막 검토 ${date}.`,
   },
@@ -476,7 +479,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       seoul: '約2,500万',
       killed: '約6,000',
       casualties: '7,000+',
-      stolen: '15億ドル',
+      stolen: '63億ドル',
     },
     tiles: {
       warheads: '核弾頭',
@@ -591,8 +594,8 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
     },
     cyber: {
       title: 'サイバーと暗号資産の窃取',
-      stolenBefore: '2025年2月、',
-      stolenAfter: '取引所から盗まれた額で、史上最大の暗号資産窃取です。',
+      stolenBefore: '2026年10月、',
+      stolenAfter: '取引所から盗まれた額（FBIの特定）で、2025年のBybitでの15億ドル窃取を上回る史上最大の暗号資産窃取です。',
       beforeLazarus: '一般に',
       afterLazarus: 'と呼ばれるハッキング集団は、他に類を見ない規模で暗号資産を盗んでいます。数千人の北朝鮮の',
       itWorkers: 'IT労働者',
@@ -612,6 +615,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       'CSISミサイル脅威: 北朝鮮',
       'CNSミサイル実験データベース',
       '北朝鮮の核実験',
+      'FBI、63億ドルのBinanceハッキングを北朝鮮の犯行と特定（2026年10月）',
     ],
     reviewed: (date) => `最終確認 ${date}。`,
   },
@@ -633,7 +637,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       seoul: '约2,500万',
       killed: '约6,000',
       casualties: '7,000+',
-      stolen: '15亿美元',
+      stolen: '63亿美元',
     },
     tiles: {
       warheads: '核弹头',
@@ -748,8 +752,8 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
     },
     cyber: {
       title: '网络攻击与加密货币盗窃',
-      stolenBefore: '2025年2月从',
-      stolenAfter: '交易所盗走，是有史以来最大的一笔加密货币盗窃。',
+      stolenBefore: '2026年10月从',
+      stolenAfter: '交易所盗走（FBI认定），超过2025年Bybit的15亿美元失窃案，成为史上最大的加密货币盗窃。',
       beforeLazarus: '常被称作',
       afterLazarus: '的黑客组织，以无人能及的规模盗窃加密货币。还有数千名朝鲜',
       itWorkers: 'IT人员',
@@ -769,6 +773,7 @@ export const MILITARY_TEXT: Record<Lang, MilitaryText> = {
       'CSIS导弹威胁：朝鲜',
       'CNS导弹试验数据库',
       '朝鲜的核试验',
+      'FBI认定朝鲜制造63亿美元币安黑客案（2026年10月）',
     ],
     reviewed: (date) => `最近核对 ${date}。`,
   },
