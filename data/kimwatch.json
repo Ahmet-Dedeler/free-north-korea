@@ -3,14 +3,57 @@
  "oldestListed": "2025-12-05",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-11-27"
+  "to": "2026-11-30"
  },
  "lastAppearance": {
-  "date": "2026-11-26",
-  "id": "56099cee91ff95e75b43658b5df98931",
-  "title": "Respected Comrade Kim Jong Un Has Photo Session with Participants in Seventh Conference of Cell Secretaries of WPK"
+  "date": "2026-11-29",
+  "id": "cf23a9217d9b9a09a00e2a2e2c36c234",
+  "title": "Respected Comrade Kim Jong Un Visits Air Base of Guards 1st Air Wing of KPA on Day of Air Men"
  },
  "records": [
+  {
+   "id": "cf23a9217d9b9a09a00e2a2e2c36c234",
+   "url": "http://www.kcna.kp/en/article/detail/cf23a9217d9b9a09a00e2a2e2c36c234",
+   "reportDate": "2026-11-30",
+   "title": "Respected Comrade Kim Jong Un Visits Air Base of Guards 1st Air Wing of KPA on Day of Air Men",
+   "eventDate": "2026-11-29",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "military",
+   "speech": false,
+   "subject": "Visits Air Base of Guards 1st Air Wing of KPA on Day of Air Men",
+   "companions": [
+    "Pak Jong Chon",
+    "Jong Kyong Thaek"
+   ],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "경애하는 김정은동지께서 항공절에 즈음하여 조선인민군 근위 제1공군사단 비행기지를 방문하시였다"
+  },
+  {
+   "id": "d58bd2a8160539f6c39e2906bcafd795",
+   "url": "http://www.kcna.kp/en/article/detail/d58bd2a8160539f6c39e2906bcafd795",
+   "reportDate": "2026-11-30",
+   "title": "Respected Comrade Kim Jong Un Inspects Weapons System School under Missile Administration of DPRK",
+   "eventDate": "2026-11-29",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "military",
+   "speech": false,
+   "subject": "Inspects Weapons System School under Missile Administration of DPRK",
+   "companions": [
+    "Pak Jong Chon",
+    "Jong Kyong Thaek",
+    "Jo Chun Ryong",
+    "Kim Jong Sik",
+    "Kim Yong Hwan"
+   ],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "경애하는 김정은동지께서 조선민주주의인민공화국 미싸일총국산하 무기체계학원을 현지지도하시였다"
+  },
   {
    "id": "56099cee91ff95e75b43658b5df98931",
    "url": "http://www.kcna.kp/en/article/detail/56099cee91ff95e75b43658b5df98931",
@@ -4481,6 +4524,13 @@
   }
  ],
  "messages": [
+  {
+   "id": "34a940bddaece1f7c3415345675a1c74",
+   "url": "http://www.kcna.kp/en/article/detail/34a940bddaece1f7c3415345675a1c74",
+   "date": "2026-11-28",
+   "title": "Respected Comrade Kim Jong Un Receives Message of Thanks from Lao President",
+   "direction": "received"
+  },
   {
    "id": "dc8569339807a95fa8b6180c0dea7830",
    "url": "http://www.kcna.kp/en/article/detail/dc8569339807a95fa8b6180c0dea7830",

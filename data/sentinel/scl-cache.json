@@ -825,6 +825,20 @@
    "nodata": 0.0,
    "date": "2026-11-20",
    "tileCloud": 30.71
+  },
+  "S2B_52SCJ_20261130_0_L2A": {
+   "cloud": 83.84,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-30",
+   "tileCloud": 63.6
+  },
+  "S2A_52SCJ_20261124_0_L2A": {
+   "cloud": 10.06,
+   "snow": 65.02,
+   "nodata": 0.0,
+   "date": "2026-11-24",
+   "tileCloud": 6.24
   }
  },
  "kwanliso-25": {
@@ -1625,6 +1639,13 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 20.11
+  },
+  "S2C_52TEM_20261129_0_L2A": {
+   "cloud": 0.6,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-29",
+   "tileCloud": 1.43
   }
  },
  "kwanliso-16": {
@@ -2747,6 +2768,27 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 20.6
+  },
+  "S2C_52TEL_20261129_0_L2A": {
+   "cloud": 0.25,
+   "snow": 0.0,
+   "nodata": 46.85,
+   "date": "2026-11-29",
+   "tileCloud": 0.71
+  },
+  "S2A_52TEL_20261124_1_L2A": {
+   "cloud": 22.18,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-24",
+   "tileCloud": 13.77
+  },
+  "S2B_52TEL_20261124_0_L2A": {
+   "cloud": 23.47,
+   "snow": 0.0,
+   "nodata": 46.77,
+   "date": "2026-11-24",
+   "tileCloud": 20.89
   }
  },
  "kwanliso-14": {
@@ -3267,6 +3309,13 @@
    "nodata": 0.0,
    "date": "2026-11-20",
    "tileCloud": 9.66
+  },
+  "S2B_52SBJ_20261130_0_L2A": {
+   "cloud": 96.52,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-30",
+   "tileCloud": 65.25
   }
  },
  "kwanliso-22": {
@@ -4053,6 +4102,13 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 9.05
+  },
+  "S2C_52TEN_20261129_0_L2A": {
+   "cloud": 0.0,
+   "snow": 0.03,
+   "nodata": 0.0,
+   "date": "2026-11-29",
+   "tileCloud": 0.17
   }
  },
  "kwanliso-18": {
@@ -4559,6 +4615,13 @@
    "nodata": 0.0,
    "date": "2026-11-20",
    "tileCloud": 9.66
+  },
+  "S2B_52SBJ_20261130_0_L2A": {
+   "cloud": 96.9,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-30",
+   "tileCloud": 65.25
   }
  },
  "kyohwaso-1-kaechon": {
@@ -5795,6 +5858,13 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 20.11
+  },
+  "S2C_52TEM_20261129_0_L2A": {
+   "cloud": 1.96,
+   "snow": 0.2,
+   "nodata": 0.0,
+   "date": "2026-11-29",
+   "tileCloud": 1.43
   }
  },
  "yongbyon": {
@@ -6786,6 +6856,13 @@
    "nodata": 0.0,
    "date": "2026-11-20",
    "tileCloud": 4.8
+  },
+  "S2B_51SYD_20261130_0_L2A": {
+   "cloud": 5.42,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-30",
+   "tileCloud": 57.72
   }
  },
  "punggye-ri": {
@@ -7460,6 +7537,13 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 20.6
+  },
+  "S2A_52TEL_20261124_1_L2A": {
+   "cloud": 72.78,
+   "snow": 1.95,
+   "nodata": 0.0,
+   "date": "2026-11-24",
+   "tileCloud": 13.77
   }
  },
  "pyongsan": {
@@ -8141,6 +8225,13 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 2.5
+  },
+  "S2A_52SBH_20261124_0_L2A": {
+   "cloud": 9.55,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-24",
+   "tileCloud": 10.75
   }
  },
  "sohae": {
@@ -9263,6 +9354,27 @@
    "nodata": 0.0,
    "date": "2026-11-20",
    "tileCloud": 8.65
+  },
+  "S2C_51SXD_20261128_0_L2A": {
+   "cloud": 0.01,
+   "snow": 0.0,
+   "nodata": 3.81,
+   "date": "2026-11-28",
+   "tileCloud": 0.19
+  },
+  "S2A_51SXD_20261130_1_L2A": {
+   "cloud": 88.16,
+   "snow": 0.0,
+   "nodata": 9.55,
+   "date": "2026-11-30",
+   "tileCloud": 23.76
+  },
+  "S2B_51SXD_20261130_0_L2A": {
+   "cloud": 99.86,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-30",
+   "tileCloud": 34.79
   }
  },
  "tonghae": {
@@ -9979,16 +10091,16 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 20.6
+  },
+  "S2C_52TEL_20261129_0_L2A": {
+   "cloud": 1.17,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-29",
+   "tileCloud": 0.71
   }
  },
  "sinpo": {
-  "S2A_52TDK_20241013_0_L2A": {
-   "cloud": 0.01,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-13",
-   "tileCloud": 4.47
-  },
   "S2A_52TDK_20241023_0_L2A": {
    "cloud": 13.39,
    "snow": 0.0,
@@ -10758,6 +10870,13 @@
    "nodata": 0.0,
    "date": "2026-11-22",
    "tileCloud": 14.24
+  },
+  "S2A_52TDK_20261124_1_L2A": {
+   "cloud": 2.9,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-24",
+   "tileCloud": 9.18
   }
  },
  "kusong": {
@@ -11714,6 +11833,13 @@
    "nodata": 0.0,
    "date": "2026-11-20",
    "tileCloud": 4.8
+  },
+  "S2B_51SYD_20261130_0_L2A": {
+   "cloud": 1.89,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-11-30",
+   "tileCloud": 57.72
   }
  }
 }

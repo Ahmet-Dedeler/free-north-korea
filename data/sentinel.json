@@ -1,5 +1,5 @@
 {
- "built": "2026-11-23",
+ "built": "2026-11-30",
  "source": "Copernicus Sentinel-2 L2A via Element84 Earth Search (https://earth-search.aws.element84.com/v1)",
  "credit": "Contains modified Copernicus Sentinel data",
  "rules": {
@@ -18,7 +18,7 @@
    "sizeM": 7680,
    "tile": "MGRS-52SBJ",
    "latest": "2026-11-15",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-10",
@@ -669,7 +669,7 @@
    "sizeM": 7680,
    "tile": "MGRS-52SCJ",
    "latest": "2026-11-15",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-10",
@@ -1390,7 +1390,7 @@
    "sizeM": 7680,
    "tile": "MGRS-52TEL",
    "latest": "2026-11-04",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2025-01-01",
@@ -1917,7 +1917,7 @@
    "sizeM": 7680,
    "tile": "MGRS-52SBJ",
    "latest": "2026-11-15",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-10",
@@ -2602,8 +2602,8 @@
    "lon": 129.8776233,
    "sizeM": 7680,
    "tile": "MGRS-52TEN",
-   "latest": "2026-11-14",
-   "checked": "2026-11-23T18:14Z",
+   "latest": "2026-11-29",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-24",
@@ -3024,11 +3024,11 @@
      "month": "2026-11"
     },
     {
-     "date": "2026-11-14",
-     "datetime": "2026-11-14T02:15:41.683000Z",
-     "scene": "S2B_52TEN_20261114_0_L2A",
-     "cloud": 0.69,
-     "snow": 0.0,
+     "date": "2026-11-29",
+     "datetime": "2026-11-29T02:15:40.906000Z",
+     "scene": "S2C_52TEN_20261129_0_L2A",
+     "cloud": 0.0,
+     "snow": 0.03,
      "nodata": 0.0,
      "pixelM": 10.0,
      "sizePx": 768,
@@ -3039,7 +3039,7 @@
       129.925,
       42.61934
      ],
-     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_52TEN_20261114_0_L2A",
+     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEN_20261129_0_L2A",
      "month": null
     }
    ],
@@ -3307,8 +3307,8 @@
    "lon": 129.7210693,
    "sizeM": 7680,
    "tile": "MGRS-52TEM",
-   "latest": "2026-11-22",
-   "checked": "2026-11-23T18:14Z",
+   "latest": "2026-11-29",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-29",
@@ -3767,11 +3767,11 @@
      "month": "2026-11"
     },
     {
-     "date": "2026-11-22",
-     "datetime": "2026-11-22T02:25:51.988000Z",
-     "scene": "S2C_52TEM_20261122_0_L2A",
-     "cloud": 0.65,
-     "snow": 0.08,
+     "date": "2026-11-29",
+     "datetime": "2026-11-29T02:15:55.750000Z",
+     "scene": "S2C_52TEM_20261129_0_L2A",
+     "cloud": 0.6,
+     "snow": 0.0,
      "nodata": 0.0,
      "pixelM": 10.0,
      "sizePx": 768,
@@ -3782,7 +3782,7 @@
       129.7678,
       41.86781
      ],
-     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEM_20261122_0_L2A",
+     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEM_20261129_0_L2A",
      "month": null
     }
    ],
@@ -4083,7 +4083,7 @@
    "sizeM": 5120,
    "tile": "MGRS-51TYE",
    "latest": "2026-11-20",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-05",
@@ -4822,8 +4822,8 @@
    "lon": 129.7555538,
    "sizeM": 5120,
    "tile": "MGRS-52TEM",
-   "latest": "2026-11-09",
-   "checked": "2026-11-23T18:14Z",
+   "latest": "2026-11-29",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-07",
@@ -5225,11 +5225,11 @@
      "month": "2026-11"
     },
     {
-     "date": "2026-11-09",
-     "datetime": "2026-11-09T02:15:52.502000Z",
-     "scene": "S2C_52TEM_20261109_0_L2A",
-     "cloud": 0.0,
-     "snow": 0.12,
+     "date": "2026-11-29",
+     "datetime": "2026-11-29T02:15:55.750000Z",
+     "scene": "S2C_52TEM_20261129_0_L2A",
+     "cloud": 1.96,
+     "snow": 0.2,
      "nodata": 0.0,
      "pixelM": 10.0,
      "sizePx": 512,
@@ -5240,7 +5240,7 @@
       129.78675,
       42.23191
      ],
-     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEM_20261109_0_L2A",
+     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEM_20261129_0_L2A",
      "month": null
     }
    ],
@@ -5493,7 +5493,7 @@
    "sizeM": 7680,
    "tile": "MGRS-51TYE",
    "latest": "2026-11-20",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-05",
@@ -6193,7 +6193,7 @@
    "sizeM": 5120,
    "tile": "MGRS-51SYD",
    "latest": "2026-11-20",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-05",
@@ -6928,7 +6928,7 @@
    "sizeM": 5120,
    "tile": "MGRS-52TEL",
    "latest": "2026-11-04",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2025-01-11",
@@ -7423,7 +7423,7 @@
    "sizeM": 5120,
    "tile": "MGRS-52SBH",
    "latest": "2026-11-22",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-05",
@@ -8123,7 +8123,7 @@
    "sizeM": 7680,
    "tile": "MGRS-51SXD",
    "latest": "2026-11-15",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-10",
@@ -8803,8 +8803,8 @@
    "lon": 129.6864,
    "sizeM": 5120,
    "tile": "MGRS-52TEL",
-   "latest": "2026-11-12",
-   "checked": "2026-11-23T18:14Z",
+   "latest": "2026-11-29",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-07",
@@ -9263,10 +9263,10 @@
      "month": "2026-11"
     },
     {
-     "date": "2026-11-12",
-     "datetime": "2026-11-12T02:26:04.227000Z",
-     "scene": "S2C_52TEL_20261112_0_L2A",
-     "cloud": 0.01,
+     "date": "2026-11-29",
+     "datetime": "2026-11-29T02:16:10.468000Z",
+     "scene": "S2C_52TEL_20261129_0_L2A",
+     "cloud": 1.17,
      "snow": 0.0,
      "nodata": 0.0,
      "pixelM": 10.0,
@@ -9278,7 +9278,7 @@
       129.71713,
       40.88159
      ],
-     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEL_20261112_0_L2A",
+     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_52TEL_20261129_0_L2A",
      "month": null
     }
    ],
@@ -9574,7 +9574,7 @@
    "sizeM": 5120,
    "tile": "MGRS-52TDK",
    "latest": "2026-11-22",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-02",
@@ -10274,7 +10274,7 @@
    "sizeM": 5120,
    "tile": "MGRS-51TXE",
    "latest": "2026-11-15",
-   "checked": "2026-11-23T18:14Z",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-05",
@@ -10927,8 +10927,8 @@
    "lon": 125.7093,
    "sizeM": 5120,
    "tile": "MGRS-51SYD",
-   "latest": "2026-11-20",
-   "checked": "2026-11-23T18:14Z",
+   "latest": "2026-11-30",
+   "checked": "2026-11-30T19:18Z",
    "images": [
     {
      "date": "2024-12-05",
@@ -11368,10 +11368,10 @@
      "month": "2026-11"
     },
     {
-     "date": "2026-11-20",
-     "datetime": "2026-11-20T02:36:46.432000Z",
-     "scene": "S2B_51SYD_20261120_0_L2A",
-     "cloud": 0.34,
+     "date": "2026-11-30",
+     "datetime": "2026-11-30T02:36:47.528000Z",
+     "scene": "S2B_51SYD_20261130_0_L2A",
+     "cloud": 1.89,
      "snow": 0.0,
      "nodata": 0.0,
      "pixelM": 10.0,
@@ -11383,7 +11383,7 @@
       125.73971,
       39.22672
      ],
-     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51SYD_20261120_0_L2A",
+     "src": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51SYD_20261130_0_L2A",
      "month": null
     }
    ],

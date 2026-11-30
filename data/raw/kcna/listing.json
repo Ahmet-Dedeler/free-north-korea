@@ -1,6 +1,16 @@
 {
  "category": [
   {
+   "id": "d58bd2a8160539f6c39e2906bcafd795",
+   "title": "Respected Comrade Kim Jong Un Inspects Weapons System School under Missile Administration of DPRK",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "cf23a9217d9b9a09a00e2a2e2c36c234",
+   "title": "Respected Comrade Kim Jong Un Visits Air Base of Guards 1st Air Wing of KPA on Day of Air Men",
+   "date": "2026-11-30"
+  },
+  {
    "id": "e4897efd5d0fb068527247a7b7e9c783",
    "title": "Respected Comrade Kim Jong Un Enjoys Performance Given by Visiting Russian Artistes",
    "date": "2026-11-27"
@@ -1202,6 +1212,111 @@
   }
  ],
  "search": [
+  {
+   "id": "13b0b803c5f1100ca7f0b4090ca1e0a5",
+   "title": "Comrade Kim Jong Un, General Secretary of Workers' Party of Korea and President of State Affairs of Democratic People's Republic of Korea, Will Visit People's Republic of China",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "261a11699aebbaae57a420e7e25e9484",
+   "title": "New Music and Dance Tale Created in DPRK",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "cc8086cf15ddefb5f979cbb00de53b1a",
+   "title": "Participants in Seventh Conference of Cell Secretaries of WPK Meet to Adopt Letter of Pledge",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "9a6eb8035aa1fe0fbc13e8bb9ab0e763",
+   "title": "Participants in Seventh Conference of Cell Secretaries of WPK Take Short Course",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "370eff515fc9648b21a0578275183143",
+   "title": "Birthday Spread to Woman Centenarian",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "3a0b7390090cc2d2b80d1726d8ce6f38",
+   "title": "Juche-oriented Air Force of DPRK",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "6d9ed85d26245ab9c3bccb7d437e8e01",
+   "title": "Participants in Seventh Conference of WPK Cell Secretaries Conduct Political and Cultural Activities",
+   "date": "2026-11-29"
+  },
+  {
+   "id": "34a940bddaece1f7c3415345675a1c74",
+   "title": "Respected Comrade Kim Jong Un Receives Message of Thanks from Lao President",
+   "date": "2026-11-28"
+  },
+  {
+   "id": "d0896a587ea0827879d4d2bdcb18568d",
+   "title": "Top Leader's Field Guidance in Sweltering Weather",
+   "date": "2026-11-28"
+  },
+  {
+   "id": "424bfabd35a1f22a96bed6cc0670d86e",
+   "title": "Undying Guidance for Development of Country's Fruit Farming",
+   "date": "2026-11-28"
+  },
+  {
+   "id": "974397aa606a74f3a3e5711d9b79acc2",
+   "title": "Children's Palace at Foot of Mt Paektu",
+   "date": "2026-11-27"
+  },
+  {
+   "id": "bd9df79bc09a23222a7ca63a24d54853",
+   "title": "Reception Given for Russian Government Delegation",
+   "date": "2026-11-27"
+  },
+  {
+   "id": "9c30ddabca6d5581fbecaac7fd0ae88c",
+   "title": "Story-telling Meeting of Women's Union Officials and Members",
+   "date": "2026-11-27"
+  },
+  {
+   "id": "a5c1731dfab713efb7ecbdcc4ac488b9",
+   "title": "Meetings of Exemplary Youths in Displaying Noble Traits Held in DPRK",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "2fda87eff405da646013b2855f7b85fb",
+   "title": "Pyongyang Department Store No. 1 Marks Its Founding Anniversary",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "df3e758d2bf3dfbad6b9a1fa9ea27d8b",
+   "title": "Seventh Conference of Cell Secretaries of WPK Held",
+   "date": "2026-11-26"
+  },
+  {
+   "id": "94f0c43292d0fe5244b970c0e0bee50d",
+   "title": "National Pricing Commission Marks Its 80th Founding Anniversary",
+   "date": "2026-11-25"
+  },
+  {
+   "id": "64ddd7613f850d2d89046eac5d6c0f95",
+   "title": "Birthday Spread to Woman Centenarian",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "82791e5f6aacaa3feaed8968b856420e",
+   "title": "Review of Rodong Sinmun",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "2177cde79de2afcfa3cb90e9ea8ed7c4",
+   "title": "Rodong Sinmun on Leadership Feats of WPK",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "483079d0f7cf69d58663598c4bb76ab3",
+   "title": "Sinpho City Offshore Farm in DPRK",
+   "date": "2026-11-24"
+  },
   {
    "id": "001e625dd4da9976891b10d73114f7b3",
    "title": "Height of Living Rooms",
@@ -7670,7 +7785,7 @@
  ],
  "categoryFetched": "2026-11-30",
  "oldestListed": "2025-12-05",
- "searchFetched": "2026-11-23",
+ "searchFetched": "2026-11-30",
  "titlesKo": {
   "2bd661f15c5178018e860a9ce35e555d": "동부지역에서 전략미싸일발사훈련 진행",
   "736fce24e6b4e2410cc643b05e133ed5": "경애하는 김정은동지께서 김일성종합대학의 교원,연구사들과 기념사진을 찍으시였다",
@@ -7911,6 +8026,8 @@
   "56099cee91ff95e75b43658b5df98931": "경애하는 김정은동지께서 조선로동당 제7차 세포비서대회 참가자들을 만나시고 기념사진을 찍으시였다",
   "e4897efd5d0fb068527247a7b7e9c783": "경애하는 김정은동지께서 우리 나라를 방문한 로씨야예술인들의 공연을 관람하시였다",
   "eb3e26744949129ab39f514e18616423": "경애하는 김정은동지께서 핵물질생산 및 핵무기연구부문 사업을 현지에서 지도하시였다",
-  "dc8569339807a95fa8b6180c0dea7830": "경애하는 김정은동지께서 조선로동당 제7차 세포비서대회 참가자들에게 강령적인 서한을 보내시였다"
+  "dc8569339807a95fa8b6180c0dea7830": "경애하는 김정은동지께서 조선로동당 제7차 세포비서대회 참가자들에게 강령적인 서한을 보내시였다",
+  "cf23a9217d9b9a09a00e2a2e2c36c234": "경애하는 김정은동지께서 항공절에 즈음하여 조선인민군 근위 제1공군사단 비행기지를 방문하시였다",
+  "d58bd2a8160539f6c39e2906bcafd795": "경애하는 김정은동지께서 조선민주주의인민공화국 미싸일총국산하 무기체계학원을 현지지도하시였다"
  }
 }

@@ -1,6 +1,6 @@
 {
  "_doc": "Built by scripts/build-sanctions.ts from the live UN, US, UK, EU and Japanese lists. Do not edit by hand.",
- "fetched": "2026-11-23",
+ "fetched": "2026-11-30",
  "sources": {
   "un": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
   "ofac": "https://www.treasury.gov/ofac/downloads/sdn.csv",
@@ -14,7 +14,7 @@
   "jp": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
  },
  "un": {
-  "generated": "2026-11-22",
+  "generated": "2026-11-29",
   "individuals": [
    {
     "ref": "KPi.001",
@@ -7091,8 +7091,8 @@
  ],
  "national": {
   "uk": {
-   "fetched": "2026-11-23",
-   "published": "2026-11-23",
+   "fetched": "2026-11-30",
+   "published": "2026-11-26",
    "file": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
    "entries": [
     {
@@ -10631,18 +10631,18 @@
    ]
   },
   "eu": {
-   "fetched": "2026-11-23",
-   "published": "2026-11-20",
+   "fetched": "2026-11-30",
+   "published": "2026-11-27",
    "file": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
    "entries": [
     {
      "id": "EU.4187.20",
-     "name": "Changgwang Sinyong Corporation",
+     "name": "Korea Mining Development Trading Corporation",
      "aliases": [
-      "External Technology General Corporation",
-      "Korea Mining Development Trading Corporation",
       "‘komid’",
-      "Dprkn Mining Development Trading Cooperation"
+      "Dprkn Mining Development Trading Cooperation",
+      "Changgwang Sinyong Corporation",
+      "External Technology General Corporation"
      ],
      "kind": "entity",
      "listed": "2009-04-24",
@@ -10652,24 +10652,24 @@
     },
     {
      "id": "EU.4188.82",
-     "name": "Lyon-Gaksan General Trading Corporation",
+     "name": "Korea Ryonbong General Corporation",
      "aliases": [
-      "Korea Yonbong General Corporation",
-      "Korea Ryonbong General Corporation"
+      "Lyon-Gaksan General Trading Corporation",
+      "Korea Yonbong General Corporation"
      ],
      "kind": "entity",
      "listed": "2009-04-24",
      "addr": [
-      "district potonggang",
-      "district dong pothonggang rakwon"
+      "district dong pothonggang rakwon",
+      "district potonggang"
      ]
     },
     {
      "id": "EU.4189.47",
-     "name": "Korea Changgwang Credit Bank",
+     "name": "Changgwang Credit Bank",
      "aliases": [
-      "Changgwang Credit Bank",
-      "Tanchon Commercial Bank"
+      "Tanchon Commercial Bank",
+      "Korea Changgwang Credit Bank"
      ],
      "kind": "entity",
      "listed": "2009-04-24",
@@ -10691,9 +10691,9 @@
     },
     {
      "id": "EU.4009.74",
-     "name": "Hwang Sok Ha",
+     "name": "Hwang Sok-hwa",
      "aliases": [
-      "Hwang Sok-hwa"
+      "Hwang Sok Ha"
      ],
      "kind": "individual",
      "listed": "2009-07-16",
@@ -10770,11 +10770,11 @@
     },
     {
      "id": "EU.4204.82",
-     "name": "Gdae",
+     "name": "General Bureau of Atomic Energy",
      "aliases": [
+      "Gdae",
       "General Department of Atomic Energy",
-      "Gbae",
-      "General Bureau of Atomic Energy"
+      "Gbae"
      ],
      "kind": "entity",
      "listed": "2009-07-16",
@@ -10784,13 +10784,13 @@
     },
     {
      "id": "EU.4205.47",
-     "name": "Korean Tangun Trading Corporation",
+     "name": "Kore Kuryonggang Trading Corporation",
      "aliases": [
       "Ryungsong Trading Corporation",
-      "Kore Kuryonggang Trading Corporation",
-      "Kuryonggang Trading Corporation",
       "Ryung Seng Trading Corporation",
-      "Ryungseng Trading Corporation"
+      "Ryungseng Trading Corporation",
+      "Kuryonggang Trading Corporation",
+      "Korean Tangun Trading Corporation"
      ],
      "kind": "entity",
      "listed": "2009-07-16"
@@ -10950,9 +10950,9 @@
      "kind": "entity",
      "listed": "2012-05-02",
      "addr": [
-      "1 chilgol dong",
+      "1 no rakrang",
       "bureau c general guyok headquarters hyongjesan o reconnaissance",
-      "1 no rakrang"
+      "1 chilgol dong"
      ]
     },
     {
@@ -11133,14 +11133,14 @@
     },
     {
      "id": "EU.4194.29",
-     "name": "Second Academy of Natural Sciences",
+     "name": "Academy of Natural Sciences",
      "aliases": [
-      "2nd Academy of Natural Sciences",
-      "Che 2 Chayon Kwahakwon",
-      "Academy of Natural Sciences",
       "Chayon Kwahak-Won",
       "National Defense Academy",
-      "Kukpang Kwahak-Won"
+      "Kukpang Kwahak-Won",
+      "Second Academy of Natural Sciences Research Institute",
+      "Sansri",
+      "Second Academy of Natural Sciences"
      ],
      "kind": "entity",
      "listed": "2013-03-07"
@@ -11154,18 +11154,18 @@
     },
     {
      "id": "EU.4196.56",
-     "name": "Korea Mirae Shipping Co. Ltd",
+     "name": "Ocean Maritime Management Company, Limited",
      "aliases": [
       "Omm",
-      "Ocean Maritime Management Company, Limited",
-      "East Sea Shipping Company",
-      "Haeyang Crew Management Company"
+      "Haeyang Crew Management Company",
+      "Korea Mirae Shipping Co. Ltd",
+      "East Sea Shipping Company"
      ],
      "kind": "entity",
      "listed": "2014-07-28",
      "addr": [
-      "120 box central district dong donghung po",
-      "125 box changgwang chung dong dongheung ku po street"
+      "125 box changgwang chung dong dongheung ku po street",
+      "120 box central district dong donghung po"
      ]
     },
     {
@@ -11185,9 +11185,9 @@
     },
     {
      "id": "EU.4225.49",
-     "name": "Kim Il-Su",
+     "name": "Kim Il Su",
      "aliases": [
-      "Kim Il Su"
+      "Kim Il-Su"
      ],
      "kind": "individual",
      "listed": "2015-07-03",
@@ -11270,38 +11270,38 @@
      "kind": "entity",
      "listed": "2016-03-02",
      "addr": [
-      "central chung district dong guyok kyongrim sosong street",
       "changwang street",
-      "building chongsa chung dong government korean kwp second town urban ward"
+      "building chongsa chung dong government korean kwp second town urban ward",
+      "central chung district dong guyok kyongrim sosong street"
      ]
     },
     {
      "id": "EU.3319.66",
-     "name": "Rgb",
+     "name": "Reconnaissance General Bureau",
      "aliases": [
-      "KPA Unit 586",
-      "Reconnaissance General Bureau",
-      "Chongch’al Ch’ongguk"
+      "Chongch’al Ch’ongguk",
+      "Rgb",
+      "KPA Unit 586"
      ],
      "kind": "entity",
      "listed": "2016-03-02"
     },
     {
      "id": "EU.3464.17",
-     "name": "Kim Tong-Myong",
+     "name": "Kim Chin-so'k",
      "aliases": [
-      "Kim Jin-Sok",
       "Kim Hyok-Chol",
+      "Kim Jin-Sok",
+      "Kim Tong-Myong",
       "Kim Hyok Chol",
-      "Kim Tong Myong",
-      "Kim Tong-Myo’ng",
-      "Kim Tong My'ong"
+      "Kim Tong My'ong",
+      "Kim Tong Myong"
      ],
      "kind": "individual",
      "listed": "2016-03-02",
      "dob": [
-      "1964",
-      "1962-08-28"
+      "1962-08-28",
+      "1964"
      ],
      "passports": [
       "290320764"
@@ -11321,21 +11321,21 @@
     },
     {
      "id": "EU.4100.63",
-     "name": "Munitions Industry Department",
+     "name": "Machine Industry Department",
      "aliases": [
-      "Military Supplies Industry Department",
-      "Machine Industry Department",
-      "Mid"
+      "Mid",
+      "Munitions Industry Department",
+      "Military Supplies Industry Department"
      ],
      "kind": "entity",
      "listed": "2016-03-02"
     },
     {
      "id": "EU.4101.28",
-     "name": "Nada",
+     "name": "National Aerospace Technology Administration (NATA)",
      "aliases": [
-      "National Aerospace Development Administration",
-      "National Aerospace Technology Administration (NATA)"
+      "Nada",
+      "National Aerospace Development Administration"
      ],
      "kind": "entity",
      "listed": "2016-03-02"
@@ -11349,10 +11349,10 @@
     },
     {
      "id": "EU.4117.13",
-     "name": "Choe Chun-Sik",
+     "name": "Ch'oe Ch'un Sik",
      "aliases": [
-      "Choe Chun Sik",
-      "Ch'oe Ch'un Sik"
+      "Choe Chun-Sik",
+      "Choe Chun Sik"
      ],
      "kind": "individual",
      "listed": "2016-03-02",
@@ -11373,9 +11373,9 @@
     },
     {
      "id": "EU.4119.40",
-     "name": "Hyon Kwang Il",
+     "name": "Hyon Gwang Il",
      "aliases": [
-      "Hyon Gwang Il"
+      "Hyon Kwang Il"
      ],
      "kind": "individual",
      "listed": "2016-03-02",
@@ -11385,16 +11385,16 @@
     },
     {
      "id": "EU.4120.65",
-     "name": "Jang Bom Su",
+     "name": "Jang Pom Su",
      "aliases": [
-      "Jang Pom Su",
+      "Jang Bom Su",
       "Jang Hyon U"
      ],
      "kind": "individual",
      "listed": "2016-03-02",
      "dob": [
-      "1957-04-15",
-      "1958-02-22"
+      "1958-02-22",
+      "1957-04-15"
      ],
      "passports": [
       "836110034"
@@ -11469,9 +11469,9 @@
       "1966-11-07"
      ],
      "passports": [
-      "563210184",
       "381110042",
-      "199421147"
+      "199421147",
+      "563210184"
      ]
     },
     {
@@ -11486,12 +11486,12 @@
     },
     {
      "id": "EU.4147.16",
-     "name": "Kim Yong Chol",
+     "name": "Kim Yong-Chol",
      "aliases": [
+      "Kim Yong Chol",
       "Young-Chul",
-      "Kim Yong-Chol",
-      "Kim Young-Chol",
-      "Kim Young-Cheol"
+      "Kim Young-Cheol",
+      "Kim Young-Chol"
      ],
      "kind": "individual",
      "listed": "2016-03-02",
@@ -11564,8 +11564,8 @@
      "id": "EU.4198.83",
      "name": "Chongchongang Shipping Company",
      "aliases": [
-      "Chong Chon Gang Shipping Co. Ltd.",
-      "Chongchongang Shipping Co LTD"
+      "Chongchongang Shipping Co LTD",
+      "Chong Chon Gang Shipping Co. Ltd."
      ],
      "kind": "entity",
      "listed": "2016-03-02",
@@ -11573,16 +11573,16 @@
       "5342883"
      ],
      "addr": [
-      "817 chung dong gu haeum tonghun",
-      "817 central district dong donghung haeun"
+      "817 central district dong donghung haeun",
+      "817 chung dong gu haeum tonghun"
      ]
     },
     {
      "id": "EU.4199.48",
-     "name": "Dae-Dong Credit Bank",
+     "name": "Taedong Credit Bank",
      "aliases": [
+      "Dae-Dong Credit Bank",
       "Dcb",
-      "Taedong Credit Bank",
       "Daedong Credit Bank"
      ],
      "kind": "entity",
@@ -11591,8 +11591,8 @@
       "DCBK KPP"
      ],
      "addr": [
-      "ansan botonggang dong hotel pongchon",
-      "401 ansan district dong hotel potonggang pyongchon suite"
+      "401 ansan district dong hotel potonggang pyongchon suite",
+      "ansan botonggang dong hotel pongchon"
      ]
     },
     {
@@ -11633,9 +11633,9 @@
     },
     {
      "id": "EU.4077.54",
-     "name": "Pak Jong-chon",
+     "name": "Pak Jong Chon",
      "aliases": [
-      "Pak Jong Chon"
+      "Pak Jong-chon"
      ],
      "kind": "individual",
      "listed": "2016-05-20"
@@ -11660,9 +11660,9 @@
     },
     {
      "id": "EU.4160.69",
-     "name": "Choe Kyong-song",
+     "name": "Choe Kyong song",
      "aliases": [
-      "Choe Kyong song"
+      "Choe Kyong-song"
      ],
      "kind": "individual",
      "listed": "2016-05-20",
@@ -11699,18 +11699,18 @@
     },
     {
      "id": "EU.4177.19",
-     "name": "Kim Chun Sop",
+     "name": "Kim Chun-sop",
      "aliases": [
-      "Kim Chun-sop"
+      "Kim Chun Sop"
      ],
      "kind": "individual",
      "listed": "2016-05-20"
     },
     {
      "id": "EU.4178.81",
-     "name": "Kim Jong-gak",
+     "name": "Kim Jong Gak",
      "aliases": [
-      "Kim Jong Gak"
+      "Kim Jong-gak"
      ],
      "kind": "individual",
      "listed": "2016-05-20",
@@ -11720,9 +11720,9 @@
     },
     {
      "id": "EU.4180.71",
-     "name": "Kim Won Hong",
+     "name": "Kim Won-hong",
      "aliases": [
-      "Kim Won-hong"
+      "Kim Won Hong"
      ],
      "kind": "individual",
      "listed": "2016-05-20",
@@ -11735,9 +11735,9 @@
     },
     {
      "id": "EU.4209.4",
-     "name": "Yun Jong Rin",
+     "name": "Yun Jong-rin",
      "aliases": [
-      "Yun Jong-rin"
+      "Yun Jong Rin"
      ],
      "kind": "individual",
      "listed": "2016-05-20"
@@ -11751,16 +11751,16 @@
     },
     {
      "id": "EU.4212.56",
-     "name": "Ri Hak Cheol",
+     "name": "Ri Hak Chul",
      "aliases": [
-      "Ri Hak Chul",
+      "Ri Hak Cheol",
       "Ri Hak Chol"
      ],
      "kind": "individual",
      "listed": "2016-05-20",
      "dob": [
-      "1963-01-19",
-      "1966-05-08"
+      "1966-05-08",
+      "1963-01-19"
      ],
      "passports": [
       "381320634",
@@ -11779,9 +11779,9 @@
     },
     {
      "id": "EU.4068.18",
-     "name": "Ryong Cho Chun",
+     "name": "Ryong Jo Chun",
      "aliases": [
-      "Ryong Jo Chun"
+      "Ryong Cho Chun"
      ],
      "kind": "individual",
      "listed": "2016-11-30",
@@ -11821,10 +11821,10 @@
     },
     {
      "id": "EU.4105.82",
-     "name": "Taesong Bank",
+     "name": "Korea Daesong Bank",
      "aliases": [
       "Choson Taesong Unhaeng",
-      "Korea Daesong Bank"
+      "Taesong Bank"
      ],
      "kind": "entity",
      "listed": "2016-11-30",
@@ -11875,12 +11875,12 @@
     },
     {
      "id": "EU.4127.14",
-     "name": "Korea Daesong Trading Corporation",
+     "name": "Daesong Trading",
      "aliases": [
-      "Korea Daesong Trading Company",
+      "Korea Daesong General Trading Corporation",
+      "Korea Daesong Trading Corporation",
       "Daesong Trading Company",
-      "Daesong Trading",
-      "Korea Daesong General Trading Corporation"
+      "Korea Daesong Trading Company"
      ],
      "kind": "entity",
      "listed": "2016-11-30",
@@ -12056,11 +12056,11 @@
     },
     {
      "id": "EU.4070.8",
-     "name": "Cho Il Woo",
+     "name": "Cho Il U",
      "aliases": [
-      "Cho Il U",
+      "Cho Ch’o’l",
       "Jo Chol",
-      "Cho Ch’o’l"
+      "Cho Il Woo"
      ],
      "kind": "individual",
      "listed": "2017-06-02",
@@ -12170,9 +12170,9 @@
     },
     {
      "id": "EU.4084.63",
-     "name": "Paek Se Pong",
+     "name": "Paek Se Bong",
      "aliases": [
-      "Paek Se Bong"
+      "Paek Se Pong"
      ],
      "kind": "individual",
      "listed": "2017-06-02",
@@ -12242,9 +12242,9 @@
     },
     {
      "id": "EU.4089.82",
-     "name": "Ri Yong Mu",
+     "name": "Ri Yong-Mu",
      "aliases": [
-      "Ri Yong-Mu"
+      "Ri Yong Mu"
      ],
      "kind": "individual",
      "listed": "2017-06-02",
@@ -12289,11 +12289,11 @@
     },
     {
      "id": "EU.4131.31",
-     "name": "Strategic Rocket Force of the Korean People's Army",
+     "name": "Strategic Forces",
      "aliases": [
-      "Strategic Rocket Force",
+      "Strategic Rocket Force of the Korean People's Army",
       "Strategic Rocket Force Command of KPA",
-      "Strategic Forces",
+      "Strategic Rocket Force",
       "Strategic Force"
      ],
      "kind": "entity",
@@ -12327,10 +12327,10 @@
     },
     {
      "id": "EU.4132.93",
-     "name": "Korea Trading Bank",
+     "name": "Foreign Trade Bank",
      "aliases": [
-      "Mooyokbank",
-      "Foreign Trade Bank"
+      "Korea Trading Bank",
+      "Mooyokbank"
      ],
      "kind": "entity",
      "listed": "2017-08-05",
@@ -12340,11 +12340,11 @@
     },
     {
      "id": "EU.4133.58",
-     "name": "Daesong Credit Development Bank",
+     "name": "Koryo Credit Development Bank",
      "aliases": [
-      "Koryo Global Trust Bank",
+      "Daesong Credit Development Bank",
       "Koryo Global Credit Bank",
-      "Koryo Credit Development Bank"
+      "Koryo Global Trust Bank"
      ],
      "kind": "entity",
      "listed": "2017-08-05"
@@ -12401,9 +12401,9 @@
     },
     {
      "id": "EU.4139.42",
-     "name": "Cho Ch’o’l-so’ng",
+     "name": "Jo Chol Song",
      "aliases": [
-      "Jo Chol Song"
+      "Cho Ch’o’l-so’ng"
      ],
      "kind": "individual",
      "listed": "2017-08-05",
@@ -12484,9 +12484,9 @@
     },
     {
      "id": "EU.4421.11",
-     "name": "Pak Yo’ng-sik",
+     "name": "Pak Yong Sik",
      "aliases": [
-      "Pak Yong Sik"
+      "Pak Yo’ng-sik"
      ],
      "kind": "individual",
      "listed": "2017-09-11",
@@ -12508,12 +12508,12 @@
     },
     {
      "id": "EU.4082.36",
-     "name": "Glocom",
+     "name": "Wonbang Trading Co.",
      "aliases": [
+      "Glocom",
       "International Golden Services",
       "International Global System",
-      "Pan Systems Pyongyang",
-      "Wonbang Trading Co."
+      "Pan Systems Pyongyang"
      ],
      "kind": "entity",
      "listed": "2017-10-16",
@@ -12574,9 +12574,9 @@
     },
     {
      "id": "EU.4261.63",
-     "name": "Ch’oe So’k Min",
+     "name": "Choe Sok Min",
      "aliases": [
-      "Choe Sok Min"
+      "Ch’oe So’k Min"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12587,9 +12587,9 @@
     },
     {
      "id": "EU.4262.62",
-     "name": "Ju Hyok",
+     "name": "Chu Hyo’k",
      "aliases": [
-      "Chu Hyo’k"
+      "Ju Hyok"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12603,9 +12603,9 @@
     },
     {
      "id": "EU.4265.59",
-     "name": "Kim Kyo'ng-il",
+     "name": "Kim Kyong Il",
      "aliases": [
-      "Kim Kyong Il"
+      "Kim Kyo'ng-il"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12630,15 +12630,15 @@
       "1966-01-28"
      ],
      "passports": [
-      "108120258",
-      "927234267"
+      "927234267",
+      "108120258"
      ]
     },
     {
      "id": "EU.4267.57",
-     "name": "Ko Ch'o'l-man",
+     "name": "Ko Chol Man",
      "aliases": [
-      "Ko Chol Man"
+      "Ko Ch'o'l-man"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12665,9 +12665,9 @@
     },
     {
      "id": "EU.4269.55",
-     "name": "Mun Kyo'ng-hwan",
+     "name": "Mun Kyong Hwan",
      "aliases": [
-      "Mun Kyong Hwan"
+      "Mun Kyo'ng-hwan"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12681,9 +12681,9 @@
     },
     {
      "id": "EU.4270.33",
-     "name": "Pae Wo'n-uk",
+     "name": "Pae Won Uk",
      "aliases": [
-      "Pae Won Uk"
+      "Pae Wo'n-uk"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12697,11 +12697,11 @@
     },
     {
      "id": "EU.4271.32",
-     "name": "Lui Wai Ming",
+     "name": "Pak Pong-nam",
      "aliases": [
-      "Pak Pong-nam",
       "Pak Pong Nam",
-      "Pak Bong Nam"
+      "Pak Bong Nam",
+      "Lui Wai Ming"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12712,9 +12712,9 @@
     },
     {
      "id": "EU.4273.30",
-     "name": "Pak Mun-il",
+     "name": "Pak Mun Il",
      "aliases": [
-      "Pak Mun Il"
+      "Pak Mun-il"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12728,9 +12728,9 @@
     },
     {
      "id": "EU.4275.28",
-     "name": "Ri Chun Hwan",
+     "name": "Ri Ch'un-hwan",
      "aliases": [
-      "Ri Ch'un-hwan"
+      "Ri Chun Hwan"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12762,8 +12762,8 @@
      "id": "EU.4278.25",
      "name": "Ri Pyong Chol",
      "aliases": [
-      "Ri Pyong Chul",
-      "Ri Pyo’ng-ch’o’l"
+      "Ri Pyo’ng-ch’o’l",
+      "Ri Pyong Chul"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12790,10 +12790,10 @@
     },
     {
      "id": "EU.4280.2",
-     "name": "Ri Un Song",
+     "name": "Ri U’n So’ng",
      "aliases": [
-      "Ri Eun Song",
-      "Ri U’n So’ng"
+      "Ri Un Song",
+      "Ri Eun Song"
      ],
      "kind": "individual",
      "listed": "2017-12-22",
@@ -12842,9 +12842,9 @@
     },
     {
      "id": "EU.4284.95",
-     "name": "An Jong Hyok",
+     "name": "An Jong Hyuk",
      "aliases": [
-      "An Jong Hyuk"
+      "An Jong Hyok"
      ],
      "kind": "individual",
      "listed": "2018-01-22",
@@ -12873,9 +12873,9 @@
     },
     {
      "id": "EU.4287.92",
-     "name": "Kim James",
+     "name": "Kim Chang Hyok",
      "aliases": [
-      "Kim Chang Hyok"
+      "Kim James"
      ],
      "kind": "individual",
      "listed": "2018-01-22",
@@ -12989,8 +12989,8 @@
      "id": "EU.4442.45",
      "name": "Yun Yuan Tsang",
      "aliases": [
-      "Tsang Yung Yuan",
-      "Neil Tsang"
+      "Neil Tsang",
+      "Tsang Yung Yuan"
      ],
      "kind": "individual",
      "listed": "2018-03-30",
@@ -13017,9 +13017,9 @@
     },
     {
      "id": "EU.4444.43",
-     "name": "Chonmyong Shipping Co",
+     "name": "Chon Myong Shipping Company Limited",
      "aliases": [
-      "Chon Myong Shipping Company Limited"
+      "Chonmyong Shipping Co"
      ],
      "kind": "entity",
      "listed": "2018-03-30",
@@ -13087,10 +13087,10 @@
     },
     {
      "id": "EU.4450.16",
-     "name": "Korea Ansan Shipping Company",
+     "name": "Korea Ansan SHPG CO",
      "aliases": [
-      "Korea Ansan Shpg Company",
-      "Korea Ansan SHPG CO"
+      "Korea Ansan Shipping Company",
+      "Korea Ansan Shpg Company"
      ],
      "kind": "entity",
      "listed": "2018-03-30",
@@ -13187,9 +13187,9 @@
     },
     {
      "id": "EU.4458.8",
-     "name": "Care of First Oil JV Co Ltd",
+     "name": "Paekma Shipping Co",
      "aliases": [
-      "Paekma Shipping Co"
+      "Care of First Oil JV Co Ltd"
      ],
      "kind": "entity",
      "listed": "2018-03-30",
@@ -13284,11 +13284,11 @@
     },
     {
      "id": "EU.4481.19",
-     "name": "Kim Yong-Gon",
+     "name": "Kim Yong Nam",
      "aliases": [
-      "Kim Yong Nam",
       "Kim Yong-Nam",
-      "Kim Young-Nam"
+      "Kim Young-Nam",
+      "Kim Yong-Gon"
      ],
      "kind": "individual",
      "listed": "2018-04-20",
@@ -13298,12 +13298,12 @@
     },
     {
      "id": "EU.4482.18",
-     "name": "Jang Chol-hy",
+     "name": "Jang Cheul-hy",
      "aliases": [
-      "Jang Cheul-hy",
+      "Jang Chol-hy",
       "Djang Cheul-hy",
       "Djang Chol-hy",
-      "Djang Tchoul-hy",
+      "Jang Tcheul-hy",
       "Kim Tcheul-hy",
       "Djang Tcheul Hy"
      ],
@@ -13315,14 +13315,14 @@
     },
     {
      "id": "EU.4483.17",
-     "name": "Kim Su-Kwang",
+     "name": "Kim Soukwang",
      "aliases": [
-      "Kim Son-Kwang",
-      "Kim Sou-Gwang",
-      "Kim Sou-Kwang",
-      "Kim Soukwang",
+      "Kim Su-gwang",
+      "Kim Son-gwang",
       "Kim Su Gwang",
-      "Kim Su-gwang"
+      "Kim Sou-Kwang",
+      "Kim Su-Kwang",
+      "Kim Son-Kwang"
      ],
      "kind": "individual",
      "listed": "2018-04-20",
@@ -13342,10 +13342,10 @@
     },
     {
      "id": "EU.4179.46",
-     "name": "Kim Rak Gyom",
+     "name": "Kim Rak Kyom",
      "aliases": [
-      "Kim Rak-gyom",
-      "Kim Rak Kyom"
+      "Kim Rak Gyom",
+      "Kim Rak-gyom"
      ],
      "kind": "individual",
      "listed": "2021-08-07"
@@ -13371,8 +13371,8 @@
      "kind": "individual",
      "listed": "2022-04-21",
      "dob": [
-      "1956",
-      "1955"
+      "1955",
+      "1956"
      ]
     },
     {
@@ -13454,9 +13454,9 @@
     },
     {
      "id": "EU.8121.33",
-     "name": "Kogen",
+     "name": "Genco",
      "aliases": [
-      "Genco",
+      "Kogen",
       "Korea General Corporation for External Construction"
      ],
      "kind": "entity",
@@ -13514,9 +13514,9 @@
     },
     {
      "id": "EU.9428.41",
-     "name": "Pak Kwang Hun",
+     "name": "Bak Gwang Hun",
      "aliases": [
-      "Bak Gwang Hun"
+      "Pak Kwang Hun"
      ],
      "kind": "individual",
      "listed": "2022-12-12",
@@ -13585,8 +13585,8 @@
      "kind": "individual",
      "listed": "2022-12-12",
      "dob": [
-      "1972-02-20",
-      "1965-08-07"
+      "1965-08-07",
+      "1972-02-20"
      ],
      "passports": [
       "472410022",
@@ -13625,9 +13625,9 @@
     },
     {
      "id": "EU.11618.37",
-     "name": "Naya Liu",
+     "name": "Song Rim",
      "aliases": [
-      "Song Rim"
+      "Naya Liu"
      ],
      "kind": "individual",
      "listed": "2024-05-31",
@@ -13701,14 +13701,14 @@
     },
     {
      "id": "EU.11892.7",
-     "name": "Sok Kha",
+     "name": "Kim Chol Sok",
      "aliases": [
+      "Sok Kha",
+      "Chang Sok-kha",
+      "Kang Hyok",
       "Li Yun-chiang",
       "Steven Lee",
-      "Kim Chol Sok",
-      "Lee Un-Kang",
-      "Chang Sok-kha",
-      "Kang Hyok"
+      "Lee Un-Kang"
      ],
      "kind": "individual",
      "listed": "2024-05-31",
@@ -13745,7 +13745,7 @@
    ]
   },
   "jp": {
-   "fetched": "2026-11-23",
+   "fetched": "2026-11-30",
    "published": "2026-11-20",
    "file": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/shisantouketsu20261120.csv",
    "entries": [
@@ -21624,6 +21624,19 @@
    ]
   },
   {
+   "name": "Bak Gwang Hun",
+   "kind": "individual",
+   "on": {
+    "EU": [
+     "EU.9428.41"
+    ]
+   },
+   "how": {},
+   "maybe": [
+    "US"
+   ]
+  },
+  {
    "name": "Bank of Dandong",
    "kind": "entity",
    "on": {
@@ -22170,7 +22183,7 @@
    }
   },
   {
-   "name": "Choe Kyong-song",
+   "name": "Choe Kyong song",
    "kind": "individual",
    "on": {
     "EU": [
@@ -23065,6 +23078,20 @@
    "how": {}
   },
   {
+   "name": "Genco",
+   "kind": "entity",
+   "on": {
+    "EU": [
+     "EU.8121.33"
+    ]
+   },
+   "how": {},
+   "maybe": [
+    "US",
+    "JP"
+   ]
+  },
+  {
    "name": "Global Interface Company Inc.",
    "kind": "entity",
    "on": {
@@ -23073,19 +23100,6 @@
     ]
    },
    "how": {}
-  },
-  {
-   "name": "Glocom",
-   "kind": "entity",
-   "on": {
-    "EU": [
-     "EU.4082.36"
-    ]
-   },
-   "how": {},
-   "maybe": [
-    "UK"
-   ]
   },
   {
    "name": "Gold Star 3",
@@ -24566,17 +24580,14 @@
    ]
   },
   {
-   "name": "Kim Chun Sop",
+   "name": "Kim Chol Sok",
    "kind": "individual",
    "on": {
     "EU": [
-     "EU.4177.19"
+     "EU.11892.7"
     ]
    },
-   "how": {},
-   "maybe": [
-    "UK"
-   ]
+   "how": {}
   },
   {
    "name": "Kim Chun-sam",
@@ -24602,6 +24613,19 @@
    "how": {},
    "maybe": [
     "EU"
+   ]
+  },
+  {
+   "name": "Kim Chun-sop",
+   "kind": "individual",
+   "on": {
+    "EU": [
+     "EU.4177.19"
+    ]
+   },
+   "how": {},
+   "maybe": [
+    "UK"
    ]
   },
   {
@@ -25036,19 +25060,6 @@
    ]
   },
   {
-   "name": "Kim Rak Gyom",
-   "kind": "individual",
-   "on": {
-    "EU": [
-     "EU.4179.46"
-    ]
-   },
-   "how": {},
-   "maybe": [
-    "UK"
-   ]
-  },
-  {
    "name": "Kim Rak Kyom",
    "kind": "individual",
    "on": {
@@ -25059,6 +25070,19 @@
    "how": {},
    "maybe": [
     "EU"
+   ]
+  },
+  {
+   "name": "Kim Rak Kyom",
+   "kind": "individual",
+   "on": {
+    "EU": [
+     "EU.4179.46"
+    ]
+   },
+   "how": {},
+   "maybe": [
+    "UK"
    ]
   },
   {
@@ -25491,20 +25515,6 @@
     ]
    },
    "how": {}
-  },
-  {
-   "name": "Kogen",
-   "kind": "entity",
-   "on": {
-    "EU": [
-     "EU.8121.33"
-    ]
-   },
-   "how": {},
-   "maybe": [
-    "US",
-    "JP"
-   ]
   },
   {
    "name": "Kohas Ag",
@@ -27469,16 +27479,6 @@
    "how": {}
   },
   {
-   "name": "Naya Liu",
-   "kind": "individual",
-   "on": {
-    "EU": [
-     "EU.11618.37"
-    ]
-   },
-   "how": {}
-  },
-  {
    "name": "Neptun",
    "kind": "vessel",
    "on": {
@@ -28154,7 +28154,7 @@
    ]
   },
   {
-   "name": "Pak Jong-chon",
+   "name": "Pak Jong Chon",
    "kind": "individual",
    "on": {
     "EU": [
@@ -28205,19 +28205,6 @@
    ]
   },
   {
-   "name": "Pak Kwang Hun",
-   "kind": "individual",
-   "on": {
-    "EU": [
-     "EU.9428.41"
-    ]
-   },
-   "how": {},
-   "maybe": [
-    "US"
-   ]
-  },
-  {
    "name": "Pak Tong Sok",
    "kind": "individual",
    "on": {
@@ -28226,21 +28213,6 @@
     ]
    },
    "how": {}
-  },
-  {
-   "name": "Pak Yo’ng-sik",
-   "kind": "individual",
-   "on": {
-    "EU": [
-     "EU.4421.11"
-    ]
-   },
-   "how": {},
-   "maybe": [
-    "US",
-    "UK",
-    "JP"
-   ]
   },
   {
    "name": "Pak Yong Sik",
@@ -28254,6 +28226,21 @@
    "maybe": [
     "UK",
     "EU",
+    "JP"
+   ]
+  },
+  {
+   "name": "Pak Yong Sik",
+   "kind": "individual",
+   "on": {
+    "EU": [
+     "EU.4421.11"
+    ]
+   },
+   "how": {},
+   "maybe": [
+    "US",
+    "UK",
     "JP"
    ]
   },
@@ -29917,16 +29904,6 @@
    "how": {}
   },
   {
-   "name": "Sok Kha",
-   "kind": "individual",
-   "on": {
-    "EU": [
-     "EU.11892.7"
-    ]
-   },
-   "how": {}
-  },
-  {
    "name": "Son Chol-ju",
    "kind": "individual",
    "on": {
@@ -29987,6 +29964,16 @@
    "maybe": [
     "UK"
    ]
+  },
+  {
+   "name": "Song Rim",
+   "kind": "individual",
+   "on": {
+    "EU": [
+     "EU.11618.37"
+    ]
+   },
+   "how": {}
   },
   {
    "name": "Song Won",
@@ -30688,6 +30675,19 @@
    ]
   },
   {
+   "name": "Wonbang Trading Co.",
+   "kind": "entity",
+   "on": {
+    "EU": [
+     "EU.4082.36"
+    ]
+   },
+   "how": {},
+   "maybe": [
+    "UK"
+   ]
+  },
+  {
    "name": "Woory Star",
    "kind": "vessel",
    "on": {
@@ -31070,7 +31070,7 @@
    }
   },
   {
-   "name": "Yun Jong Rin",
+   "name": "Yun Jong-rin",
    "kind": "individual",
    "on": {
     "EU": [
