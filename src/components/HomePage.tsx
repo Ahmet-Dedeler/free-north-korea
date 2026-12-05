@@ -34,7 +34,7 @@ import { PLACE_CATEGORY_TEXT, placeFields } from '@/content/placesI18n';
 import { person } from '@/entities';
 import testsRaw from '../../public/data/test.en.json';
 import { REPO_URL, SITE_NAME, SITE_URL, X_URL } from '@/site/config';
-import { jsonLd, type Lang } from '@/site/seo';
+import { LANG_TAG, jsonLd, type Lang } from '@/site/seo';
 import { latest } from '@/charts/data';
 import { dayLabel, getSatSite, imgSrc, latestSatSites, satCredit, type SatSite } from '@/content/satWatch';
 import { HOME_TEXT } from '@/content/home';
@@ -309,7 +309,21 @@ export default function HomePage({ lang }: { lang: Lang }) {
             // the old name and the bare domain, so Google ties them to this site during the move
             alternateName: ['savenorthkorea.org', 'Liberate North Korea'],
             url: homeUrl,
-            inLanguage: lang === 'zh' ? 'zh-Hans' : lang,
+            inLanguage: LANG_TAG[lang],
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            name: t.metaTitle,
+            description: t.metaDescription,
+            url: homeUrl,
+            inLanguage: LANG_TAG[lang],
+            primaryImageOfPage: {
+              '@type': 'ImageObject',
+              url: `${SITE_URL}/img/pages/og-background.jpg`,
+              width: 1200,
+              height: 630,
+            },
           },
           {
             '@context': 'https://schema.org',

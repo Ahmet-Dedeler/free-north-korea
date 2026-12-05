@@ -6,6 +6,7 @@ import Link from 'next/link';
 import Flag from './Flag';
 import type { Article } from '@/content/articles/types';
 import { articleLanguages } from '@/content/translations';
+import { media } from '@/content/media';
 import ArticleArt, { artCredit } from './ArticleArt';
 import ArticleCards from './ArticleCards';
 import { SourceCards } from './Visual';
@@ -84,6 +85,7 @@ export default function ArticleView({ a, others }: { a: Article; others: Article
   const url = absolute(path);
   const langs = articleLanguages(a.slug);
   const credit = artCredit(a);
+  const photo = media(`article:${a.slug}`);
   const updated = new Date(a.updated + 'T00:00:00Z').toLocaleDateString(t.locale, { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' });
 
   const ld = [
@@ -92,6 +94,7 @@ export default function ArticleView({ a, others }: { a: Article; others: Article
       '@type': 'Article',
       headline: a.h1,
       description: a.description,
+      ...(photo && { image: absolute(photo.src) }),
       inLanguage: LANG_TAG[lang],
       dateModified: a.updated,
       mainEntityOfPage: url,
