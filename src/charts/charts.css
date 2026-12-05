@@ -137,7 +137,9 @@
   display: inline-block;
   width: 14px;
   height: 0;
-  border-top: 2.5px solid var(--c);
+  border-top-width: 2.5px;
+  border-top-style: solid;
+  border-top-color: var(--c);
   border-radius: 2px;
 }
 .sw-line.dashed {

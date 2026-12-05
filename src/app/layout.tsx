@@ -22,6 +22,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  colorScheme: 'light dark',
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: '#f8fafc' },
     { media: '(prefers-color-scheme: dark)', color: '#0b1120' },
@@ -33,7 +34,9 @@ export const viewport: Viewport = {
 const display = Anton({ weight: '400', subsets: ['latin'], variable: '--font-anton', display: 'swap' });
 
 // Set the theme before first paint so dark-mode users never see a white flash.
-const THEME_SCRIPT = `try{var d=matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=d?'dark':'light';localStorage.removeItem('theme')}catch(e){}`;
+// Lock out Dark Reader whenever native dark mode is active (or Dark Reader tries to darken the page),
+// so it does not double-darken our dark palette or invert SVG chart strokes and pills.
+const THEME_SCRIPT = `try{var r=document.documentElement,d=matchMedia('(prefers-color-scheme: dark)').matches||r.hasAttribute('data-darkreader-mode');r.dataset.theme=d?'dark':'light';if(d&&!document.head.querySelector('meta[name="darkreader-lock"]')){var m=document.createElement('meta');m.name='darkreader-lock';document.head.appendChild(m)}localStorage.removeItem('theme')}catch(e){}`;
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (

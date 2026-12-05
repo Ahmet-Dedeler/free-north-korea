@@ -313,8 +313,10 @@ Run order after a scrape: `node scripts/build-layers.ts && node scripts/build-en
 - Satellite basemap: Esri World Imagery to zoom 18 everywhere, plus zoom 19 where Esri has it (patches around Pyongyang,
   Sinuiju and a few towns; Kangson is the only watched site inside one). Outside those patches Esri answers zoom 19 with a
   grey placeholder tile; the `esri19` protocol in `IntelMap.tsx` turns it transparent so zoom 18 shows through.
-- Theme: follows device preference (`prefers-color-scheme`). `src/theme.ts` (context provider). The inline script in
-  `src/app/layout.tsx` sets `<html data-theme>` before paint so server and client match and avoid flashes. CSS colours are
+- Theme: follows device preference (`prefers-color-scheme`). `src/theme.ts` (context provider). `viewport.colorScheme` is
+  `'light dark'` and the inline script in `src/app/layout.tsx` sets `<html data-theme>` before paint (and adds
+  `<meta name="darkreader-lock">` while dark mode is active or if Dark Reader activates, so Dark Reader never double-darkens
+  the site or inverts SVG chart pills/strokes) so server and client match and avoid flashes. CSS colours are
   tokens in `globals.css` with dark overrides; don't hardcode hex values in components (share cards are the exception:
   they render to a PNG outside the page).
 - Internal links use `next/link`; external links use `<Ext>` (new tab, noopener).
