@@ -1,16 +1,67 @@
 {
- "fetched": "2026-12-03",
- "oldestListed": "2025-12-05",
+ "fetched": "2026-12-06",
+ "oldestListed": "2025-12-09",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
  "lastAppearance": {
-  "date": "2026-12-02",
-  "id": "2d595f2be555103425af22b961e4c226",
-  "title": "Respected Comrade Kim Jong Un Visits Tianjin Municipality of PRC"
+  "date": "2026-12-03",
+  "id": "b463c0142050657b64b5cb7ccf15eba1",
+  "title": "Respected Comrade Kim Jong Un Tours Tianjin Municipality"
  },
  "records": [
+  {
+   "id": "add8af59049d25740894d344c88cf82c",
+   "url": "http://www.kcna.kp/en/article/detail/add8af59049d25740894d344c88cf82c",
+   "reportDate": "2026-12-04",
+   "title": "Respected Comrade Kim Jong Un Returns Home after Winding up His Visit to PRC",
+   "eventDate": "2026-12-04",
+   "eventDateFrom": "text",
+   "appearance": false,
+   "kind": "none",
+   "speech": false,
+   "subject": "Returns Home after Winding up His Visit to PRC",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "경애하는 김정은동지께서 중화인민공화국에 대한 방문을 마치시고 조국에 돌아오시였다"
+  },
+  {
+   "id": "a6d59ce101739fbc54c460a3d3adfe9c",
+   "url": "http://www.kcna.kp/en/article/detail/a6d59ce101739fbc54c460a3d3adfe9c",
+   "reportDate": "2026-12-04",
+   "title": "Respected Comrade Kim Jong Un Leaves Tianjin after Visiting PRC",
+   "eventDate": "2026-12-03",
+   "eventDateFrom": "text",
+   "appearance": false,
+   "kind": "none",
+   "speech": false,
+   "subject": "Leaves Tianjin after Visiting PRC",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "경애하는 김정은동지께서 중화인민공화국에 대한 방문을 마치시고 천진을 출발하시였다"
+  },
+  {
+   "id": "b463c0142050657b64b5cb7ccf15eba1",
+   "url": "http://www.kcna.kp/en/article/detail/b463c0142050657b64b5cb7ccf15eba1",
+   "reportDate": "2026-12-04",
+   "title": "Respected Comrade Kim Jong Un Tours Tianjin Municipality",
+   "eventDate": "2026-12-03",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "public",
+   "speech": false,
+   "subject": "Tours Tianjin Municipality",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "경애하는 김정은동지께서 천진시의 여러곳을 참관하시였다"
+  },
   {
    "id": "2d595f2be555103425af22b961e4c226",
    "url": "http://www.kcna.kp/en/article/detail/2d595f2be555103425af22b961e4c226",
