@@ -1,16 +1,50 @@
 {
- "fetched": "2026-12-07",
- "oldestListed": "2025-12-09",
+ "fetched": "2026-12-12",
+ "oldestListed": "2025-12-13",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-04"
+  "to": "2026-12-12"
  },
  "lastAppearance": {
-  "date": "2026-12-03",
-  "id": "b463c0142050657b64b5cb7ccf15eba1",
-  "title": "Respected Comrade Kim Jong Un Tours Tianjin Municipality"
+  "date": "2026-12-11",
+  "id": "1a2339415609fccff03f51f7aad884d5",
+  "title": "Auspicious Third Inauguration Season Comes for Implementing Regional Development 20×10 Policy Grand Inauguration Ceremony of Light Industry Factories and Leisure Complex Held in Kangnam County"
  },
  "records": [
+  {
+   "id": "1a2339415609fccff03f51f7aad884d5",
+   "url": "http://www.kcna.kp/en/article/detail/1a2339415609fccff03f51f7aad884d5",
+   "reportDate": "2026-12-12",
+   "title": "Auspicious Third Inauguration Season Comes for Implementing Regional Development 20×10 Policy Grand Inauguration Ceremony of Light Industry Factories and Leisure Complex Held in Kangnam County",
+   "eventDate": "2026-12-11",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "economy",
+   "speech": false,
+   "subject": "Auspicious Third Inauguration Season Comes for Implementing Regional Development 20×10 Policy Grand Inauguration Ceremony of Light Industry Factories and Leisure Complex Held in Kangnam County",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "강남군 경공업공장,종합봉사소 준공식 성대히 진행"
+  },
+  {
+   "id": "1d122757eceae81a75f673f97f2d3efd",
+   "url": "http://www.kcna.kp/en/article/detail/1d122757eceae81a75f673f97f2d3efd",
+   "reportDate": "2026-12-12",
+   "title": "Respected Comrade Kim Jong Un's Speech at Inauguration Ceremony of Light Industry Factories and Leisure Complex in Kangnam County",
+   "eventDate": "2026-12-11",
+   "eventDateFrom": "same-day",
+   "appearance": true,
+   "kind": "economy",
+   "speech": true,
+   "subject": "Speech at Inauguration Ceremony of Light Industry Factories and Leisure Complex in Kangnam County",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "강남군 경공업공장,종합봉사소 준공식에서 한 김정은동지의 연설"
+  },
   {
    "id": "add8af59049d25740894d344c88cf82c",
    "url": "http://www.kcna.kp/en/article/detail/add8af59049d25740894d344c88cf82c",
