@@ -58,6 +58,71 @@
   }
  },
  {
+  "id": "un-panel-of-experts-reports",
+  "name": "UN Security Council 1718 Panel of Experts Reports Archive",
+  "publisher": "United Nations Security Council",
+  "url": "https://www.un.org/securitycouncil/sanctions/1718/panel_experts/reports",
+  "track": "economy",
+  "language": "en",
+  "category": "smuggling",
+  "description": "Complete collection of biannual final and midterm investigation reports (2010–2024) documenting ship-to-ship petroleum transfers, coal smuggling, overseas workers, and cyber heists.",
+  "format": "pdf-tables",
+  "access": "download",
+  "has_geo": true,
+  "research": {
+   "last_updated": "2024-03-07",
+   "maintenance": "dead",
+   "cadence": "permanently concluded",
+   "value": 4,
+   "checked": "2026-10-01"
+  },
+  "build_idea": "Extract coordinates of documented ship-to-ship (STS) transfer locations in the Yellow Sea and East China Sea into an interactive smuggling hotspot heat map.",
+  "usedBy": [
+   "/water",
+   "/library"
+  ],
+  "watch": {
+   "type": "headers",
+   "url": "https://www.un.org/securitycouncil/sanctions/1718/panel_experts/reports"
+  }
+ },
+ {
+  "id": "unicef-eap-reports",
+  "manual": true,
+  "name": "UNICEF East Asia and Pacific situation reports",
+  "publisher": "UNICEF",
+  "url": "https://www.unicef.org/appeals/eap/situation-reports",
+  "track": "population",
+  "language": "en",
+  "description": "Regional reports distinguish supplies delivered to North Korea from access to water reported for residents.",
+  "usedBy": [
+   "/water",
+   "/map"
+  ],
+  "watch": {
+   "type": "headers",
+   "url": "https://www.unicef.org/appeals/eap/situation-reports"
+  }
+ },
+ {
+  "id": "un-1718-humanitarian",
+  "manual": true,
+  "name": "UN 1718 Committee: humanitarian exemptions",
+  "publisher": "United Nations Security Council",
+  "url": "https://main.un.org/securitycouncil/en/sanctions/1718/exemptions-measures/humanitarian-exemption-requests",
+  "track": "economy",
+  "language": "en",
+  "description": "Approvals and extensions for humanitarian goods. Permission to import items does not establish delivery.",
+  "usedBy": [
+   "/water",
+   "/sanctions"
+  ],
+  "watch": {
+   "type": "headers",
+   "url": "https://main.un.org/securitycouncil/en/sanctions/1718/exemptions-measures/humanitarian-exemption-requests"
+  }
+ },
+ {
   "id": "nkdb-visual-atlas-locations",
   "name": "NKDB Visual Atlas: Geolocated Detention & Incident Map Dataset",
   "publisher": "Database Center for North Korean Human Rights (NKDB)",
@@ -289,7 +354,7 @@
   "track": "population",
   "language": "en",
   "category": "Administrative Boundaries",
-  "description": "The standardized United Nations Common Operational Datasets for DPRK administrative levels 0 (country), 1 (11 provinces/special cities), and 2 (179 counties/cities). Features standard P-codes (KP01, KP0101, etc.) for direct linkage to humanitarian and demographic datasets.",
+  "description": "UN boundaries for 11 provinces and special cities and 179 counties and cities. The KP codes for linking to the census are now in the srcid fields.",
   "format": "geojson",
   "access": "download",
   "has_geo": true,
@@ -305,8 +370,8 @@
    "/map"
   ],
   "watch": {
-   "type": "headers",
-   "url": "https://data.humdata.org/dataset/cod-ab-prk"
+   "type": "content",
+   "url": "https://data.humdata.org/api/3/action/package_show?id=cod-ab-prk"
   }
  },
  {
@@ -317,7 +382,7 @@
   "track": "population",
   "language": "en",
   "category": "Demographics",
-  "description": "County and province population statistics from the 2008 DPRK census formatted specifically for database/GIS linkage to COD-AB boundaries. Provides total, male, female, urban, and rural population counts for all 179 Admin 2 units.",
+  "description": "2008 census data for 179 county and city records. Two records have no population total. Blank values are not zeros.",
   "format": "csv",
   "access": "download",
   "has_geo": true,
@@ -328,7 +393,7 @@
    "value": 5,
    "checked": "2026-10-01"
   },
-  "build_idea": "Directly join to COD-AB GeoJSON polygons by ADM2_PCODE to render interactive county-level population and urbanization choropleths.",
+  "build_idea": "Join ADM2_PCODE to adm2_srcid in the latest COD-AB GeoJSON polygons.",
   "usedBy": [
    "/map"
   ],
@@ -427,6 +492,23 @@
    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html"
   },
   "manual": true
+ },
+ {
+  "id": "mou-family-reunions",
+  "manual": true,
+  "name": "Ministry of Unification: separated families",
+  "publisher": "Ministry of Unification (South Korea)",
+  "url": "https://unikorea.go.kr/web/unikorea/contents/reunion_current",
+  "track": "korean_japanese",
+  "language": "ko",
+  "description": "Official reunions across the Korean border, separate from letters, applications and checks on relatives.",
+  "usedBy": [
+   "/data/family-reunions"
+  ],
+  "watch": {
+   "type": "headers",
+   "url": "https://unikorea.go.kr/web/unikorea/contents/reunion_current"
+  }
  },
  {
   "id": "nk-missile-tests",
@@ -2355,32 +2437,6 @@
   "watch": {
    "type": "headers",
    "url": "https://www.bok.or.kr"
-  }
- },
- {
-  "id": "un-panel-of-experts-reports",
-  "name": "UN Security Council 1718 Panel of Experts Reports Archive",
-  "publisher": "United Nations Security Council",
-  "url": "https://www.un.org/securitycouncil/sanctions/1718/panel_experts/reports",
-  "track": "economy",
-  "language": "en",
-  "category": "smuggling",
-  "description": "Complete collection of biannual final and midterm investigation reports (2010–2024) documenting ship-to-ship petroleum transfers, coal smuggling, overseas workers, and cyber heists.",
-  "format": "pdf-tables",
-  "access": "download",
-  "has_geo": true,
-  "research": {
-   "last_updated": "2024-03-07",
-   "maintenance": "dead",
-   "cadence": "permanently concluded",
-   "value": 4,
-   "checked": "2026-10-01"
-  },
-  "build_idea": "Extract coordinates of documented ship-to-ship (STS) transfer locations in the Yellow Sea and East China Sea into an interactive smuggling hotspot heat map.",
-  "usedBy": [],
-  "watch": {
-   "type": "headers",
-   "url": "https://www.un.org/securitycouncil/sanctions/1718/panel_experts/reports"
   }
  },
  {

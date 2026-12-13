@@ -13,6 +13,7 @@ import type { Lang } from '@/site/seo';
 import { localize } from '@/content/chrome';
 import { NUM_LOCALE, provinceName } from '@/content/countiesI18n';
 import { MAP_TEXT } from '@/content/mapI18n';
+import { WATER_PATHS } from '@/content/water';
 import type { MapSatSite } from '@/content/satLabels';
 import { type Basemap, type Data, type Focus, type Selection, loadData } from './types';
 import BasemapSwitch from './BasemapSwitch';
@@ -107,8 +108,14 @@ export default function MapExplorer({ lang = 'en', sat = {}, latest }: { lang?: 
     } catch {}
     // a link can ask for the satellite basemap: /map#county=KP0613&b=sat (the county pages' "Satellite view")
     if (new URLSearchParams(location.hash.slice(1)).get('b') === 'sat') setBase('satellite');
-    setSel(readHash());
-    const on = () => setSel(readHash());
+    // Water links name counties, not sites. Start with a clear map; pins can still be added by the reader.
+    if (new URLSearchParams(location.hash.slice(1)).get('shade') === 'water' && readHash()?.kind !== 'point') setVisible(new Set());
+    const on = () => {
+      setSel(readHash());
+      const key = new URLSearchParams(location.hash.slice(1)).get('shade');
+      setShade(SHADES.find((s) => s.id === key)?.id ?? 'incidents');
+    };
+    on();
     addEventListener('hashchange', on);
     return () => removeEventListener('hashchange', on);
   }, []);
@@ -122,18 +129,19 @@ export default function MapExplorer({ lang = 'en', sat = {}, latest }: { lang?: 
     // make sure the layer of a selected point is visible
     if (s?.kind === 'point') setVisible((v) => (v.has(s.layer) ? v : new Set([...v, s.layer])));
   }, []);
-  // The hash holds the selection and, while night lights are on, the year: #county=KP0101&y=2019
+  // Share a county with its shading or satellite date, e.g. #county=KP0405&shade=water.
   const latestYear = data?.lights.years.at(-1);
   useEffect(() => {
     if (!touched.current) return;
     const h = new URLSearchParams();
     if (sel) h.set(sel.kind === 'county' ? 'county' : sel.layer, sel.id);
+    if (shade !== 'incidents') h.set('shade', shade);
     if (overlays.has('lights') && year && year !== latestYear) h.set('y', String(year));
     const cropDates = data?.crops.provinces.KP?.season.map((s) => s.date) ?? [];
     if (overlays.has('crops') && cropStep !== cropDates.length - 1 && cropDates[cropStep]) h.set('d', cropDates[cropStep]);
     const s = h.toString();
     history.replaceState(null, '', s ? `#${s}` : location.pathname);
-  }, [sel, overlays, year, latestYear, cropStep, data]);
+  }, [sel, shade, overlays, year, latestYear, cropStep, data]);
 
   const toggle = (id: LayerId) =>
     setVisible((v) => {
@@ -302,7 +310,11 @@ export default function MapExplorer({ lang = 'en', sat = {}, latest }: { lang?: 
             <div className="chips">
               {SHADES.map((s) => {
                 return (
-                  <button key={s.id} type="button" className={`chip ${shade === s.id ? 'on' : ''}`} aria-pressed={shade === s.id} title={tx.shades[s.id].hint} onClick={() => setShade(s.id)}>
+                  <button key={s.id} type="button" className={`chip ${shade === s.id ? 'on' : ''}`} aria-pressed={shade === s.id} title={tx.shades[s.id].hint} onClick={() => {
+                    touched.current = true;
+                    setShade(s.id);
+                    if (overlays.has('crops') || overlays.has('lights')) setOverlays(new Set([...overlays].filter((o) => o === 'radar')));
+                  }}>
                     {tx.shades[s.id].label}
                   </button>
                 );
@@ -320,7 +332,10 @@ export default function MapExplorer({ lang = 'en', sat = {}, latest }: { lang?: 
                 ))}
               </div>
             )}
-            <p className="layer-hint">{tx.shades[shade].hint}</p>
+            <p className="layer-hint">
+              {tx.shades[shade].hint}
+              {shade === 'water' && <> <Link href={WATER_PATHS[lang]}>UNICEF →</Link></>}
+            </p>
           </div>
 
           <p className="layer-note">

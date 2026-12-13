@@ -19,6 +19,8 @@ export const ENTITY_LABEL: Record<string, T> = {
   hyesan: { en: 'Hyesan', ko: '혜산', ja: '恵山', zh: '惠山' },
   women: { en: 'Women', ko: '여성', ja: '女性', zh: '女性' },
   men: { en: 'Men', ko: '남성', ja: '男性', zh: '男性' },
+  inPerson: { en: 'In person', ko: '대면 상봉', ja: '対面', zh: '当面团聚' },
+  video: { en: 'Live video', ko: '화상 상봉', ja: 'ビデオ通話', zh: '实时视频团聚' },
   short: { en: 'Short range', ko: '단거리', ja: '短距離', zh: '短程' },
   medium: { en: 'Medium and intermediate range', ko: '준중거리·중거리', ja: '準中距離・中距離', zh: '中程和中远程' },
   icbm: { en: 'ICBM', ko: 'ICBM', ja: 'ICBM', zh: '洲际弹道导弹' },
@@ -170,11 +172,17 @@ export const SERIES_TEXT: Record<string, Record<Lang, { title: string; sub: stri
     ja: { title: '韓国にたどり着いた脱北者', sub: '毎年韓国に到着した脱北者の数（男女別）。', note: '韓国に到着した時点で数える。北朝鮮を出てから何年も後のこともある。2002年以降。それ以前の年は複数年の合計しか公表されていない。' },
     zh: { title: '抵达韩国的朝鲜人', sub: '每年逃出并抵达韩国的人数，按性别分列。', note: '按抵达韩国的时间统计，可能是离开朝鲜数年之后。数据从2002年开始；更早的年份只公布了多年合计数。' },
   },
+  'family-reunions': {
+    en: { title: 'Separated Korean families meeting again', sub: 'People from North and South Korea who met relatives in person or by live video each year.', note: 'Official meetings since 2000, both sides combined. Counts participants, not unique people across years. Letters and checks on relatives are excluded. Missing years are not zeros.' },
+    ko: { title: '다시 만난 남북 이산가족', sub: '매년 대면 또는 화상으로 가족을 만난 남북한 사람 수입니다.', note: '2000년 이후 당국이 주선한 상봉에 참여한 남북 인원을 합했습니다. 여러 해에 걸친 중복 참여를 제외한 수치는 아닙니다. 서신 교환과 생사 확인은 제외합니다. 빠진 연도는 0명이 아닙니다.' },
+    ja: { title: '再会した南北の離散家族', sub: '対面またはビデオ通話で家族に再会した北朝鮮と韓国の人の数です。', note: '2000年以降の当局主催の再会行事に参加した南北双方の延べ人数。複数年の重複は除いていません。手紙や安否確認は含みません。欠けている年はゼロを意味しません。' },
+    zh: { title: '朝韩离散家属重聚', sub: '每年通过见面或实时视频与家人团聚的朝鲜和韩国人数。', note: '2000年以来官方安排的团聚活动，合计双方参加人次，跨年未去重。不含书信往来和亲属生死确认。缺失年份不代表零人。' },
+  },
   'humanitarian-aid': {
-    en: { title: 'Humanitarian funding for North Korea', sub: 'Aid money reported to the UN each year, in millions of US dollars.', note: 'Money reported to the UN as received for humanitarian work in North Korea, by the year it was meant for. {year} is the year so far.' },
-    ko: { title: '대북 인도적 지원 자금', sub: '해마다 유엔에 보고된 지원 자금(백만 달러).', note: '북한에서의 인도적 활동을 위해 받은 것으로 유엔에 보고된 자금. 그 돈이 쓰일 연도별로 집계. {year}년은 올해 지금까지의 수치.' },
-    ja: { title: '北朝鮮への人道支援資金', sub: '毎年国連に報告された支援資金（百万ドル）。', note: '北朝鮮での人道支援活動のために受け取ったと国連に報告された資金を、充てられた年ごとに集計。{year}年は年初から現在までの数字。' },
-    zh: { title: '对朝人道主义援助资金', sub: '每年向联合国报告的援助资金，单位为百万美元。', note: '向联合国报告的、为在朝鲜开展人道主义工作而收到的资金，按资金所属年份统计。{year}年为年初至今的数字。' },
+    en: { title: 'Humanitarian funding for North Korea', sub: 'Aid money reported to the UN each year, in millions of US dollars.', note: 'Funding by intended year, including commitments, contributions and carry-over. It does not measure aid delivered. {year} is the year so far.' },
+    ko: { title: '대북 인도적 지원 자금', sub: '해마다 유엔에 보고된 지원 자금(백만 달러).', note: '약정액, 기여금, 이월액을 사용 예정 연도별로 집계합니다. 실제 전달된 지원 규모는 아닙니다. {year}년은 올해 지금까지의 수치입니다.' },
+    ja: { title: '北朝鮮への人道支援資金', sub: '毎年国連に報告された支援資金（百万ドル）。', note: '拠出の確約額、拠出済みの資金、繰越額を使途の対象年ごとに集計。実際に届いた支援の額ではありません。{year}年は年初から現在までの数字です。' },
+    zh: { title: '对朝人道主义援助资金', sub: '每年向联合国报告的援助资金，单位为百万美元。', note: '按计划使用年份统计，包括承诺款、捐款和结转资金。不代表实际送达的援助。{year}年为年初至今的数字。' },
   },
   'missile-launches': {
     en: { title: 'Missiles launched each year', sub: 'Every missile counts once, so a salvo of four is four.', note: 'Each missile counts once, so a salvo of four is four. Medium range includes intermediate-range and hypersonic glide missiles; "other" is submarine-launched missiles, satellite launches and unknown types. {year} runs to {date}.' },
@@ -358,12 +366,20 @@ export const CHART_UI: Record<Lang, Record<string, string>> = {
   },
 };
 
+/** Fixed historical window, so subsequent rounds do not change the comparison. */
+export const REUNION_CONTEXT: T = {
+  en: 'From 2000 through 2018, the two governments arranged meetings for 20,604 participants in person and 3,748 by video. In 2007 alone, 3,613 took part. In 2018, 833 did. The table we checked in December 2026 omitted 2024.',
+  ko: '2000~2018년 남북 당국이 주선한 대면 상봉에는 연인원 20,604명, 화상 상봉에는 3,748명이 참여했습니다. 2007년에는 총 3,613명, 2018년에는 833명이었습니다. 2026년 12월 확인한 원표에는 2024년 행이 없었습니다.',
+  ja: '2000～2018年に南北当局が主催した再会行事には対面で延べ20,604人、ビデオ通話で3,748人が参加しました。2007年は合計3,613人、2018年は833人です。2026年12月に確認した元の表には2024年の行がありませんでした。',
+  zh: '2000年至2018年，两国政府安排的团聚中，当面见面的有20,604人次，实时视频见面的有3,748人次。2007年合计3,613人次，2018年为833人次。2026年12月核查的原表缺少2024年的记录。',
+};
+
 /** How series are grouped on /data. */
 export const TOPICS: { id: string; title: T; series: string[] }[] = [
   {
     id: 'inside',
     title: { en: 'Inside North Korea today', ko: '오늘의 북한 내부', ja: '今の北朝鮮の内側', zh: '今天的朝鲜内部' },
-    series: ['won-per-dollar', 'rice-price', 'defector-arrivals', 'humanitarian-aid'],
+    series: ['won-per-dollar', 'rice-price', 'defector-arrivals', 'family-reunions', 'humanitarian-aid'],
   },
   {
     id: 'health',

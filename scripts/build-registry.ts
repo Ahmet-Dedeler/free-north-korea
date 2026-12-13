@@ -24,6 +24,7 @@ const USED_BY: Record<string, string[]> = {
   'nasa-gibs-black-marble-wmts': ['/map'],
   'us-ofac-sdn-dprk': ['/people', '/sanctions'],
   'un-sc-1718-sanctions-list': ['/people', '/sanctions'],
+  'un-panel-of-experts-reports': ['/water', '/library'],
 };
 
 /** Watch specs chosen by hand. Overpass: count elements instead of hashing the response (its `osm3s.timestamp`

@@ -4,6 +4,8 @@ import AsOf, { formatAsOf } from '@/components/AsOf';
 import Avatar from '@/components/Avatar';
 import { Ext } from '@/components/Ext';
 import { SourceCards, StatTile } from '@/components/Visual';
+import { WATER_PATHS } from '@/content/water';
+import { WATER_TEXT } from '@/content/waterI18n';
 import {
   LISTS,
   LIST_KEYS,
@@ -337,6 +339,7 @@ export default function SanctionsPage({ lang }: { lang: Lang }) {
           {t.stalled.map((p) => (
             <p key={p}>{p}</p>
           ))}
+          <Link href={`${WATER_PATHS[lang]}#projects`}>{WATER_TEXT[lang].title} →</Link>
         </div>
       </section>
 

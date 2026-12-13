@@ -6,12 +6,12 @@
     "url": "https://data.humdata.org/dataset/cod-ab-prk",
     "language": "en",
     "category": "Administrative Boundaries",
-    "description": "The standardized United Nations Common Operational Datasets for DPRK administrative levels 0 (country), 1 (11 provinces/special cities), and 2 (179 counties/cities). Features standard P-codes (KP01, KP0101, etc.) for direct linkage to humanitarian and demographic datasets.",
+    "description": "UN boundaries for 11 provinces and special cities and 179 counties and cities. The KP codes for linking to the census are now in the srcid fields.",
     "has_geo": true,
     "geo_detail": "polygon",
     "format": "geojson",
     "access": "download",
-    "endpoint": "https://data.humdata.org/dataset/0cd9579f-ca75-4af4-88e1-9c5fa0bbb7ab/resource/3481e99e-bf95-45d1-a057-46c7b2d46726/download/prk_admin_boundaries.geojson.zip",
+    "endpoint": "https://data.humdata.org/api/3/action/package_show?id=cod-ab-prk",
     "record_count": 179,
     "coverage": "2008-2024, North Korea nationwide",
     "last_updated": "2026-08-14",
@@ -23,7 +23,7 @@
     "value": 5,
     "build_idea": "Use as the primary administrative boundary layer for county-level choropleths (population density, night lights, crop stress, and defector origins) across the entire platform.",
     "verified": true,
-    "notes": "Admin 2 includes 179 units. Two Admin 2 units in COD-AB do not have matching tabular records in COD-PS due to minor 2008 census zoning differences, which can be cleanly bridged with a normalization lookup."
+    "notes": "2026-12-13: resolve prk_admin_boundaries.geojson.zip by name. All 179 adm2_srcid values match ADM2_PCODE. Two matched rows lack totals."
   },
   {
     "id": "hdx-ocha-cod-ps-prk",
@@ -32,7 +32,7 @@
     "url": "https://data.humdata.org/dataset/cod-ps-prk",
     "language": "en",
     "category": "Demographics",
-    "description": "County and province population statistics from the 2008 DPRK census formatted specifically for database/GIS linkage to COD-AB boundaries. Provides total, male, female, urban, and rural population counts for all 179 Admin 2 units.",
+    "description": "2008 census data for 179 county and city records. Two records have no population total. Blank values are not zeros.",
     "has_geo": true,
     "geo_detail": "admin-level",
     "format": "csv",
@@ -47,7 +47,7 @@
     "license": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
     "presentation": "Tabular CSV and Excel files available on HDX; no visual presentation or mapping provided.",
     "value": 5,
-    "build_idea": "Directly join to COD-AB GeoJSON polygons by ADM2_PCODE to render interactive county-level population and urbanization choropleths.",
+    "build_idea": "Join ADM2_PCODE to adm2_srcid in the latest COD-AB GeoJSON polygons.",
     "verified": true,
     "notes": "Total enumerated civilian population across the 179 counties is 23,275,627 (excluding institutional military personnel in barracks of 702,372)."
   },

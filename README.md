@@ -17,6 +17,7 @@ the history, and the groups you can actually help.
 **[Intel map](https://savenorthkorea.org/map)** ·
 **[North vs South](https://savenorthkorea.org/north-korea-vs-south-korea)** ·
 **[Data](https://savenorthkorea.org/data)** ·
+**[Water projects](https://savenorthkorea.org/water)** ·
 **[Take action](https://savenorthkorea.org/act)** ·
 **[X](https://x.com/freenorthkorea)**
 
@@ -30,9 +31,13 @@ be freed" gave you close to nothing. So this puts it all in one place, open sour
 
 | | | | | |
 |:-:|:-:|:-:|:-:|:-:|
-| **179** counties mapped | **24** political prison camps & prisons | **375** missile tests since 1984 | **28** open datasets | **158** sources watched weekly |
+| **179** counties mapped | **24** political prison camps & prisons | **375** missile tests since 1984 | **29** chart datasets | **161** sources watched weekly |
 
 ## What's inside
+
+In one county in 2016, water ran 24 hours a day in one village and five hours in town.
+[See the nine systems UNICEF evaluated](https://savenorthkorea.org/water), [find them on the map](https://savenorthkorea.org/map#shade=water)
+or [get the dated evidence as JSON](https://savenorthkorea.org/water.json). The project histories distinguish permission to import supplies from water reaching homes.
 
 <table>
   <tr>
@@ -63,7 +68,7 @@ be freed" gave you close to nothing. So this puts it all in one place, open sour
     <td width="50%" valign="top">
       <a href="https://savenorthkorea.org/data"><img src="docs/readme/data.jpg" alt="Charts and data"></a>
       <h3>📈 Charts & open data</h3>
-      Our World in Data style charts: market prices and the won since 2009, defector arrivals, aid, missiles,
+      Our World in Data style charts: market prices and the won since 2009, defector arrivals, <a href="https://savenorthkorea.org/data/family-reunions">family reunions</a>, reported aid funding, missiles,
       sanctions, night lights since 2013 and how green the fields are each season since 2001, from satellites.
       Every chart has a table, a CSV and a citation line.
     </td>
@@ -160,5 +165,7 @@ Missile data © James Martin Center for Nonproliferation Studies / NTI, via nagi
 MODIS, both computed in Google Earth Engine. Satellite images from Copernicus Sentinel-2 and Planet (Imagery © Planet Labs PBC). Ship data powered by [Global Fishing Watch](https://globalfishingwatch.org)
 (CC BY-NC 4.0). Share card photos: a street in Wonsan by Mario Micklisch (CC BY 2.0, a wide shot so no one is identifiable) and Panmunjom via Wikimedia Commons. Chart
 data from the sources named on each chart. Map coordinates from Wikipedia unless marked approximate.
+Water reports from UNICEF and the UN 1718 Committee, boundaries from UN OCHA via HDX, reunion statistics from South Korea’s Ministry of Unification via e-Nara.
+See the [source checks and update guide](docs/research/aid-evidence.md).
 
 Code is [Apache 2.0](LICENSE). Each dataset keeps its original license.

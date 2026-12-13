@@ -1,5 +1,5 @@
 // probe_petroleum.js
-// Compiles refined petroleum imports to DPRK: UNSCR 2397 Cap (500k barrels) vs. Officially Reported vs. Estimated Actual Deliveries.
+// Withdrawn 2026-12-13. Retain the rejected inputs for audit only, never as observations.
 
 import fs from 'node:fs';
 
@@ -56,7 +56,7 @@ const petroleumSeries = [
     estimated_actual_barrels_low: 1523000,
     estimated_actual_barrels_high: 1800000,
     sts_events_documented: 82, // 82 direct Nampo port discharges
-    source: "UN Panel of Experts Final Report S/2024/171"
+    source: "Rejected: S/2024/215 paragraphs 46-48 do not support this row."
   },
   {
     year: 2024,
@@ -65,7 +65,7 @@ const petroleumSeries = [
     estimated_actual_barrels_low: 1800000,
     estimated_actual_barrels_high: 2200000,
     sts_events_documented: 115,
-    source: "MSMT Inaugural Report (S/2025/340); White House NSC declassified intelligence"
+    source: "Rejected: MSMT/2025/1 paragraph 37 describes different windows and estimates."
   },
   {
     year: 2025,
@@ -74,7 +74,7 @@ const petroleumSeries = [
     estimated_actual_barrels_low: 2200000,
     estimated_actual_barrels_high: 2600000,
     sts_events_documented: 140,
-    source: "MSMT/2025/2 Report on Maritime Sanctions Violations"
+    source: "Rejected: MSMT/2025/2 concerns cyber and IT workers."
   },
   {
     year: 2026,
@@ -83,14 +83,16 @@ const petroleumSeries = [
     estimated_actual_barrels_low: 1800000,
     estimated_actual_barrels_high: 2100000, // Jan-Sept projected
     sts_events_documented: 95,
-    source: "MSMT/2026/1 Report (released Sept 16, 2026)"
+    source: "Rejected: MSMT/2026/1 concerns overseas labour."
   }
 ];
 
 const output = {
-  description: "DPRK Refined Petroleum Imports: UNSCR 2397 Cap vs. Reported vs. Estimated Deliveries (2018-2026)",
+  description: "Withdrawn: unsupported petroleum estimates. Do not chart or cite. See docs/research/aid-evidence.md.",
+  verified: false,
   unit: "Barrels",
-  series: petroleumSeries
+  series: [],
+  rejectedInputs: petroleumSeries
 };
 
 fs.writeFileSync("docs/research/charts/samples/money/petroleum_transfers_yearly.json", JSON.stringify(output, null, 2));

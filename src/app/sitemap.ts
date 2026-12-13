@@ -18,6 +18,7 @@ import { MAP_PATHS } from '@/content/mapI18n';
 import { KIM_FAMILY_PATHS } from '@/content/kimFamilyI18n';
 import { KIM_WATCH, KIM_WATCH_PATHS } from '@/content/kimWatch';
 import { WATCH_PATHS } from '@/content/watch';
+import { WATER_PATHS, WATER_UPDATED } from '@/content/water';
 import { LIBRARY_PATHS } from '@/content/libraryI18n';
 import { MILITARY_PATHS } from '@/content/military';
 import { MISSILE_LIST_PATHS } from '@/content/missileList';
@@ -79,6 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
     ...Object.values(KIM_WATCH_PATHS).map((p) => ({ url: absolute(p), lastModified: KIM_WATCH.fetched, priority: 0.8, alternates: alternates(KIM_WATCH_PATHS) })),
     ...Object.values(WATCH_PATHS).map((p) => ({ url: absolute(p), lastModified: KIM_WATCH.fetched, priority: 0.8, alternates: alternates(WATCH_PATHS) })),
+    ...Object.values(WATER_PATHS).map((p) => ({ url: absolute(p), lastModified: WATER_UPDATED, priority: 0.8, alternates: alternates(WATER_PATHS) })),
     ...Object.values(SANCTIONS_PATHS).map((p) => ({ url: absolute(p), lastModified: SANCTIONS.fetched, priority: 0.8, alternates: alternates(SANCTIONS_PATHS) })),
     ...Object.values(SHIPS_PATHS).map((p) => ({ url: absolute(p), lastModified: SHIPS.fetched, priority: 0.7, alternates: alternates(SHIPS_PATHS) })),
     ...Object.values(TWO_KOREAS_PATHS).map((p) => ({ url: absolute(p), lastModified: SERIES_BUILT, priority: 0.9, alternates: alternates(TWO_KOREAS_PATHS) })),

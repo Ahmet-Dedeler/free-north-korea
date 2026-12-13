@@ -49,13 +49,18 @@ All verified facts live in typed structures under `src/content/` and `data/`.
 - `scripts/build-sanctions.ts` downloads the official lists: the United Nations 1718 Sanctions Committee entries, the US Treasury OFAC DPRK programs, and the UK, EU and Japan lists. `scripts/sanctions/match.ts` then works out which entries on different lists are the same target.
 - The script refuses to write if the UN or US list looks truncated; a national list that fails keeps its previous copy. Output goes to `data/sanctions.json` with the download date, and a weekly GitHub Action reruns it.
 
+### What reached people
+- [Water projects](https://savenorthkorea.org/water) uses one set of dated observations (`src/content/water.ts`) for the page, `/water.json`, county dossiers and the `#shade=water` map. No facility coordinates. A shaded county has a report, not a measured level of access.
+- [Family reunions](https://savenorthkorea.org/data/family-reunions) counts people who met, not people who applied or checked on relatives. The chart separates in-person from live video meetings. Missing years stay missing.
+- [Source checks](docs/research/aid-evidence.md) explain how to match project stages, reproduce the chart and check for updates.
+
 ### Scheduled Data Jobs
 Two GitHub Actions keep the site current without a backend. Each job commits only when its data changed, and every
 file carries the date it was fetched so the page can show how old it is.
 - **Every 3 hours** (`event-wire.yml`): USGS earthquake readings around North Korea (`data/seismic.json`), Japan
   Ministry of Defense missile launch reports (`data/launch-reports.json`) and KCNA's reports of Kim Jong Un's public
   appearances (`data/kimwatch.json`, always labelled as the regime's claim).
-- **Weekly** (`check-sources.yml`): every cited source checked for changes or dead links (`/sources`), the sanctions
+- **Weekly** (`check-sources.yml`): registered sources checked for changes or dead links (`/sources`), the sanctions
   lists, new missile tests, the chart datasets (`data/series/`), Sentinel-2 satellite images of the camps and
   nuclear/missile sites (`public/img/sentinel/`), and a full Kim Watch refresh.
 

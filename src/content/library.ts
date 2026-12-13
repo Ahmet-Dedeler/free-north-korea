@@ -357,7 +357,7 @@ export const SHELVES: { id: ShelfId; title: string; intro: string; items: Item[]
         title: 'UN OHCHR report on the decade since the Commission of Inquiry',
         by: 'United Nations',
         year: 2025,
-        url: 'https://www.hrw.org/news/2025/09/16/north-korea-lost-decade-of-rights-abuses',
+        url: 'https://digitallibrary.un.org/record/4093396/files/A_HRC_60_58-EN.pdf',
         note: 'Over 300 interviews. Found more surveillance, forced labor and executions since 2014.',
       },
       {
@@ -413,7 +413,7 @@ export const SHELVES: { id: ShelfId; title: string; intro: string; items: Item[]
         title: 'Final Report of the UN Panel of Experts on DPRK Sanctions',
         by: 'United Nations Security Council',
         year: 2024,
-        url: 'https://www.undocs.org/S/2024/171',
+        url: 'https://docs.un.org/en/S/2024/215',
         note: 'The final investigative report on sanctions evasion, maritime ship-to-ship transfers, and arms deals before the Russian veto ended the mandate.',
       },
       {

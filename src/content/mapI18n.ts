@@ -166,6 +166,7 @@ export const MAP_TEXT: Record<Lang, MapText> = {
       population: { label: 'Population', hint: 'People per county (2008 census)' },
       detention: { label: 'Detention facilities', hint: 'Known detention and security facilities per county' },
       markets: { label: 'Markets', hint: 'Official markets per county' },
+      water: { label: 'Water projects', hint: 'Counties in selected water reports, 2016–2026. Shading does not measure access. Tap a county for the evidence.' },
       none: { label: 'Nothing', hint: 'Plain map' },
     },
     tips: {
@@ -298,6 +299,7 @@ export const MAP_TEXT: Record<Lang, MapText> = {
       population: { label: '인구', hint: '시·군별 인구 (2008년 총조사)' },
       detention: { label: '구금 시설', hint: '시·군별로 알려진 구금·보위 시설' },
       markets: { label: '시장', hint: '시·군별 공식 시장' },
+      water: { label: '식수 지원', hint: '2016~2026년 일부 급수 보고서에 나온 시·군입니다. 음영은 보급률이 아닙니다. 시·군을 누르면 근거를 볼 수 있습니다.' },
       none: { label: '없음', hint: '기본 지도' },
     },
     tips: {
@@ -430,6 +432,7 @@ export const MAP_TEXT: Record<Lang, MapText> = {
       population: { label: '人口', hint: '市・郡ごとの人口（2008年国勢調査）' },
       detention: { label: '拘束施設', hint: '市・郡ごとに知られている拘束・保衛施設' },
       markets: { label: '市場', hint: '市・郡ごとの公式市場' },
+      water: { label: '給水支援', hint: '2016～2026年の給水報告から選んだ市・郡。色は普及率ではありません。市・郡を選ぶと詳細が分かります。' },
       none: { label: 'なし', hint: '基本の地図' },
     },
     tips: {
@@ -562,6 +565,7 @@ export const MAP_TEXT: Record<Lang, MapText> = {
       population: { label: '人口', hint: '各市郡人口（2008年人口普查）' },
       detention: { label: '拘押设施', hint: '各市郡已知的拘押和保卫设施' },
       markets: { label: '市场', hint: '各市郡的官方市场' },
+      water: { label: '供水援助', hint: '2016至2026年部分供水报告涉及的市郡。阴影不代表供水普及率。点选市郡查看依据。' },
       none: { label: '无', hint: '基础地图' },
     },
     tips: {

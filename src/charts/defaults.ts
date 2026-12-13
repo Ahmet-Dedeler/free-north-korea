@@ -28,6 +28,7 @@ export const DEFAULTS: Record<string, ChartOptions> = {
   'won-per-dollar': { log: true },
   'rice-price': { log: true },
   'defector-arrivals': { kind: 'stacked' },
+  'family-reunions': { kind: 'stacked' },
   'humanitarian-aid': { kind: 'bar' },
   'missile-launches': { kind: 'stacked', from: 1984 },
   'un-sanctions-listings': { kind: 'stacked' },

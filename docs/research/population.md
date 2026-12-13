@@ -18,7 +18,7 @@ Over 40 potential repositories across English, Korean (한국어), and Japanese 
 
 | Rank | Source ID | Name | Publisher | Value | Format | Key Endpoint / Link |
 |---|---|---|---|---|---|---|
-| **1** | `hdx-ocha-cod-ab-prk` & `hdx-ocha-cod-ps-prk` | Subnational Administrative Boundaries (COD-AB) & 2008 Population Statistics (COD-PS) | OCHA ROAP / HDX | **5/5** | GeoJSON, CSV | [COD-AB GeoJSON](https://data.humdata.org/dataset/0cd9579f-ca75-4af4-88e1-9c5fa0bbb7ab/resource/3481e99e-bf95-45d1-a057-46c7b2d46726/download/prk_admin_boundaries.geojson.zip) / [COD-PS CSV](https://data.humdata.org/dataset/0b26b6ed-8bcb-4c9a-9c69-ba3df48162c4/resource/f21a15b9-2ccb-4917-985f-1ab64c379526/download/prk_pop_adm2_v2.csv) |
+| **1** | `hdx-ocha-cod-ab-prk` & `hdx-ocha-cod-ps-prk` | Subnational Administrative Boundaries (COD-AB) & 2008 Population Statistics (COD-PS) | OCHA ROAP / HDX | **5/5** | GeoJSON, CSV | [COD-AB resources](https://data.humdata.org/api/3/action/package_show?id=cod-ab-prk) / [COD-PS resources](https://data.humdata.org/api/3/action/package_show?id=cod-ps-prk) |
 | **2** | `mou-nkinfo-nkmap-fastapi` | NKMap GIS & FastAPI Point of Interest Search Backend | ROK Ministry of Unification (통일부 북한정보포털) | **5/5** | JSON REST API | `https://nkinfo.unikorea.go.kr/nkp/search/nkmapSearchFastApi.do?q=평양` |
 | **3** | `nasa-gibs-black-marble-wmts` | VIIRS Black Marble Nighttime Lights WMTS Tile Service | NASA ESDIS / GIBS | **5/5** | Raster WMTS Tiles | `https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png` |
 | **4** | `kontur-population-h3-dprk` | Population Density for 400m H3 Hexagons | Kontur / HDX | **5/5** | GeoPackage | [Kontur H3 Geopackage](https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_KP_20231101.gpkg.gz) |
@@ -32,7 +32,7 @@ Over 40 potential repositories across English, Korean (한국어), and Japanese 
 ### Analysis of Top 10 Sources
 
 1. **HDX / OCHA COD-AB & COD-PS (`hdx-ocha-cod-ab-prk`, `hdx-ocha-cod-ps-prk`)**  
-   *Why it ranks #1:* This is the operational backbone for all subnational mapping in North Korea. COD-AB supplies 179 Admin 2 county/city polygons with standardized P-codes (`KP01`, `KP0101`, etc.), and COD-PS supplies the corresponding 2008 field census demographic table (Total, Male, Female, Urban, Rural). They join 1-to-1 cleanly, enabling immediate county-level choropleths.
+   *Join checked 2026-12-13:* All 179 COD-AB county polygons match COD-PS rows on `adm2_srcid` = `ADM2_PCODE`. The new `adm2_pcode` values start with `PRK.`, not `KP`. Two totals are blank. See [crosswalk details](aid-data-sources.md).
 2. **Ministry of Unification NKMap FastAPI Backend (`mou-nkinfo-nkmap-fastapi`)**  
    *Why it ranks #2:* Hidden behind the Unification Ministry's newly launched VWorld-powered single-page application (`https://nkinfo.unikorea.go.kr/NKMap/`), this live JSON endpoint (`/nkp/search/nkmapSearchFastApi.do?q=...`) provides coordinates (Korean Central Belt TM/GRS80) and rich descriptive dossiers for over 2,500 North Korean facilities—hospitals, factories, department stores, theaters, schools, and administrative borders. It is live, fast, and completely unindexed in Western OSINT tools.
 3. **NASA GIBS VIIRS Black Marble WMTS (`nasa-gibs-black-marble-wmts`)**  

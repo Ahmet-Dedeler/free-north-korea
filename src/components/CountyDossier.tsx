@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Building, Building2, Lock, MapPin, Ruler, Satellite, ShieldAlert, Store, Table, Users } from 'lucide-react';
 import CampCard from '@/components/CampCard';
+import CountyWater from '@/components/CountyWater';
 import Locator from '@/components/Locator';
 import PlaceCard from '@/components/PlaceCard';
 import { SourceCards, StatTile } from '@/components/Visual';
@@ -215,6 +216,7 @@ export default async function CountyDossier({ lang, slug }: { lang: Lang; slug: 
         </Link>
       </p>
 
+      <CountyWater lang={lang} pcode={county.pcode} />
       <div className="dx-grid">
         <SeenFromSpace pcode={county.pcode} lang={lang} />
         <section className="panel">

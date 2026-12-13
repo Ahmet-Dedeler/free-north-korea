@@ -9,7 +9,7 @@ import type { Lang } from '@/site/seo';
  */
 const TRANSLATED = new Set([
   'about', 'act', 'camps', 'map', 'counties', 'data', 'kim-family-tree', 'kim-watch', 'library', 'military', 'north-korea-vs-south-korea',
-  'organizations', 'people', 'places', 'sanctions', 'sources', 'watch',
+  'organizations', 'people', 'places', 'sanctions', 'sources', 'watch', 'water',
 ]);
 
 export const LANG_PREFIXES: Lang[] = ['ko', 'ja', 'zh'];
@@ -105,6 +105,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
       ['/act', 'Take action'],
       ['/organizations', 'Organizations'],
       [LEARN.help, 'How to help'],
+      ['/water', 'Does water aid reach people?'],
       ['/about', 'About this site'],
     ],
     contribute: 'Contribute on GitHub',
@@ -157,6 +158,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
       ['/act', '행동하기'],
       ['/organizations', '단체'],
       [LEARN.help, '도울 수 있는 방법'],
+      ['/water', '식수 지원은 주민에게 닿을까요?'],
       ['/about', '이 사이트에 대해'],
     ],
     contribute: 'GitHub에서 참여하기',
@@ -209,6 +211,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
       ['/act', '行動する'],
       ['/organizations', '団体'],
       [LEARN.help, '支援の方法'],
+      ['/water', '給水支援は住民に届くのか？'],
       ['/about', 'このサイトについて'],
     ],
     contribute: 'GitHubで参加する',
@@ -260,6 +263,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
       ['/act', '采取行动'],
       ['/organizations', '组织'],
       [LEARN.help, '如何帮助'],
+      ['/water', '供水援助到了居民家中吗？'],
       ['/about', '关于本站'],
     ],
     contribute: '在 GitHub 上参与',

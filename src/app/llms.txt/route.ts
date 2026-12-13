@@ -13,6 +13,7 @@ export const dynamic = 'force-static';
 /** Pages worth reading, with what an agent finds there. Every one also exists under /ko, /ja and /zh. */
 const PAGES: [path: string, title: string, about: string][] = [
   ['/act', 'Act', 'What one person can do: fund rescues, send information in, press governments, with costs and links.'],
+  ['/water', 'Does water aid reach people in North Korea?', 'UNICEF field visits, hours of running water and estimated costs. UN approvals, deliveries and reported access are separate.'],
   ['/north-korea-vs-south-korea', 'North Korea vs South Korea', 'The two Koreas compared on income, health, food, freedom and more, with charts and sources.'],
   ['/camps', 'Prison camps', 'The political prison camps and prisons: location, status, estimated prisoners, satellite views.'],
   ['/people', 'People', 'Leaders, officials and family members, with roles, sanctions and sourced claims.'],
@@ -25,7 +26,7 @@ const PAGES: [path: string, title: string, about: string][] = [
   ['/organizations', 'Organizations', 'Groups that help North Koreans: rescue, information, documentation, advocacy.'],
   ['/library', 'Library', 'Books, films and reports about North Korea.'],
   ['/places', 'Places', 'Nuclear, missile, regime, border and economic sites, with coordinates and satellite views.'],
-  ['/counties', 'Counties', 'All 179 counties and cities: 2008 census population, abuses documented by NKDB, detention sites and markets.'],
+  ['/counties', 'Counties', 'All 179 counties and cities: 2008 census population, abuses documented by NKDB, detention sites, markets and selected water projects.'],
   ['/data', 'Data', 'All chart datasets (economy, health, food, freedom, military), each with a table and CSV.'],
   ['/sources', 'Sources', 'Every source the site uses, checked weekly for changes and dead links.'],
 ];
@@ -61,6 +62,7 @@ export function GET() {
     '',
     '## Data and API',
     '',
+    `- [Water evidence JSON](${absolute('/water.json')}): dated observations by county with PDF page citations. Do not sum targets or read historical field visits as current coverage.`,
     `- [People API](${absolute('/api/people')}): every person as JSON. One person: \`/api/people/{id}\`. OpenAPI description: ${absolute('/openapi.json')}`,
     ...SERIES.map((s) => `- [${SERIES_TEXT[s.id]?.en.title ?? s.id}](${absolute(mdPath(dataPath('en', s.id)))}): ${SERIES_TEXT[s.id]?.en.sub ?? ''} CSV: ${REPO_URL}/blob/main/data/series/csv/${s.id}.csv`),
     `- [Sitemap](${absolute('/sitemap.xml')}): every page in every language.`,

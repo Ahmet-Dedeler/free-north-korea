@@ -37,7 +37,7 @@ export default function AsOf({ date, label, lang = 'en', staleAfter = 2 }: { dat
     <span className={`asof ${stale ? 'stale' : ''}`}>
       <CalendarDays size={12} aria-hidden="true" />
       {label ?? t.from} {formatAsOf(date, t.locale)}
-      {stale && <em>{t.stale}</em>}
+      {stale && <> <em>{t.stale}</em></>}
     </span>
   );
 }

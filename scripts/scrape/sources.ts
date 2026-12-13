@@ -10,7 +10,7 @@
 //   admin         UN OCHA COD-AB boundaries + COD-PS 2008 census population (HDX)
 //   provocations  CSIS provocations database, daily mirror by Matt Stiles (GitHub)
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 
 const UA = 'free-north-korea data pipeline (+https://github.com/Ahmet-Dedeler/free-north-korea)';
@@ -26,6 +26,13 @@ function save(source: string, file: string, data: unknown) {
   writeFileSync(`data/raw/${source}/${file}`, JSON.stringify(data, null, 1) + '\n');
 }
 const meta = (url: string, extra: Record<string, unknown> = {}) => ({ scrapedAt: new Date().toISOString(), url, ...extra });
+
+async function hdxResource(dataset: string, name: string) {
+  const pkg = await (await get(`https://data.humdata.org/api/3/action/package_show?id=${dataset}`)).json();
+  const resource = pkg.result.resources.find((r: { name: string }) => r.name === name);
+  if (!resource || new URL(resource.url).origin !== 'https://data.humdata.org') throw new Error(`Missing HDX resource: ${name}`);
+  return resource.url as string;
+}
 
 const SCRAPERS: Record<string, () => Promise<string>> = {
   async nkpd() {
@@ -142,20 +149,32 @@ const SCRAPERS: Record<string, () => Promise<string>> = {
   },
 
   async admin() {
-    const ab = 'https://data.humdata.org/dataset/0cd9579f-ca75-4af4-88e1-9c5fa0bbb7ab/resource/3481e99e-bf95-45d1-a057-46c7b2d46726/download/prk_admin_boundaries.geojson.zip';
-    const ps = 'https://data.humdata.org/dataset/0b26b6ed-8bcb-4c9a-9c69-ba3df48162c4/resource/f21a15b9-2ccb-4917-985f-1ab64c379526/download/prk_pop_adm2_v2.csv';
+    const ab = await hdxResource('cod-ab-prk', 'prk_admin_boundaries.geojson.zip');
+    const ps = await hdxResource('cod-ps-prk', 'prk_pop_adm2_v2.csv');
     const dir = mkdtempSync(`${tmpdir()}/fnk-admin-`);
     writeFileSync(`${dir}/ab.zip`, Buffer.from(await (await get(ab)).arrayBuffer()));
-    execFileSync('unzip', ['-o', '-q', `${dir}/ab.zip`, '-d', dir]);
-    // simplify the county polygons for the web (1.6 MB → ~200 KB) and keep only the fields we use
-    mkdirSync('data/raw/admin', { recursive: true });
-    for (const lvl of ['1', '2']) {
-      execFileSync('npx', ['mapshaper', `${dir}/prk_admin${lvl}.geojson`, '-simplify', '8%', 'keep-shapes', '-filter-fields', lvl === '1' ? 'adm1_name,adm1_name1,adm1_pcode,area_sqkm' : 'adm2_name,adm2_name1,adm2_pcode,adm1_name,adm1_pcode,area_sqkm', '-o', `data/raw/admin/admin${lvl}.geojson`, 'precision=0.0001', 'force'], { stdio: 'ignore' });
-    }
+    execFileSync('unzip', ['-q', `${dir}/ab.zip`, 'prk_admin1.geojson', 'prk_admin2.geojson', '-d', dir]);
     const csv = (await (await get(ps)).text()).replace(/^﻿/, '');
     const [head, ...lines] = csv.trim().split(/\r?\n/);
     const cols = head.split(',');
     const pop = lines.map((l) => Object.fromEntries(l.split(',').map((v, i) => [cols[i], /^\d+$/.test(v) ? Number(v) : v])));
+    // HDX moved the KP codes used by the census, deep links and time series into srcid.
+    // Keep both identifiers and verify the full crosswalk before replacing either layer.
+    for (const lvl of [1, 2]) {
+      const key = `adm${lvl}`;
+      const names = new Map(pop.map((p) => [p[`ADM${lvl}_PCODE`], p[`ADM${lvl}_EN`]]));
+      const raw = JSON.parse(readFileSync(`${dir}/prk_admin${lvl}.geojson`, 'utf8'));
+      const expected = lvl === 1 ? 11 : 179;
+      if (names.size !== expected || raw.features.length !== expected) throw new Error(`Check ${key} coverage`);
+      for (const { properties: p } of raw.features) {
+        const code = p[`${key}_srcid`];
+        if (!code || names.get(code) !== p[`${key}_name`] || !names.delete(code)) throw new Error(`Check ${key} join: ${code}`);
+      }
+      const fields = 'adm1_name,adm1_name1,adm1_pcode,adm1_srcid,area_sqkm' + (lvl === 2 ? ',adm2_name,adm2_name1,adm2_pcode,adm2_srcid' : '');
+      execFileSync('npx', ['--no-install', 'mapshaper', `${dir}/prk_admin${lvl}.geojson`, '-simplify', '8%', 'keep-shapes', '-filter-fields', fields, '-o', `${dir}/admin${lvl}.geojson`, 'precision=0.0001'], { stdio: 'ignore' });
+    }
+    mkdirSync('data/raw/admin', { recursive: true });
+    for (const lvl of [1, 2]) copyFileSync(`${dir}/admin${lvl}.geojson`, `data/raw/admin/admin${lvl}.geojson`);
     save('admin', 'population.json', { ...meta(ps, { boundaries: ab, note: '2008 DPRK census (UNFPA-supported), civilian population by county' }), counties: pop });
     return `${pop.length} counties with population`;
   },
@@ -177,4 +196,3 @@ for (const [name, run] of Object.entries(SCRAPERS)) {
     console.log(`${name.padEnd(14)} FAILED: ${(e as Error).message}`);
   }
 }
-

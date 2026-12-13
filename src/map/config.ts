@@ -33,7 +33,7 @@ export const LAYERS: LayerDef[] = [
   { id: 'escape-route', group: 'Escape', color: '#2563eb', on: false, size: [4, 6] },
 ];
 
-export type Shade = 'none' | 'incidents' | 'density' | 'population' | 'markets' | 'detention';
+export type Shade = 'none' | 'incidents' | 'density' | 'population' | 'markets' | 'detention' | 'water';
 
 export const SHADES: { id: Shade; stops?: number[] }[] = [
   { id: 'incidents', stops: [0, 5, 20, 60, 150, 300] },
@@ -41,6 +41,7 @@ export const SHADES: { id: Shade; stops?: number[] }[] = [
   { id: 'population', stops: [0, 50_000, 100_000, 200_000, 400_000, 1_000_000] },
   { id: 'detention', stops: [0, 1, 2, 4, 8, 15] },
   { id: 'markets', stops: [0, 1, 2, 4, 8, 15] },
+  { id: 'water' },
   { id: 'none' },
 ];
 

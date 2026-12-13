@@ -80,7 +80,8 @@ export const ABOUT_TEXT: Record<Lang, AboutText> = {
       'Satellite pictures of the camps and military sites are our own cuts of free Sentinel-2 imagery from Copernicus, plus sharper PlanetScope images from Planet going back to 2016.',
       'Camp locations, human rights records and missile tests come from documentation groups and researchers (NKDB, HRNK, the CNS missile database). Their numbers keep their names on them.',
       'Facts about people come from Wikidata and official lists. A claim is dropped if its source page doesn’t load or doesn’t say it.',
-      'A weekly job checks every source link for changes, moves and dead pages, and shows the result on the Sources page.',
+      'For water projects we compare UN approvals with UNICEF reports by hand. We count family reunions from South Korea’s official tables, excluding letters and checks on relatives.',
+      'A weekly job checks links in our source list for changes, moves and dead pages, and shows the result on the Sources page.',
     ],
     leftOut:
       'Some things are left out on purpose: no one’s home, no exact execution or burial sites, no incident stories that could identify a person. Those only appear as counts per county.',
@@ -131,7 +132,8 @@ export const ABOUT_TEXT: Record<Lang, AboutText> = {
       '수용소와 군사 시설의 위성 사진은 코페르니쿠스의 무료 Sentinel-2 영상을 우리가 직접 잘라 낸 것이고, 2016년까지 거슬러 올라가는 플래닛의 더 선명한 PlanetScope 영상도 함께 씁니다.',
       '수용소 위치, 인권 기록, 미사일 시험은 기록 단체와 연구자들(NKDB, HRNK, CNS 미사일 데이터베이스)의 자료입니다. 그들의 숫자에는 그들의 이름을 붙여 둡니다.',
       '인물에 관한 사실은 위키데이터와 공식 명단에서 가져옵니다. 출처 페이지가 열리지 않거나 그 내용이 없으면 그 주장은 뺍니다.',
-      '매주 모든 출처 링크가 바뀌었는지, 옮겨졌는지, 사라졌는지 확인하고 그 결과를 출처 페이지에 보여 줍니다.',
+      '급수 사업은 유엔 승인서와 유니세프 보고서를 직접 대조합니다. 이산가족 상봉은 한국 정부 통계에서 서신 교환과 생사 확인을 빼고 집계합니다.',
+      '매주 출처 목록의 링크가 바뀌었는지, 옮겨졌는지, 사라졌는지 확인하고 그 결과를 출처 페이지에 보여 줍니다.',
     ],
     leftOut:
       '일부러 빼는 것도 있습니다. 누군가의 집, 정확한 처형 장소나 매장지, 사람을 알아볼 수 있는 사건 이야기는 싣지 않습니다. 이런 것은 시·군별 건수로만 나옵니다.',
@@ -182,7 +184,8 @@ export const ABOUT_TEXT: Record<Lang, AboutText> = {
       '収容所や軍事施設の衛星画像は、コペルニクスの無料のSentinel-2画像を私たちが切り出したものと、2016年までさかのぼるプラネット社のより鮮明なPlanetScope画像です。',
       '収容所の位置、人権の記録、ミサイル発射は、記録団体や研究者（NKDB、HRNK、CNSのミサイルデータベース）の資料です。彼らの数字には彼らの名前を付けています。',
       '人物についての事実はウィキデータと公式のリストから取ります。出典のページが開かない、またはその内容が書かれていなければ、その主張は外します。',
-      '毎週、すべての出典リンクが変わっていないか、移動していないか、消えていないかを確認し、結果を出典のページに載せています。',
+      '給水事業は国連の承認書とユニセフの報告を手作業で照合します。離散家族の再会は韓国政府の統計から手紙と安否確認を除いて集計します。',
+      '毎週、出典一覧のリンクが変わっていないか、移動していないか、消えていないかを確認し、結果を出典のページに載せています。',
     ],
     leftOut:
       'あえて載せないものもあります。誰かの自宅、正確な処刑場所や埋葬地、個人を特定できる事件の話は載せません。それらは市・郡ごとの件数としてだけ表示します。',
@@ -233,7 +236,8 @@ export const ABOUT_TEXT: Record<Lang, AboutText> = {
       '收容所和军事设施的卫星图片，是我们自己从哥白尼计划免费的 Sentinel-2 影像中截取的，另有 Planet 公司更清晰的 PlanetScope 图像，可追溯到2016年。',
       '收容所位置、人权记录和导弹试射来自记录机构和研究者（NKDB、HRNK、CNS 导弹数据库）。他们的数字会标上他们的名字。',
       '关于人物的事实来自维基数据和官方名单。如果出处页面打不开，或者页面上没有这项说法，就会把它删掉。',
-      '每周有一个任务检查所有出处链接是否改动、搬家或失效，结果公布在“来源”页面。',
+      '我们人工核对联合国批准函和联合国儿童基金会的供水报告。离散家属团聚人数来自韩国政府统计，不含书信和亲属生死确认。',
+      '每周检查来源清单中的链接是否改动、搬家或失效，结果公布在“来源”页面。',
     ],
     leftOut:
       '有些内容是故意不放的：任何人的住处、确切的处决地点或埋葬地点，以及可能认出某个人的事件经过。这些只以每个市郡的数量出现。',

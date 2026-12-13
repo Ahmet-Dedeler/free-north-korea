@@ -579,7 +579,7 @@ sources = [
         "record_count": 28,
         "coverage": "2010-2024; global DPRK sanctions evasion operations",
         "last_updated": "2024-03-07",
-        "last_updated_evidence": "Final Panel of Experts report S/2024/171 before Russian veto ended panel mandate on April 30, 2024",
+        "last_updated_evidence": "Final Panel of Experts report S/2024/215. The mandate expired on 30 April 2024 after Russia vetoed renewal.",
         "maintenance": "dead",
         "update_cadence": "permanently concluded",
         "license": "Public UN Document",

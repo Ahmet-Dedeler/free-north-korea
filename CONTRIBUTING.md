@@ -25,6 +25,7 @@ Because North Korean defectors, families, and networks face extreme risks, the f
 - **Missile explorer:** `src/missiles/` (CNS missile launch database visualization).
 - **Sanctions:** `data/sanctions.json` (built weekly from the official UN 1718, US OFAC, UK, EU and Japan lists; do not edit by hand).
 - **Charts and data:** `data/series/` (built weekly by `scripts/build-series.ts`; hand-checked numbers go in `data/series/curated/` with their source URL).
+- **Water and family contact:** See [the review log](docs/research/aid-evidence.md). For a project update, include the public report, PDF page, date, county and what changed. Append the new stage to `src/content/water.ts` and update all four languages. Never count a target, an approval or a shipment as people reached. No private names or addresses.
 
 ## Multilingual requirements
 

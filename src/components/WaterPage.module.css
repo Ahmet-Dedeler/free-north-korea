@@ -1,0 +1,251 @@
+.story {
+  font-size: 16px;
+  line-height: 1.57;
+  color: var(--ink-body);
+  --water-display: var(--font-anton), sans-serif;
+}
+.story header > p:first-child, .links, .project h3, .project h3 a, .map figcaption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.story header svg, .story h3 a {
+  color: var(--accent);
+}
+.story header h1 {
+  max-width: 19em;
+  font-size: clamp(34px, 5vw, 56px);
+  text-wrap: balance;
+  color: var(--ink);
+}
+.story header :global(.lede) {
+  max-width: 46em;
+}
+.story :is(section, li) {
+  scroll-margin-top: calc(var(--bar-h) + 18px);
+}
+.field, .projects {
+  display: grid;
+  grid-template-columns: 36fr 64fr;
+  gap: clamp(22px, 4vw, 54px);
+  margin: 32px 0;
+  align-items: center;
+}
+.finding {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 730;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.chart {
+  margin: 0;
+  background: var(--night);
+  color: var(--night-ink-2);
+  padding: clamp(14px, 2.3vw, 30px);
+  border-radius: 18px;
+  font-size: 13px;
+}
+.chart figcaption {
+  color: var(--night-ink);
+  font-size: 18px;
+  font-weight: 700;
+}
+.chart ol, .project ol {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+}
+.chart li a {
+  display: grid;
+  grid-template-columns: 7em 1fr 5.8em;
+  align-items: center;
+  min-height: 40px;
+  color: var(--night-ink);
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  line-height: 1.3;
+}
+.chart li:is(:hover, :focus-within, :target) {
+  background: var(--night-line);
+  outline: 4px solid var(--night-line);
+  border-radius: 3px;
+}
+.chart small {
+  display: block;
+  font-size: 0.88em;
+  color: var(--night-ink-2);
+}
+.chart strong {
+  text-align: right;
+}
+.track {
+  display: block;
+  height: 21px;
+  background: var(--night-line);
+  mask: repeating-linear-gradient(90deg, black 0 calc(100% / 24 - 2px), transparent 0 calc(100% / 24));
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: var(--water-supply);
+}
+.chart p {
+  margin: 15px 0 5px;
+}
+.chart > span, .cost p span {
+  display: inline-block;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.chart > span a {
+  color: var(--night-ink-2);
+  text-decoration: underline;
+}
+.cost {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0 40px;
+  align-items: center;
+  background: linear-gradient(120deg, var(--glow-3), var(--sel-bg));
+  border-radius: 16px;
+  padding: clamp(20px, 4vw, 48px);
+}
+.cost strong, .result b {
+  font: 400 clamp(58px, 9vw, 104px)/1.12 var(--water-display);
+  color: var(--ink);
+}
+.story .cost h2, .story .follow h2 {
+  margin-top: 0;
+}
+.story > section + section {
+  margin-top: clamp(38px, 6vw, 72px);
+}
+.cost p {
+  max-width: 46em;
+  margin: 8px 0 0;
+}
+.projects {
+  align-items: start;
+}
+.map {
+  position: sticky;
+  top: calc(var(--bar-h) + 32px);
+  margin: 0;
+  border-radius: 16px;
+  padding: 18px;
+  background: radial-gradient(var(--line-strong) 0.7px, transparent 1px) 0 0 / 14px 14px, var(--map-bg);
+}
+.map > svg {
+  display: block;
+  width: 100%;
+  max-height: 57vh;
+  fill: var(--panel);
+  stroke: var(--line-strong);
+  stroke-width: 1.5;
+}
+.map > svg a {
+  stroke: var(--accent);
+  fill: var(--accent);
+  stroke-width: 3;
+}
+.map > svg a:is(:hover, :focus) {
+  fill: var(--ink);
+  stroke: var(--ink);
+}
+.map text {
+  font: bold 27px sans-serif;
+  fill: var(--panel);
+  stroke: none;
+}
+.map figcaption {
+  margin-top: 14px;
+  justify-content: space-between;
+  font-size: 12px;
+}
+.project {
+  padding: 25px 0;
+  border-top: 1px solid var(--line-strong);
+}
+.project:target {
+  border-top-color: var(--accent);
+  background: linear-gradient(var(--sel-bg), transparent);
+}
+.story .project h3 {
+  font-size: 20px;
+  gap: 12px;
+}
+.project h3 > span:first-child {
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--panel);
+  font-size: 14px;
+  line-height: 26px;
+  width: 26px;
+  text-align: center;
+}
+.result {
+  display: flex;
+  align-items: center;
+  margin: 18px 0 10px;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--warn);
+}
+.result[data-reached="true"] {
+  color: var(--ok);
+}
+.result b {
+  font-size: clamp(29px, 4vw, 40px);
+  white-space: nowrap;
+}
+.project p {
+  margin: 10px 0 14px;
+}
+.project li {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  padding: 6px 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.project li > span {
+  margin-left: auto;
+}
+.follow {
+  max-width: 48em;
+  border-left: 3px solid var(--accent);
+  padding-left: 20px;
+}
+@media (max-width: 760px) {
+  .field, .projects, .cost {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .map {
+    position: static;
+  }
+  .map > svg {
+    max-height: 300px;
+  }
+  .chart li a {
+    grid-template-columns: 6.4em 1fr 5.7em;
+    min-height: 44px;
+    font-size: 12px;
+  }
+  .chart {
+    grid-row: 1;
+  }
+  .track {
+    height: 18px;
+  }
+  .project li > span {
+    width: 100%;
+    padding: 3px 0;
+  }
+}

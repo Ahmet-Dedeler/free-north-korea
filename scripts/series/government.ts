@@ -3,8 +3,9 @@
 //     data.go.kr (dataset 15106185). The newest year in the PDF is often half a year; full years that the PDF doesn't
 //     have yet come from data/series/curated/defectors.json, each with the ministry announcement it came from.
 //   - Humanitarian funding to North Korea by year: UN OCHA Financial Tracking Service.
+//   - Official reunions, by mode: Ministry of Unification via e-Nara table 169601.
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { UA, fetchJson, today, type Point, type PointSource, type Series, type SeriesSource } from './lib.ts';
@@ -86,9 +87,54 @@ async function aid(): Promise<Series> {
     unit: 'US$ million',
     frequency: 'annual',
     entities: { PRK: pts },
-    source: { name: 'UN OCHA Financial Tracking Service', url: 'https://fts.unocha.org/countries/115/summary/2025', license: 'CC BY 4.0' },
+    source: { name: 'UN OCHA Financial Tracking Service', url: `https://fts.unocha.org/countries/118/summary/${thisYear}`, license: 'CC BY 4.0' },
     fetched: today(),
-    note: `Money reported to the UN as received for humanitarian work in North Korea, by the year it was meant for. ${thisYear} is the year so far.`,
+    note: `Funding by intended year, including commitments, contributions and carry-over. It does not measure aid delivered. ${thisYear} is the year so far.`,
+  };
+}
+
+export function parseReunions(html: string) {
+  const table = html.match(/<table id="t_Table_169601"[^>]*>([\s\S]*?)<\/table>/)?.[1];
+  if (!table) throw new Error('Missing reunion table 169601');
+  const headers = table.match(/<thead>([\s\S]*?)<\/thead>/)?.[1].replace(/<[^>]+>|&nbsp;|\s/g, '');
+  if (headers !== '계생사확인서신교환방남상봉방북상봉화상상봉' + '건인원'.repeat(6)) throw new Error('Unexpected reunion table columns');
+  const inPerson: Point[] = [];
+  const video: Point[] = [];
+  for (const [, year, row] of table.matchAll(/<th [^>]*item-id='(\d{4})Y'[^>]*>[^<]*<\/th>([\s\S]*?)<\/tr>/g)) {
+    const cells = [...row.matchAll(/<td [^>]*>([^<]*)<\/td>/g)].map((m) => m[1].trim().replaceAll(',', ''));
+    // The total includes letters and checks on relatives' fate. Use only the people half of each meeting pair.
+    const counts = [cells[7], cells[9], cells[11]];
+    if (cells.length !== 12 || !counts.every((n) => /^\d+$/.test(n))) throw new Error(`Missing meeting count for ${year}`);
+    inPerson.push([+year, +counts[0] + +counts[1]]);
+    video.push([+year, +counts[2]]);
+  }
+  const years = new Set(inPerson.map(([y]) => y));
+  const through2018 = (points: Point[]) => points.reduce((sum, [y, v]) => sum + (+y <= 2018 ? v : 0), 0);
+  if (years.size !== inPerson.length || !years.has(2025) || through2018(inPerson) !== 20604 || through2018(video) !== 3748) {
+    throw new Error('Check reunion counts against Ministry totals before publishing');
+  }
+  for (let y = 2000; y <= 2025; y++) {
+    if (y !== 2024 && !years.has(y)) throw new Error(`Lost reunion row for ${y}`);
+  }
+  return { inPerson, video };
+}
+
+async function reunions(): Promise<Series> {
+  const year = new Date().getUTCFullYear() - 1;
+  const url = `https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?stts_cd=169601&idx_cd=1696&freq=Y&period=2000:${year}`;
+  // e-Nara sometimes stalls mid-response. A saved full HTML table uses the same checks and its original date.
+  const file = process.env.REUNIONS_HTML;
+  const html = file ? readFileSync(file, 'utf8') : execFileSync('curl', ['-fsSL', '--http1.1', '--max-time', '90', url], { encoding: 'utf8' });
+  const entities = parseReunions(html);
+  return {
+    id: 'family-reunions',
+    title: 'Separated Korean families meeting in person or by live video',
+    unit: 'people',
+    frequency: 'annual',
+    entities,
+    source: { name: 'Ministry of Unification (South Korea), e-Nara 169601', url },
+    fetched: file ? statSync(file).mtime.toISOString().slice(0, 10) : today(),
+    note: 'Official meetings since 2000, both sides combined. Counts participants, not unique people across years. Letters and checks on relatives are excluded. Missing years are not zeros.',
   };
 }
 
@@ -97,7 +143,7 @@ export const government: SeriesSource = {
   maxAgeDays: 13,
   async build() {
     const out: Series[] = [];
-    for (const f of [defectors, aid]) {
+    for (const f of [defectors, aid, reunions]) {
       try {
         out.push(await f());
       } catch (e) {

@@ -10,7 +10,7 @@ const article: Article = {
   description:
     'Probably yes, but not on a schedule. Why the Kim regime has lasted 78 years, the cracks that are already showing, and what 1989 says about regimes that looked permanent.',
   teaser: 'Why the regime has lasted since 1948, the cracks that are already there, and what history says about "permanent" dictatorships.',
-  updated: '2026-10-05',
+  updated: '2026-12-13',
   minutes: 6,
   body: () => (
     <>
@@ -87,6 +87,21 @@ const article: Article = {
         usually what ordinary people believe about each other (once everyone realizes everyone else is also done, fear stops working).
       </p>
 
+      <h2>Has anything worked while the Kims are still in power?</h2>
+      <p>
+        In August 2018, 833 people from 170 families got to see relatives on the other side of the border.
+        That was the last official reunion. South Korea’s Ministry of Unification counts 24,509 participants
+        since 1985, including 3,748 who met by live video. Some people may have taken part more than once.
+        <Link href="/data/family-reunions"> See the years families got to meet.</Link>
+      </p>
+      <p>
+        And people have been able to help without getting the two governments to agree on reunification.
+        In 2018, UNICEF said a delay getting permission to bring in metal parts held up a water project in Myonggan.
+        A year later it reported that about 16,000 people there had piped water.
+        <Link href="/water#myonggan"> You can follow the project through both reports.</Link>
+      </p>
+      <p>Neither example tells us how to end a dictatorship. Both show what can change for people while it’s still there.</p>
+
       <h2>So what makes freedom more likely?</h2>
       <p>
         Anything that spreads information inside the country, gets people out alive, keeps evidence of crimes for later, or cuts the
@@ -119,6 +134,11 @@ const article: Article = {
     },
   ],
   sources: [
+    { label: 'Ministry of Unification: family reunions and the suspension since August 2018', url: 'https://unikorea.go.kr/web/unikorea/contents/reunion_current' },
+    { label: 'Ministry of Unification: 1985 hometown visits', url: 'https://dialogue.unikorea.go.kr/ukd/a/ad/usrtaltotal/View.do?id=19' },
+    { label: 'e-Nara 169601: in-person and live video reunions', url: 'https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?stts_cd=169601&idx_cd=1696&freq=Y&period=2000:2025' },
+    { label: 'UNICEF: DPR Korea 2018, p. 7', url: 'https://dprkorea.un.org/sites/default/files/2019-08/UNICEF%20DPR%20Korea.pdf#page=13' },
+    { label: 'UNICEF: Myonggan, November 2019', url: 'https://www.unicef.org/dprk/stories/delivering-clean-drinking-water-children-dpr-korea' },
     { label: 'SIPRI Yearbook 2026 press release', url: 'https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now' },
     { label: 'HRW World Report 2026: North Korea', url: 'https://www.hrw.org/world-report/2026/country-chapters/north-korea' },
     { label: 'Kyiv Independent: North Korean troops in Kursk at start of 2026', url: 'https://kyivindependent.com/nearly-11-000-north-korean-troops-stationed-in-russias-kursk-oblast-at-start-of-2026-media-reports/' },

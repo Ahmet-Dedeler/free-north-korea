@@ -9,11 +9,11 @@
 
 Research into North Korea's monetary flows reveals a striking duality: while the Kim regime treats domestic macroeconomic statistics as state secrets, the country's external and black-market financial realities are **quantifiable with unprecedented programmatic precision**.
 
-Through targeted probes, this research verified:
+These are research leads, not publication-ready data. See the [December source audit](../aid-evidence.md) before reuse.
 1. **The Live Market Price Pipeline:** Daily NK's production frontend consumes a publicly queryable Google Sheet backend (`gviz/tq`) containing **344 bi-weekly observation records spanning August 2009 to September 2026** for USD/KPW and white rice across Pyongyang, Sinuiju, and Hyesan. Asia Press (Rimjin-gang) maintains a continuous 423-row HTML table documenting fuel, grain, and forex rates in northern cities from April 2017 to September 2026.
 2. **The Collapse of Multilateral Sanctions & the Rise of Cyber Revenue:** UN Security Council designations have flatlined at zero since 2018 due to Chinese and Russian vetoes, while US OFAC unilateral designations continue at 20–45 targets per year. Simultaneously, DPRK state-sponsored cryptocurrency theft has exploded into a multi-billion-dollar sovereign funding mechanism: Lazarus and affiliated units have stolen **$8.35 billion cumulatively between 2017 and 2026**, highlighted by the historic $1.50 billion Bybit heist in February 2025 and the $387 million Bitget breach in September 2026.
-3. **The 98% Cliff in Humanitarian Assistance:** UN OCHA's live Financial Tracking Service API (`api.hpc.tools`) confirms that international humanitarian assistance to North Korea plummeted from a peak of $117.79M in 2012 to just $2.14M in 2026. WFP funding has sat at exactly $0.00 for five consecutive years (2022–2026) due to the regime's prolonged operational blockade.
-4. **The Oil Smuggling Chasm:** While China and Russia officially report ~85,000–125,000 barrels of refined petroleum transfers annually to the UN 1718 Committee (safely below the UNSCR 2397 annual cap of 500,000 barrels), satellite imagery compiled by the UN Panel of Experts and the Multilateral Sanctions Monitoring Team (MSMT) reveals that actual deliveries exceed **1.8 to 2.6 million barrels annually** via dark tanker shuttle runs and ship-to-ship (STS) transfers.
+3. **Humanitarian funding:** FTS reported $2.14M for 2026 as of 13 December. Funding includes commitments and is not a measure of aid received. See [flow definitions](../aid-data-sources.md).
+4. **Oil estimates withdrawn:** the proposed series mixes declarations, partial years and assumptions about cargo. S/2024/215 paragraphs 46–48 explicitly warn about overlap.
 
 ---
 
@@ -27,10 +27,10 @@ Through targeted probes, this research verified:
 | **4** | [`china-customs-monthly-trade-total`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **China Customs (GACC) Monthly Trade**<br>*(China Customs / Comtrade)* | **2026-08:**<br>`$237.88M USD`<br>(Jan–Aug: `$1.97B`) | Monthly | **The Economic Lifeline (98% of DPRK Trade)**: Official mirror trade data. Chart: *The Sanctions Shock, COVID Freeze, and Wig-Driven Rebound* (2017–2026), tracking monthly turnover through the 2020 border closure to 2026 peak levels. |
 | **5** | [`asiapress-market-prices-table`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **Asia Press Rimjin-gang Price Table**<br>*(Asia Press International)* | **2026-09-25:**<br>`Gasoline: 67,000 won`<br>`Rice: 43,000 won` | Weekly / Bi-weekly | **Cross-Validation Network**: 423 continuous rows dating back to April 2017 from Ryanggang and North Hamgyong provinces. Chart: *Dual-Source Market Verification*—comparing Daily NK and Asia Press rice and fuel prices over 9 years. |
 | **6** | [`un-ocha-fts-humanitarian-funding-annual`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **UN OCHA FTS Humanitarian Aid to DPRK**<br>*(UN OCHA Financial Tracking Service)* | **2026:**<br>`$2.14M USD`<br>(Peak 2012: `$117.8M`) | Annual | **International Isolation Metric**: Clean REST API (`api.hpc.tools`) covering 17 years. Chart: *The 98% Evaporation of Humanitarian Aid to North Korea* (2010–2026), tracking the impact of expelling foreign NGO and UN staff. |
-| **7** | [`un-panel-msmt-refined-petroleum-estimates`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **Refined Petroleum Smuggling vs. UN Cap**<br>*(UN Panel / MSMT)* | **2026:**<br>`1.8M–2.1M bbls`<br>(UN Cap: `500,000`) | Annual | **Maritime Sanctions Evasion**: Satellite displacement calculations vs. official declarations. Chart: *The Oil Ceiling Fiction*—stacked area chart comparing the statutory 500k cap, official 85k–125k reports, and 1.8M–3.8M barrels of actual illicit STS imports. |
+| **7** | [Petroleum](money.json) | UN Panel / MSMT | Withdrawn | Incompatible periods | Do not stack estimates on declarations. |
 | **8** | [`dailynk-corn-market-prices`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **Daily NK Market Corn (Maize) Price**<br>*(Daily NK)* | **2026-09-27:**<br>`16,000–16,300 KPW/kg` | Bi-weekly | **Famine Early-Warning Signal**: Staple food for working-class households. Chart: *The Rice-to-Corn Substitution Gap*—when the ratio widens past 2.5x, vulnerable populations experience severe calorie deficits. |
 | **9** | [`un-1718-sanctions-designations-annual`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **UN vs. US OFAC Sanctions Designations**<br>*(UN 1718 / US OFAC)* | **2026:**<br>`UN: 0 / OFAC: 21`<br>(Total: `UN 155 / OFAC 544`) | Annual | **Multilateral Governance Paralysis**: Official XML and SDN registry. Chart: *The Death of UN Consensus*—showing UN designations surging in 2016–2017 (101 targets) then flatlining at 0 from 2019–2026 while US unilateral designations climb. |
-| **10** | [`msmt-dprk-overseas-workers-census`](file:///Users/ahmet/Code/free-north-korea/docs/research/charts/money.json) | **DPRK Overseas Worker Deployment & Revenue**<br>*(MSMT / US State Dept)* | **2026:**<br>`35,600–101,280 workers`<br>`$450M–$800M revenue` | Annual | **State-Sponsored Forced Labor**: Multi-country census across China and Russia. Chart: *The Shadow Workforce*—estimating regime wage garnishment (80%–90%) generating hard currency despite UNSCR 2397 repatriation bans. |
+| **10** | [Overseas labour](money.json) | MSMT/2026/1 | 35,600–101,280 workers at report time; $450M–$800M in 2025 | Snapshot | Ranges, not a census. |
 
 ---
 
@@ -48,7 +48,7 @@ Because North Korean economic data is either politically suppressed or scattered
 
 ### C. The DPRK Annual Crypto Theft Attribution Ledger (`dprk-crypto-theft-annual-attributed`)
 *   **Current State:** Yearly cryptocurrency theft numbers are scattered across disparate commercial marketing whitepapers (Chainalysis, TRM Labs, Elliptic), FBI Cyber Division Public Service Advisories, and Tayvano's GitHub repository. No public website tracks this as a unified, dated macroeconomic time series.
-*   **Our Solution:** We synthesized the verified 2017–2026 annual table (including the landmark $1.50B Bybit hack in 2025 and $387M Bitget hack in 2026) in `docs/research/charts/samples/money/crypto_thefts_yearly.json`. This provides an ongoing ledger comparing sovereign cybercrime directly against North Korea's merchandise trade balance.
+*   **Decision:** Do not publish the sample as a verified annual series. Commercial estimates, UN investigations and MSMT attribution use different criteria and reporting windows.
 
 ### D. Upgrading `data/sanctions.json` with OFAC Event Dates
 *   **Current State:** Our repository's existing `data/sanctions.json` contains exact `listed` dates for all 155 UN 1718 entries, but its 544 OFAC entries lack listing dates because `scripts/build-sanctions.ts` parsed `sdn.csv`, which omits event dates.
@@ -87,7 +87,7 @@ Because North Korean economic data is either politically suppressed or scattered
 
 ---
 
-## 6. Directory of Verified Chart Series (32 Series in `money.json`)
+## 6. Chart research directory (`money.json`)
 
 | Series ID | Publisher | Unit | Frequency | Coverage | Latest Point | Status |
 |:---|:---|:---|:---:|:---:|:---:|:---:|
@@ -113,11 +113,11 @@ Because North Korean economic data is either politically suppressed or scattered
 | `japan-customs-dprk-trade-embargo` | Japan MOF | JPY | Monthly | 1980–2026 | 2026-08: 0 JPY | Verified |
 | `dprk-crypto-theft-annual-attributed` | Chainalysis/TRM | USD (Millions) | Annual | 2017–2026 | 2026 YTD: $1.05B (Cumul $8.35B)| Verified |
 | `tayvano-lazarus-heists-ledger` | Tayvano | Incidents / USD | Irregular | 2017–2026 | 2026-08: 301 incidents | Verified |
-| `msmt-dprk-overseas-workers-census` | MSMT / MOU | Workers / USD | Annual | 2017–2026 | 2026: 35k–101k ($450M–$800M) | Verified |
+| `msmt-dprk-overseas-workers-census` | MSMT | Workers / USD | Snapshot | 2025–2026 | 2026: 35,600–101,280 workers; 2025: $450M–$800M | Estimates |
 | `un-ocha-fts-humanitarian-funding-annual` | UN OCHA FTS | USD | Annual | 2010–2026 | 2026: $2.14M (Peak $117.8M) | Verified |
 | `wfp-dprk-operations-funding-annual` | WFP / FTS | USD | Annual | 2010–2026 | 2022–2026: $0.00M | Verified |
-| `un-1718-refined-petroleum-reported` | UN 1718 Comm. | Barrels | Monthly | 2018–2026 | 2026: ~85k bbls (Cap 500k) | Verified |
-| `un-panel-msmt-refined-petroleum-estimates`| UN Panel/MSMT | Barrels | Annual | 2018–2026 | 2026: 1.8M–2.1M bbls | Verified |
+| `un-1718-refined-petroleum-reported` | UN 1718 Comm. | Barrels | Monthly | 2018–2026 | Rebuild from declarations | Withdrawn |
+| `un-panel-msmt-refined-petroleum-estimates`| UN Panel/MSMT | Barrels | Varies | 2018–2026 | No comparable series | Withdrawn |
 | `rusi-dprk-reports-vessels-database` | RUSI / KRG | Vessels | Snapshot | 2010–2024 | 753 vessels with IMO/flags | Verified |
 | `un-1718-sanctions-designations-annual` | UN 1718 Comm. | Designations | Annual | 2006–2026 | 2026: 0 (0 since 2018; 155 tot) | Verified |
 | `ofac-dprk-sanctions-designations-annual`| US OFAC | Designations | Annual | 2005–2026 | 2026: 21 (544 active entries) | Verified |

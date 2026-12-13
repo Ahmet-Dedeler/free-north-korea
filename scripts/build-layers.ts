@@ -49,10 +49,11 @@ const num = (v: unknown) => (v === undefined || v === null || v === '' ? null : 
 const popBy = new Map<string, Any>(pop.counties.map((c: Any) => [c.ADM2_PCODE, c]));
 const counties = admin2.features.map((f: Any) => {
   const p = f.properties;
-  const c = popBy.get(p.adm2_pcode);
+  const pcode = p.adm2_srcid ?? p.adm2_pcode;
+  const c = popBy.get(pcode);
   return {
     f,
-    pcode: p.adm2_pcode,
+    pcode,
     name: p.adm2_name,
     province: p.adm1_name,
     area: Math.round(p.area_sqkm),
@@ -236,7 +237,7 @@ const countyFeatures = counties.map((c: Any) => ({
   },
 }));
 write('counties', fc(countyFeatures));
-write('provinces', fc(admin1.features.map((f: Any) => ({ ...f, properties: { name: f.properties.adm1_name, pcode: f.properties.adm1_pcode } }))));
+write('provinces', fc(admin1.features.map((f: Any) => ({ ...f, properties: { name: f.properties.adm1_name, pcode: f.properties.adm1_srcid ?? f.properties.adm1_pcode } }))));
 write('camps', fc(campFeatures));
 write('detention', fc(detentionFeatures));
 write('china-detention', fc(chinaDetention));

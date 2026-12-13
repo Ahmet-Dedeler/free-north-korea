@@ -8,6 +8,7 @@ import type { Theme } from '../theme';
 import type { Lang } from '@/site/seo';
 import { provinceName } from '@/content/countiesI18n';
 import { COUNTRY_NAMES, LABEL_FIELDS, MAP_TEXT } from '@/content/mapI18n';
+import { WATER_COUNTIES } from '@/content/water';
 import { MAPLIBRE_WORKER_URL, STYLE_URL } from '../map/maplibre';
 import { CROP_STOPS, LAYERS, LIGHTS_STOPS, OVERLAYS, RADAR_COLOR, SHADES, SHADE_RAMP, type LayerId, type Overlay, type Shade } from './config';
 import type { FeatureCollection } from 'geojson';
@@ -76,6 +77,8 @@ const ROUTE_COLOR = LAYERS.find((l) => l.id === 'escape-route')!.color;
  */
 function shadeExpr(shade: Shade, theme: Theme): ExpressionSpecification | string {
   const SHADE_COLORS = SHADE_RAMP[theme];
+  // A selection of reports, not a count or a measure of access. Uncovered counties have no value.
+  if (shade === 'water') return ['match', ['get', 'pcode'], [...WATER_COUNTIES], SHADE_COLORS[5], SHADE_COLORS[0]];
   const def = SHADES.find((s) => s.id === shade);
   if (!def?.stops) return 'rgba(0,0,0,0)';
   const prop: ExpressionSpecification = ['coalesce', ['get', shade], 0];
@@ -355,6 +358,7 @@ export default function IntelMap({ data, visible, shade, base, overlays, year, c
       const fmt = MAP_TEXT[lang].tips[shade];
       // with night lights on, the county tip gives that year's lit share instead of the shading value
       const lit = p[`lit${year}`];
+      const water = shade === 'water' && WATER_COUNTIES.has(String(p.pcode));
       const extra = hits.length
         ? ''
         : overlays.has('lights')
@@ -365,6 +369,8 @@ export default function IntelMap({ data, visible, shade, base, overlays, year, c
                 const s = data.crops.provinces[String(p.pcode ?? '').slice(0, 4)]?.season[cropStep];
                 return s ? ` · ${MAP_TEXT[lang].cropTip(s.date, s.anomaly)}` : '';
               })()
+            : water
+            ? ` · ${MAP_TEXT[lang].shades.water.label}`
             : fmt && p[shade] !== undefined
             ? ` · ${fmt(Number(p[shade]))}`
             : '';

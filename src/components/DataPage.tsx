@@ -8,8 +8,10 @@ import { chartProps, getSeries, LOCALE, SERIES, SERIES_BUILT, toX, type Series }
 import ChartView from '@/charts/ChartView';
 import { defaultsFor } from '@/charts/defaults';
 import { DATA_TEXT } from '@/content/dataPage';
-import { CHART_UI, ENTITY_LABEL, SERIES_TEXT, TOPICS, UNIT_LABEL, dataPath } from '@/content/series';
+import { CHART_UI, ENTITY_LABEL, REUNION_CONTEXT, SERIES_TEXT, TOPICS, UNIT_LABEL, dataPath } from '@/content/series';
 import { TWO_KOREAS_PATHS } from '@/content/twoKoreas';
+import { WATER_PATHS } from '@/content/water';
+import { WATER_TEXT } from '@/content/waterI18n';
 import { REPO_URL } from '@/site/config';
 import { LANG_TAG, absolute, breadcrumbLd, jsonLd, type Lang } from '@/site/seo';
 import '@/charts/charts.css';
@@ -208,6 +210,7 @@ export function DataHub({ lang }: { lang: Lang }) {
       {TOPICS.map((topic) => (
         <section key={topic.id} className="data-topic" id={topic.id}>
           <h2>{topic.title[lang]}</h2>
+          {topic.series.includes('humanitarian-aid') && <p><Link href={WATER_PATHS[lang]}>{WATER_TEXT[lang].title} →</Link></p>}
           <div className="series-grid">
             {topic.series.map((id) => {
               const s = getSeries(id);
@@ -288,6 +291,8 @@ export function SeriesPage({ lang, id }: { lang: Lang; id: string }) {
       </p>
       <h1>{title}</h1>
       <ChartView {...chartProps(id, lang, defaultsFor(id, lang))} />
+      {id === 'family-reunions' && <p className="lede">{REUNION_CONTEXT[lang]}</p>}
+      {id === 'humanitarian-aid' && <p><Link href={WATER_PATHS[lang]}>{WATER_TEXT[lang].title} →</Link></p>}
 
       <section className="data-about">
         <h2>{t.about}</h2>

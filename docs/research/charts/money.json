@@ -560,7 +560,7 @@
     "frequency": "annual",
     "coverage_start": "2017",
     "coverage_end": "2026",
-    "latest_value": "2026: 35,600 - 101,280 workers deployed; $450M - $800M annual regime revenue",
+    "latest_value": "September 2026 deployment estimate: 35,600 to 101,280. Revenue estimate for 2025: $450M to $800M.",
     "geo": "national",
     "compare": "Pre-2017 peak (100,000-120,000 workers across 40 countries), domestic market wages",
     "format": "pdf-tables",
@@ -572,7 +572,7 @@
     "chart_idea": "The Geography of North Korean State-Sponsored Forced Labor: Map/bar chart showing overseas worker concentrations and the 80-90% state wage garnishment rate.",
     "value": 5,
     "verified": true,
-    "notes": "Verified: MSMT report released Sept 2026 estimates $450M-$800M annual regime revenue from 35k-101k workers."
+    "notes": "MSMT/2026/1 executive summary. Estimated ranges, not a census or an annual time series."
   },
   {
     "id": "un-ocha-fts-humanitarian-funding-annual",
@@ -635,19 +635,19 @@
     "frequency": "monthly",
     "coverage_start": "2018",
     "coverage_end": "2026-09",
-    "latest_value": "2026 (Jan-Sept): ~85,000 barrels (Annual Cap: 500,000 barrels)",
+    "latest_value": "Withdrawn. Recheck the official declarations.",
     "geo": "national",
     "compare": "UNSCR 2397 Statutory Cap (500,000 barrels), Estimated Actual Imports",
     "format": "html",
     "access": "scrape",
     "maintenance": "active",
     "license": "United Nations Official Documentation",
-    "presentation": "Monthly 30-day reporting table submitted by China and Russia to the 1718 Committee. Always kept artfully under the 500k barrel ceiling.",
+    "presentation": "Declarations to the 1718 Committee are not estimates of all deliveries.",
     "opportunity": "scrape-and-centralize",
-    "chart_idea": "Fiction vs. Reality: The UN 500,000-barrel petroleum cap vs officially reported deliveries vs actual satellite-observed tanker offloads.",
+    "chart_idea": "Do not chart without verified declarations and matching periods.",
     "value": 5,
-    "verified": true,
-    "notes": "Verified: compiled 2018-2026 series in samples/money/petroleum_transfers_yearly.json."
+    "verified": false,
+    "notes": "Sample withdrawn. See docs/research/aid-evidence.md."
   },
   {
     "id": "un-panel-msmt-refined-petroleum-estimates",
@@ -660,19 +660,19 @@
     "frequency": "annual",
     "coverage_start": "2018",
     "coverage_end": "2026",
-    "latest_value": "2026: 1.8M - 2.1M barrels (projected); 2025: 2.2M - 2.6M barrels",
+    "latest_value": "No comparable annual series verified.",
     "geo": "national",
-    "compare": "UNSCR 2397 Cap (500k barrels), Officially Reported (125k barrels)",
+    "compare": "UNSCR 2397 cap, if reporting windows align",
     "format": "pdf-tables",
     "access": "api",
     "maintenance": "active",
     "license": "Multilateral Intelligence Reports",
-    "presentation": "Calculated via satellite imagery of tanker draft displacement and port call frequencies at Nampo and Chongjin petroleum terminals.",
+    "presentation": "Partial-year scenarios with different assumptions, not measured totals.",
     "opportunity": "compute-ourselves",
-    "chart_idea": "The North Korean Oil Smuggling Gap (2018-2026): Shaded area chart showing 1.5M - 3.8M barrels of illicit petroleum entering DPRK annually in breach of international law.",
+    "chart_idea": "Do not stack reported and estimated volumes: they may overlap.",
     "value": 5,
-    "verified": true,
-    "notes": "Verified: UN Panel reports S/2019/171 through S/2024/171 and MSMT/2025/2, MSMT/2026/1."
+    "verified": false,
+    "notes": "Sample withdrawn. See S/2024/215 paragraphs 46-48 and MSMT/2025/1 paragraph 37."
   },
   {
     "id": "rusi-dprk-reports-vessels-database",

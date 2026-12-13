@@ -224,6 +224,7 @@ export const SANCTION_SOURCES = [
   { name: 'UN: China and Russia veto new sanctions (26 May 2022)', url: 'https://press.un.org/en/2022/sc14911.doc.htm' },
   { name: 'UN: Russia vetoes Panel of Experts renewal (28 March 2024)', url: 'https://press.un.org/en/2024/sc15648.doc.htm' },
   { name: 'Multilateral Sanctions Monitoring Team', url: 'https://msmt.info/' },
+  { name: 'UN 1718: humanitarian exemptions', url: 'https://main.un.org/securitycouncil/en/sanctions/1718/exemptions-measures/humanitarian-exemption-requests' },
 ];
 
 export interface SanctionsText {
@@ -303,7 +304,7 @@ export const SANCTIONS_TEXT: Record<Lang, SanctionsText> = {
     stalledTitle: 'Why the UN list stopped growing',
     stalled: [
       'New UN sanctions need all five permanent Security Council members to agree. On 26 May 2022 China and Russia vetoed a resolution that would have tightened sanctions after an ICBM launch.',
-      'On 28 March 2024 Russia vetoed the yearly renewal of the Panel of Experts, the UN team that had investigated sanctions violations since 2009. The sanctions still apply, but the UN no longer has anyone checking.',
+      'On 28 March 2024 Russia vetoed the yearly renewal of the Panel of Experts, the UN team that had investigated sanctions violations since 2009. The sanctions still apply. The UN’s 1718 Committee still reviews requests for humanitarian exemptions.',
       'A group of governments now publishes its own reports through the Multilateral Sanctions Monitoring Team, outside the UN.',
     ],
     resolutionsTitle: 'What each UN resolution banned',
@@ -386,7 +387,7 @@ export const SANCTIONS_TEXT: Record<Lang, SanctionsText> = {
     stalledTitle: '유엔 명단이 더 늘지 않는 이유',
     stalled: [
       '새로운 유엔 제재에는 안보리 상임이사국 5개국 모두의 동의가 필요합니다. 2022년 5월 26일 중국과 러시아는 ICBM 발사 이후 제재를 강화하려던 결의안에 거부권을 행사했습니다.',
-      '2024년 3월 28일 러시아는 2009년부터 제재 위반을 조사해 온 유엔 전문가 패널의 임기 연장안에 거부권을 행사했습니다. 제재는 여전히 유효하지만, 유엔 안에서 이행을 감시하는 조직은 사라졌습니다.',
+      '2024년 3월 28일 러시아는 2009년부터 제재 위반을 조사해 온 유엔 전문가 패널의 임기 연장안에 거부권을 행사했습니다. 제재는 여전히 유효하며 유엔 1718 위원회는 인도적 지원을 위한 면제 신청을 계속 심사합니다.',
       '현재는 여러 나라 정부가 유엔 밖에서 다국적제재모니터링팀(MSMT)을 통해 자체 보고서를 내고 있습니다.',
     ],
     resolutionsTitle: '각 유엔 결의가 금지한 것',
@@ -469,7 +470,7 @@ export const SANCTIONS_TEXT: Record<Lang, SanctionsText> = {
     stalledTitle: '国連リストが増えなくなった理由',
     stalled: [
       '新たな国連制裁には安保理常任理事国5か国すべての同意が必要です。2022年5月26日、中国とロシアはICBM発射を受けて制裁を強化する決議案に拒否権を行使しました。',
-      '2024年3月28日、ロシアは2009年から制裁違反を調査してきた国連専門家パネルの任期延長に拒否権を行使しました。制裁自体は有効ですが、国連には履行を監視する組織がなくなりました。',
+      '2024年3月28日、ロシアは2009年から制裁違反を調査してきた国連専門家パネルの任期延長に拒否権を行使しました。制裁は今も有効で、国連1718委員会は人道支援のための制裁免除申請を引き続き審査しています。',
       '現在は複数の国の政府が、国連の外で多国間制裁監視チーム（MSMT）を通じて独自の報告書を公表しています。',
     ],
     resolutionsTitle: '各国連決議が禁止したもの',
@@ -552,7 +553,7 @@ export const SANCTIONS_TEXT: Record<Lang, SanctionsText> = {
     stalledTitle: '联合国名单为什么不再增加',
     stalled: [
       '新的联合国制裁需要安理会五个常任理事国全部同意。2022年5月26日，在朝鲜试射洲际弹道导弹之后，中国和俄罗斯否决了一项加强制裁的决议草案。',
-      '2024年3月28日，俄罗斯否决了专家小组的年度延期。这个联合国小组自2009年起一直调查违反制裁的行为。制裁仍然有效，但联合国内部已经没有人负责核查。',
+      '2024年3月28日，俄罗斯否决了专家小组的年度延期。这个联合国小组自2009年起一直调查违反制裁的行为。制裁仍然有效，联合国1718委员会仍在审查人道主义豁免申请。',
       '现在由一些国家政府在联合国之外，通过多边制裁监测小组（MSMT）发布自己的报告。',
     ],
     resolutionsTitle: '每项联合国决议禁止了什么',

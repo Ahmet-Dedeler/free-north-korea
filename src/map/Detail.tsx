@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import type { Feature } from 'geojson';
 import AsOf, { isStale } from '@/components/AsOf';
+import CountyWater from '@/components/CountyWater';
 import { baseSlug, campSlug, countySlug } from '@/content/mapSlugs';
 import { LAYERS, MANIFEST, type LayerId } from './config';
 import type { Data, Selection } from './types';
@@ -155,6 +156,7 @@ function CountyDetail({ f, data, lang, onSelect, year, cropStep }: { f: Feature;
           {tx.countyDossier}
         </Link>
       </p>
+      <CountyWater lang={lang} pcode={String(p.pcode)} />
       <div className="d-stats">
         <div>
           <b>{n(p.pop)}</b>

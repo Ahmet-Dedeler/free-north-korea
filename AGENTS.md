@@ -67,6 +67,10 @@ before adding any page or article.
   written callouts on charts (`notes`), the gap between the two Koreas shaded (`gap`), hatched stacks. Poster pictures
   that aren't line charts live in `src/charts/Infographics.tsx` (tale of the tape, year stripes, people to scale);
   `components/Reveal.tsx` adds the grow-in. Country colours are only for countries; other series use the `--s1..4` slots.
+- `/water` and `/water.json`: `content/water.ts` holds dated project stages and the 2016 evaluation sample.
+  `components/WaterPage.tsx` and `CountyWater.tsx` share it with the map and dossiers. `#shade=water` indicates
+  report coverage only. Keep county codes, not invented coordinates. Never add targets to reported reach.
+  Manual refresh and source limitations: `docs/research/aid-evidence.md`.
 - `/sanctions`: everyone on the UN 1718 list and the US Treasury (OFAC) North Korea programs, plus the UK, EU and
   Japan lists, with entries matched across lists (`targets`). One component
   (`components/SanctionsPage.tsx`) renders every language route.
@@ -262,7 +266,8 @@ exist.
 7. `scripts/build-series.ts` → `data/series/`: chart datasets. Source groups in `scripts/series/`: `owid.ts` (pulled
    from Our World in Data, which already maintains UN/World Bank/FAO/V-Dem series well), `dailynk.ts` (market prices
    from the Google Sheet behind Daily NK's site), `government.ts` (defector arrivals parsed from the Ministry of
-   Unification PDF on data.go.kr with `pdftotext`; UN OCHA FTS aid), `local.ts` (counts from our own missile and
+   Unification PDF on data.go.kr with `pdftotext`; e-Nara family reunions from annual table 169601; UN OCHA FTS
+   funding, including commitments), `local.ts` (counts from our own missile and
    sanctions data). Each group has a `maxAgeDays`, so the weekly Action only refetches what is due; a failing source
    keeps its previous series. Hand-checked numbers (a year the official file doesn't have yet) go in
    `data/series/curated/` with the URL they came from. Research behind it: `docs/research/charts/`.
