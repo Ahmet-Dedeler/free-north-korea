@@ -1,6 +1,16 @@
 {
  "category": [
   {
+   "id": "99473eb00bc100c0d6e67a46e828aef4",
+   "title": "Respected Comrade Kim Jong Un Gives Field Guidance at Newly-Built Hwangju County General Grain Processing Factory",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "912287890565f46872794a46c13586b0",
+   "title": "Respected Comrade Kim Jong Un Inspects General Foodstuff-Making Equipment Factory",
+   "date": "2026-12-13"
+  },
+  {
    "id": "1a2339415609fccff03f51f7aad884d5",
    "title": "Grand Inauguration Ceremony of Light Industry Factories and Leisure Complex Held in Kangnam County",
    "date": "2026-12-12"
@@ -7853,8 +7863,8 @@
    "date": "2025-10-10"
   }
  ],
- "categoryFetched": "2026-12-12",
- "oldestListed": "2025-12-13",
+ "categoryFetched": "2026-12-14",
+ "oldestListed": "2025-12-16",
  "searchFetched": "2026-11-30",
  "titlesKo": {
   "2bd661f15c5178018e860a9ce35e555d": "동부지역에서 전략미싸일발사훈련 진행",
@@ -8112,6 +8122,8 @@
   "a6d59ce101739fbc54c460a3d3adfe9c": "경애하는 김정은동지께서 중화인민공화국에 대한 방문을 마치시고 천진을 출발하시였다",
   "add8af59049d25740894d344c88cf82c": "경애하는 김정은동지께서 중화인민공화국에 대한 방문을 마치시고 조국에 돌아오시였다",
   "1a2339415609fccff03f51f7aad884d5": "강남군 경공업공장,종합봉사소 준공식 성대히 진행",
-  "1d122757eceae81a75f673f97f2d3efd": "강남군 경공업공장,종합봉사소 준공식에서 한 김정은동지의 연설"
+  "1d122757eceae81a75f673f97f2d3efd": "강남군 경공업공장,종합봉사소 준공식에서 한 김정은동지의 연설",
+  "99473eb00bc100c0d6e67a46e828aef4": "경애하는 김정은동지께서 황주군에 건설된 량곡가공종합공장을 현지지도하시였다",
+  "912287890565f46872794a46c13586b0": "경애하는 김정은동지께서 식료설비종합공장을 현지지도하시였다"
  }
 }
