@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-14",
+ "fetched": "2026-12-15",
  "oldestListed": "2025-12-16",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-14"
+  "to": "2026-12-15"
  },
  "lastAppearance": {
   "date": "2026-12-13",
@@ -4807,6 +4807,34 @@
   }
  ],
  "messages": [
+  {
+   "id": "33859b34be518489ac4eb6e836bd9f43",
+   "url": "http://www.kcna.kp/en/article/detail/33859b34be518489ac4eb6e836bd9f43",
+   "date": "2026-12-15",
+   "title": "Respected Comrade Kim Jong Un Sends Message of Sympathy to President of PRC",
+   "direction": "sent"
+  },
+  {
+   "id": "1ea78a9883a08df0c8091e7f0bea26d0",
+   "url": "http://www.kcna.kp/en/article/detail/1ea78a9883a08df0c8091e7f0bea26d0",
+   "date": "2026-12-07",
+   "title": "Respected Marshal Kim Jong Un Receives Congratulatory Letter from General Association of Koreans in China",
+   "direction": "received"
+  },
+  {
+   "id": "4dd8f54c8788dfe1571f8d7959a7e827",
+   "url": "http://www.kcna.kp/en/article/detail/4dd8f54c8788dfe1571f8d7959a7e827",
+   "date": "2026-12-02",
+   "title": "Respected Comrade Kim Jong Un Sends Flower Basket to Lao President",
+   "direction": "sent"
+  },
+  {
+   "id": "d2d110b57c402abe471fb334b845d45c",
+   "url": "http://www.kcna.kp/en/article/detail/d2d110b57c402abe471fb334b845d45c",
+   "date": "2026-12-02",
+   "title": "Respected Comrade Kim Jong Un Sends Greetings to Lao President",
+   "direction": "sent"
+  },
   {
    "id": "34a940bddaece1f7c3415345675a1c74",
    "url": "http://www.kcna.kp/en/article/detail/34a940bddaece1f7c3415345675a1c74",

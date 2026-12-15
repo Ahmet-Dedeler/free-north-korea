@@ -1,6 +1,408 @@
 [
   {
     "id": "ide-jetro-dprk-studies",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:16:42 GMT"
+  },
+  {
+    "id": "unfpa-dprk-planned-census",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 19:57:58 GMT"
+  },
+  {
+    "id": "iiss-military-balance-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "broken",
+    "detail": "HTTP 403"
+  },
+  {
+    "id": "data-go-kr-kctv-schedule",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "192,659 bytes"
+  },
+  {
+    "id": "nk-pro-vessel-tracker",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:45:28 GMT"
+  },
+  {
+    "id": "nk-pro-dprk-economic-database",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 23:13:14 GMT"
+  },
+  {
+    "id": "comjan-missing-persons-map",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "sukuukai-abductee-camp-archive",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "jaxa-maff-jasmai-satellite-monitoring",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "who-gho-api-prk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "43,299 bytes"
+  },
+  {
+    "id": "geofabrik-osm-north-korea",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:31:05 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)"
+  },
+  {
+    "id": "npec-dprk-nuclear-complex-map",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "sipri-nuclear-forces-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 16:15:04 GMT"
+  },
+  {
+    "id": "sipri-arms-transfers-db",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "60,471 bytes (redirected to https://www.sipri.org/databases/armstransfers)"
+  },
+  {
+    "id": "en-wikipedia-missile-tests",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Thu, 10 Dec 2026 17:14:54 GMT"
+  },
+  {
+    "id": "ja-wikipedia-missile-tests",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 30 Nov 2026 15:45:30 GMT"
+  },
+  {
+    "id": "unibook-nk-materials-center",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "broken",
+    "detail": "HTTP 403"
+  },
+  {
+    "id": "data-go-kr-nk-chronicle",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "191,386 bytes"
+  },
+  {
+    "id": "data-go-kr-nk-elites",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "191,303 bytes"
+  },
+  {
+    "id": "data-go-kr-nk-weather",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "159,468 bytes"
+  },
+  {
+    "id": "kaiho-ghost-ships-stats",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Fri, 11 Dec 2026 09:25:21 GMT"
+  },
+  {
+    "id": "npa-abduction-suspects-icpo",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "rachi-cabinet-secretariat-database",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 02:19:10 GMT"
+  },
+  {
+    "id": "usgs-minerals-yearbook-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:42:27 GMT"
+  },
+  {
+    "id": "zachxbt-onchain-investigations",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "global-fishing-watch-dark-fleet",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "223,668 bytes"
+  },
+  {
+    "id": "dailynk-korean-market-prices",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "312,440 bytes"
+  },
+  {
+    "id": "daily-nk-internal-security",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "hrw-dprk-pretrial-detention",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 23:53:25 GMT"
+  },
+  {
+    "id": "osm-geofabrik-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:31:05 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)"
+  },
+  {
+    "id": "amnesty-kwanliso-satellite-imagery",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:41:57 GMT"
+  },
+  {
+    "id": "jacob-bogle-accessdprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "216,655 bytes"
+  },
+  {
+    "id": "korea-future-3d-models",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "mou-data-go-kr-defectors-origin",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "188,184 bytes"
+  },
+  {
+    "id": "mou-nkinfo-nkmap-fastapi",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "7,826 bytes"
+  },
+  {
+    "id": "unicef-mics-2017-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 20:34:44 GMT"
+  },
+  {
+    "id": "wfp-vam-subnational-ndvi",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "2,093,148 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/090d39d3-0d87-48a9-ad3d-1d7aea2ebdc8/prk-ndvi-subnat-5ytd.csv)"
+  },
+  {
+    "id": "wfp-vam-subnational-rainfall",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "4,115,873 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/40f285ff-54b2-4544-80a5-d1a79eb70935/prk-rainfall-subnat-5ytd.csv)"
+  },
+  {
+    "id": "dmz-hardened-artillery-sites",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:34:40 GMT"
+  },
+  {
+    "id": "kpn-naval-bases-submarines",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 07 Dec 2026 21:15:41 GMT (redirected to https://www.hisutton.com/)"
+  },
+  {
+    "id": "kpaaf-airbases-dataset",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "16,384 bytes (redirected to https://nuke.fas.org/guide/dprk/facility/air_base.htm)"
+  },
+  {
+    "id": "gur-rok-nis-storm-corps-kursk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 00:56:56 GMT"
+  },
+  {
+    "id": "car-missile-wreckage-ukraine",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:40:25 GMT"
+  },
+  {
+    "id": "rusi-dprk-russia-maritime-transfers",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "access-dprk-bogle",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "216,655 bytes"
+  },
+  {
+    "id": "rok-jcs-missile-announcements",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 08 Dec 2026 07:26:00 GMT"
+  },
+  {
+    "id": "japan-mod-missile-announcements",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 08 Dec 2026 09:34:49 GMT"
+  },
+  {
+    "id": "soseikai-missing-persons-database",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "reachable, no change signal"
+  },
+  {
+    "id": "asiapress-rimjingang-market-prices",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 08 Dec 2026 02:31:04 GMT"
+  },
+  {
+    "id": "geofabrik-north-korea-osm",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 15 Dec 2026 01:31:05 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)"
+  },
+  {
+    "id": "msmt-sanctions-monitoring-reports",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "3,612 bytes"
+  },
+  {
+    "id": "opensanctions-dprk-collection",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "416,240,979 bytes (redirected to https://data.opensanctions.org/artifacts/sanctions/20261214194705-clt/targets.nested.json)"
+  },
+  {
+    "id": "un-comtrade-china-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "448,543 bytes"
+  },
+  {
+    "id": "dailynk-market-indicators",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "318,700 bytes"
+  },
+  {
+    "id": "david-hawk-hidden-gulag",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 24 Nov 2026 11:57:42 GMT (redirected to https://www.hrnk.org/documentation/)"
+  },
+  {
+    "id": "curtis-melvin-nk-uncovered",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "200,513 bytes"
+  },
+  {
+    "id": "hrnk-satellite-camp-reports",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Tue, 24 Nov 2026 11:57:42 GMT (redirected to https://www.hrnk.org/documentation/)"
+  },
+  {
+    "id": "nk-missile-tests",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last commit 2026-12-10: Add 2026-12-10 tests as preliminary figures"
+  },
+  {
+    "id": "eu-fsf-dprk-sanctions",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Thu, 10 Dec 2026 15:00:14 GMT"
+  },
+  {
+    "id": "uk-fcdo-sanctions-list",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last-modified Mon, 14 Dec 2026 06:56:17 GMT"
+  },
+  {
+    "id": "nasa-gibs-black-marble-wmts",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "recovered",
+    "detail": "reachable, no change signal (redirected to https://idfs.earthdatacloud.nasa.gov/realms/edl/protocol/openid-connect/auth)"
+  },
+  {
+    "id": "hdx-ocha-cod-ab-prk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "17,295 bytes"
+  },
+  {
+    "id": "nagix-nk-missile-tests",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last commit 2026-12-10: Add 2026-12-10 tests as preliminary figures"
+  },
+  {
+    "id": "csis-beyond-parallel-provocations",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "last commit 2026-12-14: bot fetched/updated data"
+  },
+  {
+    "id": "hrnk-prison-camp-kml",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "48,801 bytes"
+  },
+  {
+    "id": "us-ofac-sdn-dprk",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "29,686,636 bytes (redirected to https://wc2h-sls-prod-public-published.s3.us-gov-west-1.amazonaws.com/Published/579a0602-bb3e-4924-9658-a13ac60313bc/2026-12-09/30d36ec1-0acc-4973-92aa-0a45691fda91/SDN.XML)"
+  },
+  {
+    "id": "un-sc-1718-sanctions-list",
+    "at": "2026-12-15T01:38:32.937Z",
+    "kind": "changed",
+    "detail": "2,177,030 bytes (redirected to https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByPRN.xml)"
+  },
+  {
+    "id": "ide-jetro-dprk-studies",
     "at": "2026-11-30T19:09:51.113Z",
     "kind": "changed",
     "detail": "last-modified Mon, 30 Nov 2026 18:16:03 GMT"

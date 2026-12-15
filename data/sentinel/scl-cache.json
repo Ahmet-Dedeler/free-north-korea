@@ -1,12 +1,5 @@
 {
  "kwanliso-15": {
-  "S2A_52SCJ_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 1.38
-  },
   "S2A_52SCJ_20241112_0_L2A": {
    "cloud": 0.0,
    "snow": 0.0,
@@ -839,6 +832,13 @@
    "nodata": 0.0,
    "date": "2026-11-24",
    "tileCloud": 6.24
+  },
+  "S2C_52SCJ_20261212_0_L2A": {
+   "cloud": 3.75,
+   "snow": 69.37,
+   "nodata": 0.0,
+   "date": "2026-12-12",
+   "tileCloud": 2.41
   }
  },
  "kwanliso-25": {
@@ -1646,6 +1646,41 @@
    "nodata": 0.0,
    "date": "2026-11-29",
    "tileCloud": 1.43
+  },
+  "S2A_52TEM_20261201_0_L2A": {
+   "cloud": 0.5,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-12-01",
+   "tileCloud": 1.57
+  },
+  "S2A_52TEM_20261214_1_L2A": {
+   "cloud": 48.98,
+   "snow": 26.42,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 20.08
+  },
+  "S2B_52TEM_20261204_0_L2A": {
+   "cloud": 21.93,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-12-04",
+   "tileCloud": 24.34
+  },
+  "S2B_52TEM_20261214_0_L2A": {
+   "cloud": 70.95,
+   "snow": 8.26,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 26.97
+  },
+  "S2C_52TEM_20261212_0_L2A": {
+   "cloud": 99.15,
+   "snow": 0.09,
+   "nodata": 0.0,
+   "date": "2026-12-12",
+   "tileCloud": 29.47
   }
  },
  "kwanliso-16": {
@@ -2789,16 +2824,37 @@
    "nodata": 46.77,
    "date": "2026-11-24",
    "tileCloud": 20.89
+  },
+  "S2A_52TEL_20261201_0_L2A": {
+   "cloud": 0.54,
+   "snow": 0.0,
+   "nodata": 33.51,
+   "date": "2026-12-01",
+   "tileCloud": 0.22
+  },
+  "S2B_52TEL_20261204_0_L2A": {
+   "cloud": 10.36,
+   "snow": 0.0,
+   "nodata": 44.27,
+   "date": "2026-12-04",
+   "tileCloud": 10.03
+  },
+  "S2B_52TEL_20261214_0_L2A": {
+   "cloud": 24.66,
+   "snow": 16.61,
+   "nodata": 47.1,
+   "date": "2026-12-14",
+   "tileCloud": 18.78
+  },
+  "S2A_52TEL_20261214_2_L2A": {
+   "cloud": 32.3,
+   "snow": 49.13,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 23.24
   }
  },
  "kwanliso-14": {
-  "S2A_52SBJ_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.0
-  },
   "S2B_52SBJ_20241120_0_L2A": {
    "cloud": 80.9,
    "snow": 0.0,
@@ -3319,13 +3375,6 @@
   }
  },
  "kwanliso-22": {
-  "S2B_52TEN_20241025_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-25",
-   "tileCloud": 0.0
-  },
   "S2B_52TEN_20241124_0_L2A": {
    "cloud": 0.0,
    "snow": 0.02,
@@ -4109,16 +4158,44 @@
    "nodata": 0.0,
    "date": "2026-11-29",
    "tileCloud": 0.17
+  },
+  "S2C_52TEN_20261212_0_L2A": {
+   "cloud": 0.01,
+   "snow": 89.14,
+   "nodata": 0.0,
+   "date": "2026-12-12",
+   "tileCloud": 1.93
+  },
+  "S2A_52TEN_20261201_0_L2A": {
+   "cloud": 61.26,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-12-01",
+   "tileCloud": 9.82
+  },
+  "S2A_52TEN_20261214_1_L2A": {
+   "cloud": 50.24,
+   "snow": 38.46,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 11.39
+  },
+  "S2C_52TEN_20261209_0_L2A": {
+   "cloud": 39.18,
+   "snow": 49.69,
+   "nodata": 0.0,
+   "date": "2026-12-09",
+   "tileCloud": 21.97
+  },
+  "S2B_52TEN_20261214_0_L2A": {
+   "cloud": 67.74,
+   "snow": 18.99,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 27.05
   }
  },
  "kwanliso-18": {
-  "S2A_52SBJ_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.0
-  },
   "S2B_52SBJ_20241120_0_L2A": {
    "cloud": 83.51,
    "snow": 0.0,
@@ -4625,13 +4702,6 @@
   }
  },
  "kyohwaso-1-kaechon": {
-  "S2A_51TYE_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.01
-  },
   "S2B_51TYE_20241120_0_L2A": {
    "cloud": 94.36,
    "snow": 0.0,
@@ -5865,16 +5935,44 @@
    "nodata": 0.0,
    "date": "2026-11-29",
    "tileCloud": 1.43
+  },
+  "S2A_52TEM_20261201_0_L2A": {
+   "cloud": 0.0,
+   "snow": 0.12,
+   "nodata": 0.0,
+   "date": "2026-12-01",
+   "tileCloud": 1.57
+  },
+  "S2A_52TEM_20261214_1_L2A": {
+   "cloud": 24.8,
+   "snow": 39.09,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 20.08
+  },
+  "S2B_52TEM_20261204_0_L2A": {
+   "cloud": 61.78,
+   "snow": 2.52,
+   "nodata": 0.0,
+   "date": "2026-12-04",
+   "tileCloud": 24.34
+  },
+  "S2B_52TEM_20261214_0_L2A": {
+   "cloud": 42.5,
+   "snow": 15.26,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 26.97
+  },
+  "S2C_52TEM_20261212_0_L2A": {
+   "cloud": 0.02,
+   "snow": 69.67,
+   "nodata": 0.0,
+   "date": "2026-12-12",
+   "tileCloud": 29.47
   }
  },
  "yongbyon": {
-  "S2A_51TYE_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.01
-  },
   "S2B_51TYE_20241120_0_L2A": {
    "cloud": 6.58,
    "snow": 0.0,
@@ -6332,13 +6430,6 @@
   }
  },
  "kangson": {
-  "S2A_51SYD_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.0
-  },
   "S2B_51SYD_20241120_0_L2A": {
    "cloud": 0.08,
    "snow": 0.0,
@@ -7544,16 +7635,16 @@
    "nodata": 0.0,
    "date": "2026-11-24",
    "tileCloud": 13.77
+  },
+  "S2A_52TEL_20261214_2_L2A": {
+   "cloud": 45.95,
+   "snow": 30.43,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 23.24
   }
  },
  "pyongsan": {
-  "S2A_52SBH_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.17
-  },
   "S2A_52SBH_20241112_0_L2A": {
    "cloud": 0.0,
    "snow": 0.0,
@@ -8232,16 +8323,16 @@
    "nodata": 0.0,
    "date": "2026-11-24",
    "tileCloud": 10.75
+  },
+  "S2C_52SBH_20261212_0_L2A": {
+   "cloud": 8.87,
+   "snow": 0.0,
+   "nodata": 0.0,
+   "date": "2026-12-12",
+   "tileCloud": 3.11
   }
  },
  "sohae": {
-  "S2A_51SXD_20241016_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-16",
-   "tileCloud": 0.0
-  },
   "S2B_51SXD_20241123_0_L2A": {
    "cloud": 3.75,
    "snow": 0.0,
@@ -9375,6 +9466,13 @@
    "nodata": 0.0,
    "date": "2026-11-30",
    "tileCloud": 34.79
+  },
+  "S2B_51SXD_20261203_0_L2A": {
+   "cloud": 0.07,
+   "snow": 0.0,
+   "nodata": 6.69,
+   "date": "2026-12-03",
+   "tileCloud": 1.2
   }
  },
  "tonghae": {
@@ -10098,16 +10196,37 @@
    "nodata": 0.0,
    "date": "2026-11-29",
    "tileCloud": 0.71
+  },
+  "S2A_52TEL_20261201_0_L2A": {
+   "cloud": 0.1,
+   "snow": 0.12,
+   "nodata": 0.0,
+   "date": "2026-12-01",
+   "tileCloud": 0.22
+  },
+  "S2B_52TEL_20261204_0_L2A": {
+   "cloud": 4.77,
+   "snow": 0.18,
+   "nodata": 0.0,
+   "date": "2026-12-04",
+   "tileCloud": 10.03
+  },
+  "S2A_52TEL_20261214_2_L2A": {
+   "cloud": 11.0,
+   "snow": 7.29,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 23.24
+  },
+  "S2B_52TEL_20261214_1_L2A": {
+   "cloud": 4.91,
+   "snow": 9.48,
+   "nodata": 0.0,
+   "date": "2026-12-14",
+   "tileCloud": 32.52
   }
  },
  "sinpo": {
-  "S2A_52TDK_20241023_0_L2A": {
-   "cloud": 13.39,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-23",
-   "tileCloud": 50.63
-  },
   "S2A_52TDK_20241112_0_L2A": {
    "cloud": 0.21,
    "snow": 0.0,
@@ -10880,13 +10999,6 @@
   }
  },
  "kusong": {
-  "S2A_51TXE_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.01
-  },
   "S2B_51TXE_20241120_0_L2A": {
    "cloud": 0.0,
    "snow": 0.0,
@@ -11358,13 +11470,6 @@
   }
  },
  "sunan": {
-  "S2A_51SYD_20241026_0_L2A": {
-   "cloud": 0.0,
-   "snow": 0.0,
-   "nodata": 0.0,
-   "date": "2024-10-26",
-   "tileCloud": 0.0
-  },
   "S2B_51SYD_20241120_0_L2A": {
    "cloud": 0.0,
    "snow": 0.0,
