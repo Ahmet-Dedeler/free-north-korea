@@ -1,6 +1,21 @@
 {
  "category": [
   {
+   "id": "6b73c6a97a61e9cd1481f6876d37a7d2",
+   "title": "Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea Convened",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "e9b790c14f9783221e7219541cc95728",
+   "title": "National Memorial Service for Great Leader Comrade Kim Jong Il Held on 15th Anniversary of His Demise",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "ef6e0ec2f2dd09e6066c3275505f9025",
+   "title": "Respected Comrade Kim Jong Un Visits Kumsusan Palace of Sun on Greatest Memorial Day of Party, State and People",
+   "date": "2026-12-18"
+  },
+  {
    "id": "2db87c82f3af51510f87b8ea7707629f",
    "title": "Respected Comrade Kim Jong Un Inspects Major Munitions Industrial Enterprise",
    "date": "2026-12-17"
@@ -8048,8 +8063,8 @@
    "date": "2025-10-10"
   }
  ],
- "categoryFetched": "2026-12-17",
- "oldestListed": "2025-12-19",
+ "categoryFetched": "2026-12-19",
+ "oldestListed": "2025-12-21",
  "searchFetched": "2026-12-15",
  "titlesKo": {
   "2bd661f15c5178018e860a9ce35e555d": "동부지역에서 전략미싸일발사훈련 진행",
@@ -8311,6 +8326,9 @@
   "99473eb00bc100c0d6e67a46e828aef4": "경애하는 김정은동지께서 황주군에 건설된 량곡가공종합공장을 현지지도하시였다",
   "912287890565f46872794a46c13586b0": "경애하는 김정은동지께서 식료설비종합공장을 현지지도하시였다",
   "2db87c82f3af51510f87b8ea7707629f": "경애하는 김정은동지께서 중요군수공업기업소를 현지지도하시였다",
-  "21d652e0431edd29668dbd4bfbaecf11": "신의주시남새종합가공공장과 하단종합봉사소 준공식 성대히 진행"
+  "21d652e0431edd29668dbd4bfbaecf11": "신의주시남새종합가공공장과 하단종합봉사소 준공식 성대히 진행",
+  "6b73c6a97a61e9cd1481f6876d37a7d2": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의 소집",
+  "e9b790c14f9783221e7219541cc95728": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행",
+  "ef6e0ec2f2dd09e6066c3275505f9025": "경애하는 김정은동지께서 우리 당과 국가,인민의 최대의 추모의 날에 즈음하여 금수산태양궁전을 찾으시였다"
  }
 }

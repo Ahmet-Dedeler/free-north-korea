@@ -1,16 +1,69 @@
 {
- "fetched": "2026-12-17",
- "oldestListed": "2025-12-19",
+ "fetched": "2026-12-19",
+ "oldestListed": "2025-12-21",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-17"
+  "to": "2026-12-19"
  },
  "lastAppearance": {
-  "date": "2026-12-16",
-  "id": "2db87c82f3af51510f87b8ea7707629f",
-  "title": "Respected Comrade Kim Jong Un Inspects Major Munitions Industrial Enterprise"
+  "date": "2026-12-18",
+  "id": "6b73c6a97a61e9cd1481f6876d37a7d2",
+  "title": "Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea Convened"
  },
  "records": [
+  {
+   "id": "6b73c6a97a61e9cd1481f6876d37a7d2",
+   "url": "http://www.kcna.kp/en/article/detail/6b73c6a97a61e9cd1481f6876d37a7d2",
+   "reportDate": "2026-12-19",
+   "title": "Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea Convened",
+   "eventDate": "2026-12-18",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "party",
+   "speech": false,
+   "subject": "Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea Convened",
+   "region": "Pyongyang",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의 소집"
+  },
+  {
+   "id": "e9b790c14f9783221e7219541cc95728",
+   "url": "http://www.kcna.kp/en/article/detail/e9b790c14f9783221e7219541cc95728",
+   "reportDate": "2026-12-18",
+   "title": "National Memorial Service for Great Leader Comrade Kim Jong Il Held on 15th Anniversary of His Demise",
+   "eventDate": "2026-12-17",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "commemoration",
+   "speech": false,
+   "subject": "National Memorial Service for Great Leader Comrade Kim Jong Il Held on 15th Anniversary of His Demise",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행"
+  },
+  {
+   "id": "ef6e0ec2f2dd09e6066c3275505f9025",
+   "url": "http://www.kcna.kp/en/article/detail/ef6e0ec2f2dd09e6066c3275505f9025",
+   "reportDate": "2026-12-18",
+   "title": "Respected Comrade Kim Jong Un Visits Kumsusan Palace of Sun on Greatest Memorial Day of Party, State and People",
+   "eventDate": "2026-12-17",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "commemoration",
+   "speech": false,
+   "subject": "Visits Kumsusan Palace of Sun on Greatest Memorial Day of Party, State and People",
+   "region": "Pyongyang",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "경애하는 김정은동지께서 우리 당과 국가,인민의 최대의 추모의 날에 즈음하여 금수산태양궁전을 찾으시였다"
+  },
   {
    "id": "2db87c82f3af51510f87b8ea7707629f",
    "url": "http://www.kcna.kp/en/article/detail/2db87c82f3af51510f87b8ea7707629f",
