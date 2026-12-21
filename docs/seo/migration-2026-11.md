@@ -80,6 +80,12 @@ these are the likely causes, not proven ones:
   recrawled on Nov 15 after the request; the other five requested that day were not yet. Indexing requested for no
   URLs: the first one hit Quota Exceeded, so the same seven wait. External links unchanged at 102 (99 from the old
   domain). No manual action or security issue. PostHog: 6 to 21 visits a day from Google, Nov 10 to 15.
+- Links checked on 2026-12-21. Search Console now lists 11 external links to the old domain, not 23, and all of them are
+  our own: 8 from this GitHub repo, and one post each on Zenn, OKKY and dcinside. So there are no outside sites to ask
+  for an update; independent links have to be earned. The OKKY post now points at the new domain. The Zenn post still
+  has the old links (they redirect). The dcinside post was made without an account and is left as it is.
+  countless.dev and waterqualityrank.org now carry a one-line footer link. Links from our own sites help Google find
+  pages, but they are no substitute for independent ones.
 
 ## What to check, and when
 
@@ -90,6 +96,6 @@ these are the likely causes, not proven ones:
 
 ## What would help most now
 
-Real links to the new domain. Nothing in the code can replace them for a new domain. Ask sites that already link to the
-old domain (Search Console, Links, old property) to update, and earn new ones from people who cover North Korea, using
+Real links to the new domain. Nothing in the code can replace them for a new domain. The links to the old domain are
+our own (see 2026-12-21), so the work is to earn new ones from people who cover North Korea, using
 the things only we have: dated satellite images of camps, the sanctions lists matched across countries, ship tracking.
