@@ -1,6 +1,6 @@
 # Sentinel-2 change scores (for human review)
 
-Built 2026-12-15 by `scripts/sentinel/build.py`. Nothing on this page is shown on the site.
+Built 2026-12-21 by `scripts/sentinel/build.py`. Nothing on this page is shown on the site.
 
 How to read it: each row compares two cloud-free chips of the same place on the same pixel grid, using only
 pixels that are clear in both. Bands are normalised first, so haze and overall brightness mostly cancel.
@@ -265,6 +265,7 @@ Highest year-over-year: 2025-10-16 → 2026-10-16 (0.929), 2025-02-23 → 2026-0
 | month | 2026-08-27 | 2026-09-11 | 100.0 | 0.42 | 8.23 |
 | month | 2026-09-11 | 2026-10-16 | 100.0 | 0.966 | 34.12 |
 | month | 2026-10-16 | 2026-11-15 | 100.0 | 0.829 | 26.5 |
+| month | 2026-11-15 | 2026-12-20 | 90.7 | 0.555 | 13.1 |
 | year | 2025-02-23 | 2026-02-28 | 65.7 | 0.757 | 21.11 |
 | year | 2025-03-20 | 2026-03-10 | 100.0 | 0.431 | 6.14 |
 | year | 2025-04-29 | 2026-04-19 | 100.0 | 0.336 | 5.77 |
@@ -274,6 +275,7 @@ Highest year-over-year: 2025-10-16 → 2026-10-16 (0.929), 2025-02-23 → 2026-0
 | year | 2025-09-21 | 2026-09-11 | 100.0 | 0.419 | 10.03 |
 | year | 2025-10-16 | 2026-10-16 | 100.0 | 0.929 | 32.09 |
 | year | 2025-11-22 | 2026-11-15 | 100.0 | 0.597 | 16.0 |
+| year | 2025-12-12 | 2026-12-20 | 89.1 | 0.563 | 14.27 |
 
 ## Kyohwaso No. 12, Chongori (`kyohwaso-12-chongori`)
 
@@ -345,7 +347,7 @@ Highest year-over-year: 2025-10-16 → 2026-10-21 (0.725), 2025-02-23 → 2026-0
 
 ## Kangson enrichment site (`kangson`)
 
-Highest year-over-year: 2025-02-23 → 2026-02-28 (0.977), 2025-11-05 → 2026-11-10 (0.502), 2025-05-04 → 2026-05-31 (0.49)
+Highest year-over-year: 2025-02-23 → 2026-02-28 (0.977), 2025-12-12 → 2026-12-20 (0.504), 2025-11-05 → 2026-11-10 (0.502)
 
 | kind | from | to | clear % | score | changed % |
 | --- | --- | --- | --- | --- | --- |
@@ -370,6 +372,7 @@ Highest year-over-year: 2025-02-23 → 2026-02-28 (0.977), 2025-11-05 → 2026-1
 | month | 2026-08-27 | 2026-09-11 | 100.0 | 0.563 | 14.37 |
 | month | 2026-09-11 | 2026-10-01 | 100.0 | 0.491 | 8.18 |
 | month | 2026-10-01 | 2026-11-10 | 100.0 | 0.477 | 9.02 |
+| month | 2026-11-10 | 2026-12-20 | 95.1 | 0.47 | 10.32 |
 | year | 2025-01-04 | 2026-01-19 | 90.7 | 0.485 | 9.97 |
 | year | 2025-02-23 | 2026-02-28 | 96.5 | 0.977 | 35.05 |
 | year | 2025-03-20 | 2026-03-10 | 99.0 | 0.295 | 2.73 |
@@ -380,6 +383,7 @@ Highest year-over-year: 2025-02-23 → 2026-02-28 (0.977), 2025-11-05 → 2026-1
 | year | 2025-09-21 | 2026-09-11 | 100.0 | 0.431 | 5.67 |
 | year | 2025-10-16 | 2026-10-01 | 100.0 | 0.421 | 7.86 |
 | year | 2025-11-05 | 2026-11-10 | 100.0 | 0.502 | 10.42 |
+| year | 2025-12-12 | 2026-12-20 | 95.0 | 0.504 | 12.25 |
 
 ## Punggye-ri nuclear test site (`punggye-ri`)
 

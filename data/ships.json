@@ -1,107 +1,20 @@
 {
  "_doc": "Built by scripts/build-ships.ts from the archive in data/archive/gfw (Global Fishing Watch API) and data/sanctions.json. Do not edit by hand.",
- "fetched": "2026-12-15",
+ "fetched": "2026-12-21",
  "attribution": "Powered by Global Fishing Watch (globalfishingwatch.org). Data: GFW vessel identity v4, port visits v4 and SAR vessel detections, CC BY-NC 4.0.",
  "sources": {
   "gfw": "https://globalfishingwatch.org/our-apis/",
   "license": "https://globalfishingwatch.org/our-apis/documentation/docs/license-rate-limits.md"
  },
- "sanctionsFetched": "2026-12-15",
+ "sanctionsFetched": "2026-12-21",
  "window": {
   "from": "2026-01-01",
-  "to": "2026-12-15"
+  "to": "2026-12-21"
  },
  "radarThrough": "",
  "listedImos": 111,
  "resolved": 105,
  "ships": [
-  {
-   "name": "An San 1",
-   "imo": "7303803",
-   "lists": [
-    "UK",
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "ANSAN1",
-     "flag": "PRK",
-     "mmsi": "445018000",
-     "first": "2012-05-16",
-     "last": "2026-12-12"
-    },
-    {
-     "name": "AMUDARYIA",
-     "flag": "PRK",
-     "mmsi": "445632178",
-     "first": "2014-07-17",
-     "last": "2014-07-17"
-    }
-   ],
-   "lastSeen": "2026-12-12",
-   "visits": [
-    {
-     "start": "2026-12-11",
-     "end": "2026-12-11",
-     "port": "WENZHOU",
-     "country": "CHN",
-     "confidence": 3,
-     "as": "ANSAN1",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-12-08",
-     "end": "2026-12-11",
-     "port": "WENZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "ANSAN1",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-12-02",
-     "end": "2026-12-03",
-     "port": "WENZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "ANSAN1",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-09-21",
-     "end": "2026-09-24",
-     "port": "SHANGHAI",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "ANSAN1",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-09-21",
-     "end": "2026-09-21",
-     "port": "SHANGHAI",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "ANSAN1",
-     "flag": "PRK"
-    },
-    {
-     "start": "2022-05-20",
-     "end": "2026-09-18",
-     "port": "",
-     "country": "PRK",
-     "confidence": 4,
-     "as": "ANSAN1",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 81,
-    "foreign": 47,
-    "since": "2012-05-18"
-   },
-   "radarMonths": []
-  },
   {
    "name": "Bogatyr",
    "imo": "9085730",
@@ -114,7 +27,7 @@
      "flag": "RUS",
      "mmsi": "273390290",
      "first": "2016-10-15",
-     "last": "2026-12-12"
+     "last": "2026-12-19"
     },
     {
      "name": "AFRICAN EXPRESS",
@@ -131,14 +44,23 @@
      "last": "2015-11-03"
     }
    ],
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-19",
    "visits": [
     {
-     "start": "2026-12-10",
-     "end": "2026-12-11",
+     "start": "2026-12-17",
+     "end": "2026-12-17",
      "port": "VLADIVOSTOK",
      "country": "RUS",
      "confidence": 3,
+     "as": "SAKHALIN",
+     "flag": "RUS"
+    },
+    {
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "port": "VLADIVOSTOK",
+     "country": "RUS",
+     "confidence": 4,
      "as": "SAKHALIN",
      "flag": "RUS"
     },
@@ -513,9 +435,651 @@
     }
    ],
    "history": {
-    "visits": 391,
-    "foreign": 391,
+    "visits": 392,
+    "foreign": 392,
     "since": "2012-01-01"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "Chon Ma San",
+   "imo": "8660313",
+   "lists": [
+    "UK",
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "CHON MA SAN",
+     "flag": "PRK",
+     "mmsi": "445082000",
+     "first": "2026-01-26",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "CHONG SAN",
+     "flag": null,
+     "mmsi": "111122000",
+     "first": "2026-07-19",
+     "last": "2026-07-20"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [
+    {
+     "start": "2026-10-21",
+     "end": "2026-10-27",
+     "port": "FUZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "CHON MA SAN",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-09-03",
+     "end": "2026-09-04",
+     "port": "",
+     "country": "PRK",
+     "confidence": 4,
+     "as": "CHON MA SAN",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-03-03",
+     "end": "2026-03-10",
+     "port": "FUZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "CHON MA SAN",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 3,
+    "foreign": 2,
+    "since": "2026-03-03"
+   },
+   "radarMonths": [
+    "2026-07"
+   ]
+  },
+  {
+   "name": "Dawnlight",
+   "imo": "9110236",
+   "lists": [
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "KOSAN",
+     "flag": "PRK",
+     "mmsi": "445529000",
+     "first": "2017-01-29",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "FIRSTGLEAM",
+     "flag": "TZA",
+     "mmsi": "677085200",
+     "first": "2016-02-19",
+     "last": "2016-12-21"
+    },
+    {
+     "name": "DAWNLIGHT",
+     "flag": "MNG",
+     "mmsi": "457097000",
+     "first": "2014-06-21",
+     "last": "2016-03-11"
+    },
+    {
+     "name": "DAWNLIGHT",
+     "flag": "PAN",
+     "mmsi": "370442000",
+     "first": "2012-01-01",
+     "last": "2014-05-08"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [
+    {
+     "start": "2026-04-12",
+     "end": "2026-04-12",
+     "port": "SHIDAO",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "KOSAN",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 134,
+    "foreign": 112,
+    "since": "2012-01-01"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "Hoe Ryong",
+   "imo": "9041552",
+   "lists": [
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "HOE RYONG",
+     "flag": "PRK",
+     "mmsi": "445150000",
+     "first": "2014-09-29",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "FU HAI 77",
+     "flag": "HKG",
+     "mmsi": "477036200",
+     "first": "2023-12-02",
+     "last": "2023-12-16"
+    },
+    {
+     "name": "FU HAI 77",
+     "flag": "HKG",
+     "mmsi": "477036100",
+     "first": "2023-11-26",
+     "last": "2023-11-26"
+    },
+    {
+     "name": "WANGJAESAN 2",
+     "flag": "PRK",
+     "mmsi": "445039000",
+     "first": "2013-01-17",
+     "last": "2014-09-22"
+    },
+    {
+     "name": "FU HAI NO.10",
+     "flag": "BLZ",
+     "mmsi": "312575000",
+     "first": "2012-01-01",
+     "last": "2013-01-17"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [],
+   "history": {
+    "visits": 174,
+    "foreign": 100,
+    "since": "2012-01-01"
+   },
+   "radarMonths": [
+    "2026-09"
+   ]
+  },
+  {
+   "name": "Kum Song 7",
+   "imo": "8739396",
+   "lists": [
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "KUM SONG 7",
+     "flag": "PRK",
+     "mmsi": "445208000",
+     "first": "2016-07-25",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "ZHONG LIAN9",
+     "flag": "SLE",
+     "mmsi": "667001483",
+     "first": "2015-11-16",
+     "last": "2016-07-20"
+    },
+    {
+     "name": "ZHONG LIAN9",
+     "flag": "KHM",
+     "mmsi": "514311000",
+     "first": "2012-01-01",
+     "last": "2015-12-25"
+    },
+    {
+     "name": "ZHONWLIAN9",
+     "flag": "KHM",
+     "mmsi": "515359576",
+     "first": "2015-05-10",
+     "last": "2015-05-10"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [
+    {
+     "start": "2017-06-04",
+     "end": "2026-11-08",
+     "port": "",
+     "country": "PRK",
+     "confidence": 4,
+     "as": "KUM SONG 7",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 275,
+    "foreign": 199,
+    "since": "2012-01-17"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "Po Chon",
+   "imo": "8848276",
+   "lists": [
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "TONG BAK",
+     "flag": "PRK",
+     "mmsi": "445206000",
+     "first": "2017-05-07",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "TB",
+     "flag": "KHM",
+     "mmsi": "514339000",
+     "first": "2015-01-07",
+     "last": "2026-10-12"
+    },
+    {
+     "name": "T.B",
+     "flag": "HKG",
+     "mmsi": "477927500",
+     "first": "2026-01-22",
+     "last": "2026-01-30"
+    },
+    {
+     "name": "ZEBRA",
+     "flag": "FJI",
+     "mmsi": "520377261",
+     "first": "2016-11-12",
+     "last": "2017-03-14"
+    },
+    {
+     "name": "EROS",
+     "flag": "TZA",
+     "mmsi": "677090600",
+     "first": "2016-06-18",
+     "last": "2016-11-07"
+    },
+    {
+     "name": "M/T.EROS",
+     "flag": "SLE",
+     "mmsi": "667001504",
+     "first": "2016-02-03",
+     "last": "2016-04-10"
+    },
+    {
+     "name": "MT DRAGON ACE NO5",
+     "flag": "KOR",
+     "mmsi": "440509000",
+     "first": "2012-01-04",
+     "last": "2015-01-07"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [
+    {
+     "start": "2026-12-17",
+     "end": "2026-12-17",
+     "port": "WENZHOU",
+     "country": "CHN",
+     "confidence": 3,
+     "as": "TONGBAEK",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-10-06",
+     "end": "2026-10-07",
+     "port": "TAIZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "TB",
+     "flag": "KHM"
+    },
+    {
+     "start": "2026-06-28",
+     "end": "2026-07-09",
+     "port": "",
+     "country": "PRK",
+     "confidence": 4,
+     "as": "TONGBAEK",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-03-22",
+     "end": "2026-05-13",
+     "port": "WENZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "TONGBAEK",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 431,
+    "foreign": 412,
+    "since": "2012-01-04"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "South Hill 5",
+   "imo": "9138680",
+   "lists": [
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "NAMDAECHON",
+     "flag": "PRK",
+     "mmsi": "445590000",
+     "first": "2016-12-10",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "SOUTH HILL 5",
+     "flag": "PLW",
+     "mmsi": "511086000",
+     "first": "2014-10-13",
+     "last": "2016-03-03"
+    },
+    {
+     "name": "FREE IMPALA",
+     "flag": "BHS",
+     "mmsi": "311902000",
+     "first": "2012-01-02",
+     "last": "2012-10-10"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [
+    {
+     "start": "2026-12-03",
+     "end": "2026-12-09",
+     "port": "QUANZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "NAMDAECHON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-11-12",
+     "end": "2026-11-17",
+     "port": "ZHUHAI",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "NAMDAECHON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-08-09",
+     "end": "2026-10-28",
+     "port": "",
+     "country": "PRK",
+     "confidence": 4,
+     "as": "NAMDAECHON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-08-04",
+     "end": "2026-08-06",
+     "port": "VLADIVOSTOK",
+     "country": "RUS",
+     "confidence": 4,
+     "as": "NAMDAECHON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-07-07",
+     "end": "2026-08-04",
+     "port": "VLADIVOSTOK",
+     "country": "RUS",
+     "confidence": 4,
+     "as": "NAMDAECHON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-01-18",
+     "end": "2026-01-22",
+     "port": "GOUQI ISLAND",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "NAMDAECHON",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 109,
+    "foreign": 82,
+    "since": "2012-01-04"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "Yu Son",
+   "imo": "8691702",
+   "lists": [
+    "UK",
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "YU SON",
+     "flag": "PRK",
+     "mmsi": "445604000",
+     "first": "2017-05-16",
+     "last": "2026-12-19"
+    },
+    {
+     "name": "Y CHUN",
+     "flag": "FJI",
+     "mmsi": "520377340",
+     "first": "2017-01-09",
+     "last": "2017-04-27"
+    },
+    {
+     "name": "Y CHUN",
+     "flag": "TZA",
+     "mmsi": "677099900",
+     "first": "2016-08-24",
+     "last": "2017-01-09"
+    },
+    {
+     "name": "U SUN",
+     "flag": "PLW",
+     "mmsi": "511329000",
+     "first": "2016-05-11",
+     "last": "2016-08-24"
+    }
+   ],
+   "lastSeen": "2026-12-19",
+   "visits": [
+    {
+     "start": "2026-08-11",
+     "end": "2026-08-15",
+     "port": "FUZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "YU SON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-08-04",
+     "end": "2026-08-07",
+     "port": "FUZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "YU SON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-07-24",
+     "end": "2026-07-26",
+     "port": "SHANGHAI",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "YU SON",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-05-15",
+     "end": "2026-05-31",
+     "port": "LUHUASHAN ANCHORAGE",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "YU SON",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 35,
+    "foreign": 32,
+    "since": "2016-05-12"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "An San 1",
+   "imo": "7303803",
+   "lists": [
+    "UK",
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "ANSAN1",
+     "flag": "PRK",
+     "mmsi": "445018000",
+     "first": "2012-05-16",
+     "last": "2026-12-18"
+    },
+    {
+     "name": "AMUDARYIA",
+     "flag": "PRK",
+     "mmsi": "445632178",
+     "first": "2014-07-17",
+     "last": "2014-07-17"
+    }
+   ],
+   "lastSeen": "2026-12-18",
+   "visits": [
+    {
+     "start": "2026-12-16",
+     "end": "2026-12-16",
+     "port": "GOUQI ISLAND",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-12-13",
+     "end": "2026-12-15",
+     "port": "NINGBO",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-12-11",
+     "end": "2026-12-12",
+     "port": "WENZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-12-08",
+     "end": "2026-12-11",
+     "port": "WENZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-12-02",
+     "end": "2026-12-03",
+     "port": "WENZHOU",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-09-21",
+     "end": "2026-09-24",
+     "port": "SHANGHAI",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2026-09-21",
+     "end": "2026-09-21",
+     "port": "SHANGHAI",
+     "country": "CHN",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    },
+    {
+     "start": "2022-05-20",
+     "end": "2026-09-18",
+     "port": "",
+     "country": "PRK",
+     "confidence": 4,
+     "as": "ANSAN1",
+     "flag": "PRK"
+    }
+   ],
+   "history": {
+    "visits": 83,
+    "foreign": 49,
+    "since": "2012-05-18"
+   },
+   "radarMonths": []
+  },
+  {
+   "name": "Hap Jang Gang 6",
+   "imo": "9066540",
+   "lists": [
+    "UK",
+    "US"
+   ],
+   "ais": [
+    {
+     "name": "HAPJANGGANG6",
+     "flag": "PRK",
+     "mmsi": "445045000",
+     "first": "2014-04-28",
+     "last": "2026-12-18"
+    },
+    {
+     "name": "XIN HONG",
+     "flag": "KHM",
+     "mmsi": "515160000",
+     "first": "2012-01-16",
+     "last": "2013-02-02"
+    }
+   ],
+   "lastSeen": "2026-12-18",
+   "visits": [],
+   "history": {
+    "visits": 71,
+    "foreign": 69,
+    "since": "2012-01-17"
    },
    "radarMonths": []
   },
@@ -531,7 +1095,7 @@
      "flag": "KOR",
      "mmsi": "440000450",
      "first": "2016-10-14",
-     "last": "2026-12-12"
+     "last": "2026-12-16"
     },
     {
      "name": "HYONG JE BONG",
@@ -597,14 +1161,23 @@
      "last": "2012-11-24"
     }
    ],
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-16",
    "visits": [
     {
-     "start": "2026-12-10",
-     "end": "2026-12-11",
+     "start": "2026-12-16",
+     "end": "2026-12-16",
      "port": "",
      "country": "KOR",
      "confidence": 3,
+     "as": "EUGENE1HO",
+     "flag": "KOR"
+    },
+    {
+     "start": "2026-12-10",
+     "end": "2026-12-15",
+     "port": "",
+     "country": "KOR",
+     "confidence": 4,
      "as": "EUGENE1HO",
      "flag": "KOR"
     },
@@ -1258,347 +1831,36 @@
     }
    ],
    "history": {
-    "visits": 1416,
-    "foreign": 1329,
+    "visits": 1417,
+    "foreign": 1330,
     "since": "2012-01-25"
    },
    "radarMonths": []
   },
   {
-   "name": "Hap Jang Gang 6",
-   "imo": "9066540",
+   "name": "Sam Ma 2",
+   "imo": "8106496",
    "lists": [
     "UK",
     "US"
    ],
    "ais": [
     {
-     "name": "HAPJANGGANG6",
+     "name": "SAMMA2",
      "flag": "PRK",
-     "mmsi": "445045000",
-     "first": "2014-04-28",
-     "last": "2026-12-12"
-    },
-    {
-     "name": "XIN HONG",
-     "flag": "KHM",
-     "mmsi": "515160000",
-     "first": "2012-01-16",
-     "last": "2013-02-02"
+     "mmsi": "445220000",
+     "first": "2012-10-27",
+     "last": "2026-12-14"
     }
    ],
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-14",
    "visits": [],
    "history": {
-    "visits": 71,
-    "foreign": 69,
-    "since": "2012-01-17"
+    "visits": 50,
+    "foreign": 46,
+    "since": "2012-10-27"
    },
    "radarMonths": []
-  },
-  {
-   "name": "Kum Song 7",
-   "imo": "8739396",
-   "lists": [
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "KUM SONG 7",
-     "flag": "PRK",
-     "mmsi": "445208000",
-     "first": "2016-07-25",
-     "last": "2026-12-12"
-    },
-    {
-     "name": "ZHONG LIAN9",
-     "flag": "SLE",
-     "mmsi": "667001483",
-     "first": "2015-11-16",
-     "last": "2016-07-20"
-    },
-    {
-     "name": "ZHONG LIAN9",
-     "flag": "KHM",
-     "mmsi": "514311000",
-     "first": "2012-01-01",
-     "last": "2015-12-25"
-    },
-    {
-     "name": "ZHONWLIAN9",
-     "flag": "KHM",
-     "mmsi": "515359576",
-     "first": "2015-05-10",
-     "last": "2015-05-10"
-    }
-   ],
-   "lastSeen": "2026-12-12",
-   "visits": [
-    {
-     "start": "2017-06-04",
-     "end": "2026-11-08",
-     "port": "",
-     "country": "PRK",
-     "confidence": 4,
-     "as": "KUM SONG 7",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 275,
-    "foreign": 199,
-    "since": "2012-01-17"
-   },
-   "radarMonths": []
-  },
-  {
-   "name": "Po Chon",
-   "imo": "8848276",
-   "lists": [
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "TONGBAEK",
-     "flag": "PRK",
-     "mmsi": "445206000",
-     "first": "2017-05-07",
-     "last": "2026-12-12"
-    },
-    {
-     "name": "TB",
-     "flag": "KHM",
-     "mmsi": "514339000",
-     "first": "2015-01-07",
-     "last": "2026-10-12"
-    },
-    {
-     "name": "T.B",
-     "flag": "HKG",
-     "mmsi": "477927500",
-     "first": "2026-01-22",
-     "last": "2026-01-30"
-    },
-    {
-     "name": "ZEBRA",
-     "flag": "FJI",
-     "mmsi": "520377261",
-     "first": "2016-11-12",
-     "last": "2017-03-14"
-    },
-    {
-     "name": "EROS",
-     "flag": "TZA",
-     "mmsi": "677090600",
-     "first": "2016-06-18",
-     "last": "2016-11-07"
-    },
-    {
-     "name": "M/T.EROS",
-     "flag": "SLE",
-     "mmsi": "667001504",
-     "first": "2016-02-03",
-     "last": "2016-04-10"
-    },
-    {
-     "name": "MT DRAGON ACE NO5",
-     "flag": "KOR",
-     "mmsi": "440509000",
-     "first": "2012-01-04",
-     "last": "2015-01-07"
-    }
-   ],
-   "lastSeen": "2026-12-12",
-   "visits": [
-    {
-     "start": "2026-10-06",
-     "end": "2026-10-07",
-     "port": "TAIZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "TB",
-     "flag": "KHM"
-    },
-    {
-     "start": "2026-06-28",
-     "end": "2026-07-09",
-     "port": "",
-     "country": "PRK",
-     "confidence": 4,
-     "as": "TONGBAEK",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-03-22",
-     "end": "2026-05-13",
-     "port": "WENZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "TONGBAEK",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 430,
-    "foreign": 411,
-    "since": "2012-01-04"
-   },
-   "radarMonths": []
-  },
-  {
-   "name": "South Hill 5",
-   "imo": "9138680",
-   "lists": [
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "NAMDAECHON",
-     "flag": "PRK",
-     "mmsi": "445590000",
-     "first": "2016-12-10",
-     "last": "2026-12-12"
-    },
-    {
-     "name": "SOUTH HILL 5",
-     "flag": "PLW",
-     "mmsi": "511086000",
-     "first": "2014-10-13",
-     "last": "2016-03-03"
-    },
-    {
-     "name": "FREE IMPALA",
-     "flag": "BHS",
-     "mmsi": "311902000",
-     "first": "2012-01-02",
-     "last": "2012-10-10"
-    }
-   ],
-   "lastSeen": "2026-12-12",
-   "visits": [
-    {
-     "start": "2026-12-03",
-     "end": "2026-12-09",
-     "port": "QUANZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "NAMDAECHON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-11-12",
-     "end": "2026-11-17",
-     "port": "ZHUHAI",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "NAMDAECHON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-08-09",
-     "end": "2026-10-28",
-     "port": "",
-     "country": "PRK",
-     "confidence": 4,
-     "as": "NAMDAECHON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-08-04",
-     "end": "2026-08-06",
-     "port": "VLADIVOSTOK",
-     "country": "RUS",
-     "confidence": 4,
-     "as": "NAMDAECHON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-07-07",
-     "end": "2026-08-04",
-     "port": "VLADIVOSTOK",
-     "country": "RUS",
-     "confidence": 4,
-     "as": "NAMDAECHON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-01-18",
-     "end": "2026-01-22",
-     "port": "GOUQI ISLAND",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "NAMDAECHON",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 109,
-    "foreign": 82,
-    "since": "2012-01-04"
-   },
-   "radarMonths": []
-  },
-  {
-   "name": "Chon Ma San",
-   "imo": "8660313",
-   "lists": [
-    "UK",
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "CHON MA SAN",
-     "flag": "PRK",
-     "mmsi": "445082000",
-     "first": "2026-01-26",
-     "last": "2026-12-11"
-    },
-    {
-     "name": "CHONG SAN",
-     "flag": null,
-     "mmsi": "111122000",
-     "first": "2026-07-19",
-     "last": "2026-07-20"
-    }
-   ],
-   "lastSeen": "2026-12-11",
-   "visits": [
-    {
-     "start": "2026-10-21",
-     "end": "2026-10-27",
-     "port": "FUZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "CHON MA SAN",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-09-03",
-     "end": "2026-09-04",
-     "port": "",
-     "country": "PRK",
-     "confidence": 4,
-     "as": "CHON MA SAN",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-03-03",
-     "end": "2026-03-10",
-     "port": "FUZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "CHON MA SAN",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 3,
-    "foreign": 2,
-    "since": "2026-03-03"
-   },
-   "radarMonths": [
-    "2026-07"
-   ]
   },
   {
    "name": "Chong Rim 2",
@@ -1857,31 +2119,6 @@
    "radarMonths": []
   },
   {
-   "name": "Sam Ma 2",
-   "imo": "8106496",
-   "lists": [
-    "UK",
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "SAMMA2",
-     "flag": "PRK",
-     "mmsi": "445220000",
-     "first": "2012-10-27",
-     "last": "2026-11-28"
-    }
-   ],
-   "lastSeen": "2026-11-28",
-   "visits": [],
-   "history": {
-    "visits": 50,
-    "foreign": 46,
-    "since": "2012-10-27"
-   },
-   "radarMonths": []
-  },
-  {
    "name": "So Baek San",
    "imo": "8658267",
    "lists": [
@@ -1928,61 +2165,6 @@
     "visits": 226,
     "foreign": 142,
     "since": "2012-12-10"
-   },
-   "radarMonths": []
-  },
-  {
-   "name": "Dawnlight",
-   "imo": "9110236",
-   "lists": [
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "KOSAN",
-     "flag": "PRK",
-     "mmsi": "445529000",
-     "first": "2017-01-29",
-     "last": "2026-10-30"
-    },
-    {
-     "name": "FIRSTGLEAM",
-     "flag": "TZA",
-     "mmsi": "677085200",
-     "first": "2016-02-19",
-     "last": "2016-12-21"
-    },
-    {
-     "name": "DAWNLIGHT",
-     "flag": "MNG",
-     "mmsi": "457097000",
-     "first": "2014-06-21",
-     "last": "2016-03-11"
-    },
-    {
-     "name": "DAWNLIGHT",
-     "flag": "PAN",
-     "mmsi": "370442000",
-     "first": "2012-01-01",
-     "last": "2014-05-08"
-    }
-   ],
-   "lastSeen": "2026-10-30",
-   "visits": [
-    {
-     "start": "2026-04-12",
-     "end": "2026-04-12",
-     "port": "SHIDAO",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "KOSAN",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 134,
-    "foreign": 112,
-    "since": "2012-01-01"
    },
    "radarMonths": []
   },
@@ -2129,60 +2311,6 @@
    "radarMonths": []
   },
   {
-   "name": "Hoe Ryong",
-   "imo": "9041552",
-   "lists": [
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "HOE RYONG",
-     "flag": "PRK",
-     "mmsi": "445150000",
-     "first": "2014-09-29",
-     "last": "2026-09-24"
-    },
-    {
-     "name": "FU HAI 77",
-     "flag": "HKG",
-     "mmsi": "477036200",
-     "first": "2023-12-02",
-     "last": "2023-12-16"
-    },
-    {
-     "name": "FU HAI 77",
-     "flag": "HKG",
-     "mmsi": "477036100",
-     "first": "2023-11-26",
-     "last": "2023-11-26"
-    },
-    {
-     "name": "WANGJAESAN 2",
-     "flag": "PRK",
-     "mmsi": "445039000",
-     "first": "2013-01-17",
-     "last": "2014-09-22"
-    },
-    {
-     "name": "FU HAI NO.10",
-     "flag": "BLZ",
-     "mmsi": "312575000",
-     "first": "2012-01-01",
-     "last": "2013-01-17"
-    }
-   ],
-   "lastSeen": "2026-09-24",
-   "visits": [],
-   "history": {
-    "visits": 174,
-    "foreign": 100,
-    "since": "2012-01-01"
-   },
-   "radarMonths": [
-    "2026-09"
-   ]
-  },
-  {
    "name": "Gold Star 3",
    "imo": "8405402",
    "lists": [
@@ -2308,89 +2436,6 @@
     "visits": 17,
     "foreign": 11,
     "since": "2017-12-28"
-   },
-   "radarMonths": []
-  },
-  {
-   "name": "Yu Son",
-   "imo": "8691702",
-   "lists": [
-    "UK",
-    "US"
-   ],
-   "ais": [
-    {
-     "name": "YU SON",
-     "flag": "PRK",
-     "mmsi": "445604000",
-     "first": "2017-05-16",
-     "last": "2026-08-19"
-    },
-    {
-     "name": "Y CHUN",
-     "flag": "FJI",
-     "mmsi": "520377340",
-     "first": "2017-01-09",
-     "last": "2017-04-27"
-    },
-    {
-     "name": "Y CHUN",
-     "flag": "TZA",
-     "mmsi": "677099900",
-     "first": "2016-08-24",
-     "last": "2017-01-09"
-    },
-    {
-     "name": "U SUN",
-     "flag": "PLW",
-     "mmsi": "511329000",
-     "first": "2016-05-11",
-     "last": "2016-08-24"
-    }
-   ],
-   "lastSeen": "2026-08-19",
-   "visits": [
-    {
-     "start": "2026-08-11",
-     "end": "2026-08-15",
-     "port": "FUZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "YU SON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-08-04",
-     "end": "2026-08-07",
-     "port": "FUZHOU",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "YU SON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-07-24",
-     "end": "2026-07-26",
-     "port": "SHANGHAI",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "YU SON",
-     "flag": "PRK"
-    },
-    {
-     "start": "2026-05-15",
-     "end": "2026-05-31",
-     "port": "LUHUASHAN ANCHORAGE",
-     "country": "CHN",
-     "confidence": 4,
-     "as": "YU SON",
-     "flag": "PRK"
-    }
-   ],
-   "history": {
-    "visits": 35,
-    "foreign": 32,
-    "since": "2016-05-12"
    },
    "radarMonths": []
   },
@@ -5721,12 +5766,12 @@
   },
   {
    "month": "2026-12",
-   "detections": 2135,
+   "detections": 2597,
    "matched": 0,
    "flags": {},
-   "passes": 8,
+   "passes": 12,
    "firstFetched": "2026-12-15",
-   "updated": "2026-12-15"
+   "updated": "2026-12-21"
   }
  ],
  "radarYears": [
@@ -5795,16 +5840,16 @@
   },
   {
    "year": "2026",
-   "detections": 49773,
+   "detections": 50235,
    "matched": 205,
-   "passes": 196,
+   "passes": 200,
    "months": 12
   }
  ],
  "ports": {
-  "visits": 710,
-  "vessels": 195,
-  "foreignVisits": 62,
+  "visits": 721,
+  "vessels": 197,
+  "foreignVisits": 65,
   "list": [
    {
     "port": "NAMPO",
@@ -5812,9 +5857,9 @@
     "portId": "prk-nampo",
     "lat": 38.7163,
     "lon": 125.421,
-    "visits": 587,
+    "visits": 592,
     "flags": {
-     "PRK": 556,
+     "PRK": 561,
      "TZA": 2,
      "COM": 4,
      "CHN": 14,
@@ -5832,13 +5877,13 @@
     "portId": "prk-prk-14",
     "lat": 39.8866,
     "lon": 124.281,
-    "visits": 37,
+    "visits": 39,
     "flags": {
      "PRK": 8,
-     "CHN": 20,
+     "CHN": 22,
      "SHN": 9
     },
-    "vessels": 15
+    "vessels": 17
    },
    {
     "port": "CHONGJIN",
@@ -5846,9 +5891,9 @@
     "portId": "prk-prk-19",
     "lat": 41.7597,
     "lon": 129.7625,
-    "visits": 31,
+    "visits": 32,
     "flags": {
-     "PRK": 31
+     "PRK": 32
     },
     "vessels": 24
    },
@@ -5858,9 +5903,9 @@
     "portId": "prk-taean",
     "lat": 38.8216,
     "lon": 125.5296,
-    "visits": 26,
+    "visits": 27,
     "flags": {
-     "PRK": 23,
+     "PRK": 24,
      "RUS": 2,
      "CHN": 1
     },
@@ -5872,12 +5917,12 @@
     "portId": "prk-wonsan",
     "lat": 39.1585,
     "lon": 127.4654,
-    "visits": 9,
+    "visits": 10,
     "flags": {
-     "PRK": 8,
+     "PRK": 9,
      "RUS": 1
     },
-    "vessels": 8
+    "vessels": 9
    },
    {
     "port": "SINUIJU",
@@ -5885,9 +5930,9 @@
     "portId": "prk-prk-5",
     "lat": 39.9195,
     "lon": 124.3074,
-    "visits": 8,
+    "visits": 9,
     "flags": {
-     "CHN": 2,
+     "CHN": 3,
      "PRK": 6
     },
     "vessels": 5
@@ -5919,6 +5964,66 @@
   ],
   "foreign": [
    {
+    "name": "DANYUBU9008",
+    "mmsi": "412212184",
+    "flag": "CHN",
+    "vtype": "fishing",
+    "first": "2026-12-13",
+    "last": "2026-12-17",
+    "visits": 1,
+    "ports": {
+     "~SINUIJU": 1
+    }
+   },
+   {
+    "name": "DANHANG035",
+    "mmsi": "413845416",
+    "flag": "CHN",
+    "vtype": "passenger",
+    "first": "2026-07-09",
+    "last": "2026-12-16",
+    "visits": 2,
+    "ports": {
+     "~SINUIJU": 2
+    }
+   },
+   {
+    "name": "LIAODANYU21395",
+    "mmsi": "412212061",
+    "flag": "CHN",
+    "vtype": "fishing",
+    "first": "2026-10-31",
+    "last": "2026-12-16",
+    "visits": 7,
+    "ports": {
+     "~SINUIJU": 7
+    }
+   },
+   {
+    "name": "LIAOZHUANGYU21110",
+    "mmsi": "412206656",
+    "flag": "CHN",
+    "vtype": "fishing",
+    "first": "2026-12-15",
+    "last": "2026-12-16",
+    "visits": 1,
+    "ports": {
+     "~SINUIJU": 1
+    }
+   },
+   {
+    "name": "",
+    "mmsi": "412215471",
+    "flag": "CHN",
+    "vtype": "fishing",
+    "first": "2026-10-25",
+    "last": "2026-12-15",
+    "visits": 2,
+    "ports": {
+     "~SINUIJU": 2
+    }
+   },
+   {
     "name": "",
     "mmsi": "412211848",
     "flag": "CHN",
@@ -5940,18 +6045,6 @@
     "visits": 9,
     "ports": {
      "~SINUIJU": 9
-    }
-   },
-   {
-    "name": "",
-    "mmsi": "412215471",
-    "flag": "CHN",
-    "vtype": "fishing",
-    "first": "2026-10-25",
-    "last": "2026-12-02",
-    "visits": 2,
-    "ports": {
-     "~SINUIJU": 2
     }
    },
    {
@@ -5988,18 +6081,6 @@
     "visits": 5,
     "ports": {
      "~SINUIJU": 5
-    }
-   },
-   {
-    "name": "LIAODANYU21395",
-    "mmsi": "412212061",
-    "flag": "CHN",
-    "vtype": "fishing",
-    "first": "2026-10-31",
-    "last": "2026-11-22",
-    "visits": 7,
-    "ports": {
-     "~SINUIJU": 7
     }
    },
    {
@@ -6120,18 +6201,6 @@
     "visits": 1,
     "ports": {
      "WONSAN": 1
-    }
-   },
-   {
-    "name": "DANHANG035",
-    "mmsi": "413845416",
-    "flag": "CHN",
-    "vtype": "passenger",
-    "first": "2026-07-09",
-    "last": "2026-07-10",
-    "visits": 1,
-    "ports": {
-     "~SINUIJU": 1
     }
    },
    {

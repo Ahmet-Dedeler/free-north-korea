@@ -1,26 +1,26 @@
 {
   "nkdb-visual-atlas-locations": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
     "fingerprint": null,
     "detail": "HTTP 429",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "nkdb-visual-atlas-incidents": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
     "fingerprint": null,
     "detail": "HTTP 429",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "korea-future-nkpd-facilities": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "37036279493b4840",
     "detail": "234,303 bytes",
@@ -29,16 +29,16 @@
     "ok": true
   },
   "hrnk-prison-camp-kml": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "6479f295856a46bb",
+    "fingerprint": "ac41dee619d41b95",
     "detail": "48,801 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "csis-beyond-parallel-markets": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://beyondparallel.csis.org/markets-private-economy-capitalism-north-korea/",
     "detail": "reachable, no change signal",
@@ -47,25 +47,25 @@
     "ok": true
   },
   "un-sc-1718-sanctions-list": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "215aaccb226db6cf",
+    "fingerprint": "0469c9fccb72ab53",
     "detail": "2,177,030 bytes (redirected to https://unsolprodfiles.blob.core.windows.net/publiclegacyxmlfiles/EN/consolidatedLegacyByPRN.xml)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "us-ofac-sdn-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "741826d2ddc3ec60",
-    "detail": "29,686,636 bytes (redirected to https://wc2h-sls-prod-public-published.s3.us-gov-west-1.amazonaws.com/Published/579a0602-bb3e-4924-9658-a13ac60313bc/2026-12-09/30d36ec1-0acc-4973-92aa-0a45691fda91/SDN.XML)",
+    "fingerprint": "85678d080394baa0",
+    "detail": "29,717,514 bytes (redirected to https://wc2h-sls-prod-public-published.s3.us-gov-west-1.amazonaws.com/Published/bf258769-884c-4571-8eb4-1b17b6b83f0f/2026-12-17/ae957352-ab32-4129-a597-8d1196153457/SDN.XML)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "csis-beyond-parallel-missile-bases": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://beyondparallel.csis.org/",
     "detail": "reachable, no change signal",
@@ -74,16 +74,16 @@
     "ok": true
   },
   "csis-beyond-parallel-provocations": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "d77f5b951984",
-    "detail": "last commit 2026-12-14: bot fetched/updated data",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "442b51fee5bc",
+    "detail": "last commit 2026-12-21: bot fetched/updated data",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "nagix-nk-missile-tests": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "b2ecacabf2b8",
     "detail": "last commit 2026-12-10: Add 2026-12-10 tests as preliminary figures",
@@ -92,16 +92,16 @@
     "ok": true
   },
   "hdx-ocha-cod-ab-prk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "5da6bc5d1b326a5c",
-    "detail": "17,295 bytes",
+    "fingerprint": "90e07a1bf79757c6",
+    "detail": "17,282 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "hdx-ocha-cod-ps-prk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "fb2fe628388aea0b",
     "detail": "23,201 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/f21a15b9-2ccb-4917-985f-1ab64c379526/prk_pop_adm2_v2.csv)",
@@ -110,7 +110,7 @@
     "ok": true
   },
   "nasa-gibs-black-marble-wmts": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://idfs.earthdatacloud.nasa.gov/realms/edl/protocol/openid-connect/auth",
     "detail": "reachable, no change signal (redirected to https://idfs.earthdatacloud.nasa.gov/realms/edl/protocol/openid-connect/auth)",
@@ -119,7 +119,7 @@
     "ok": true
   },
   "nk-missile-tests": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "b2ecacabf2b8",
     "detail": "last commit 2026-12-10: Add 2026-12-10 tests as preliminary figures",
@@ -128,17 +128,17 @@
     "ok": true
   },
   "cns-missile-db": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "osint-tools-north-korea": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "c518b948489f",
     "detail": "last commit 2026-10-19: Update README.md",
@@ -147,35 +147,35 @@
     "ok": true
   },
   "nkpd": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 0,
     "fingerprint": null,
     "detail": "error: fetch failed",
     "upstreamDate": null,
     "changedAt": "2026-10-19T13:12:45.095Z",
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "hrnk-satellite-camp-reports": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "4483c5beff3ad25d",
-    "detail": "last-modified Tue, 24 Nov 2026 11:57:42 GMT (redirected to https://www.hrnk.org/documentation/)",
-    "upstreamDate": "2026-11-24",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "8a29c07335be1558",
+    "detail": "last-modified Sun, 20 Dec 2026 18:43:53 GMT (redirected to https://www.hrnk.org/documentation/)",
+    "upstreamDate": "2026-12-20",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "curtis-melvin-nk-uncovered": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "3947ffe005f8d536",
+    "fingerprint": "27fd15d57f5a09ba",
     "detail": "200,513 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "un-coi-dprk-report": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "bd8389937860ff9e",
     "detail": "reachable, no change signal",
@@ -184,7 +184,7 @@
     "ok": true
   },
   "rok-mou-human-rights-report": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.unikorea.go.kr/web/unikorea/main",
     "detail": "reachable, no change signal (redirected to https://www.unikorea.go.kr/web/unikorea/main)",
@@ -193,7 +193,7 @@
     "ok": true
   },
   "kinu-white-paper-human-rights": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.kinu.or.kr/main/module/report/index.do",
     "detail": "reachable, no change signal",
@@ -202,34 +202,34 @@
     "ok": true
   },
   "david-hawk-hidden-gulag": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "4483c5beff3ad25d",
-    "detail": "last-modified Tue, 24 Nov 2026 11:57:42 GMT (redirected to https://www.hrnk.org/documentation/)",
-    "upstreamDate": "2026-11-24",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "8a29c07335be1558",
+    "detail": "last-modified Sun, 20 Dec 2026 18:43:53 GMT (redirected to https://www.hrnk.org/documentation/)",
+    "upstreamDate": "2026-12-20",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "dailynk-market-indicators": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "949e8c79b9df6ab2",
-    "detail": "318,700 bytes",
+    "fingerprint": "bed2a5c1bd7dd9a1",
+    "detail": "317,747 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "un-comtrade-china-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "798586dec4cc4dde",
+    "fingerprint": "dc9f0ad54561f90c",
     "detail": "448,543 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "kotra-dprk-trade-report": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.kotra.or.kr/index.do",
     "detail": "reachable, no change signal (redirected to https://www.kotra.or.kr/index.do)",
@@ -238,16 +238,16 @@
     "ok": true
   },
   "opensanctions-dprk-collection": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "e6c2b38fa812a859",
-    "detail": "416,240,979 bytes (redirected to https://data.opensanctions.org/artifacts/sanctions/20261214194705-clt/targets.nested.json)",
+    "fingerprint": "cd98507ab5811193",
+    "detail": "423,963,264 bytes (redirected to https://data.opensanctions.org/artifacts/sanctions/20261221135248-kdj/targets.nested.json)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "rusi-dprk-reports-database": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "0dac2ea85b9236e9",
     "detail": "44,382 bytes",
@@ -256,16 +256,16 @@
     "ok": true
   },
   "msmt-sanctions-monitoring-reports": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "556798d69e28d0fb",
+    "fingerprint": "888121f33165e40f",
     "detail": "3,612 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "tayvano-lazarus-research": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "9cf63715ebb9",
     "detail": "last commit 2026-11-05: binance ostium",
@@ -274,16 +274,16 @@
     "ok": true
   },
   "geofabrik-north-korea-osm": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "ed47fcf5dc5c1208",
-    "detail": "last-modified Tue, 15 Dec 2026 01:31:05 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "2a4446decba81b96",
+    "detail": "last-modified Mon, 21 Dec 2026 15:15:25 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "irenk-north-korea-mines": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "e502e23f383e9202",
     "detail": "reachable, no change signal (redirected to https://irenk.sonosa.or.kr/)",
@@ -292,7 +292,7 @@
     "ok": true
   },
   "regional-development-20x10-factories": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.38north.org/tag/20x10-regional-development-plan/",
     "detail": "reachable, no change signal",
@@ -301,7 +301,7 @@
     "ok": true
   },
   "unikorea-nkmap-api": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "9ae3764196de25d7",
     "detail": "last-modified Wed, 28 Oct 2026 05:04:18 GMT",
@@ -310,7 +310,7 @@
     "ok": true
   },
   "unikorea-defector-statistics": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://unikorea.go.kr/web/unikorea/contents/status_lately",
     "detail": "reachable, no change signal",
@@ -319,7 +319,7 @@
     "ok": true
   },
   "data-go-kr-defector-origins": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.data.go.kr/data/15106185/fileData.do",
     "detail": "reachable, no change signal",
@@ -328,7 +328,7 @@
     "ok": true
   },
   "kosis-bukhan-statistics": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/bukhan/",
     "detail": "reachable, no change signal",
@@ -337,16 +337,16 @@
     "ok": true
   },
   "asiapress-rimjingang-market-prices": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "03e257d99d306f50",
-    "detail": "last-modified Tue, 08 Dec 2026 02:31:04 GMT",
-    "upstreamDate": "2026-12-08",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "2459efa5bca28003",
+    "detail": "last-modified Fri, 18 Dec 2026 07:00:59 GMT",
+    "upstreamDate": "2026-12-18",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "soseikai-missing-persons-database": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "2b63acf994ce5624",
     "detail": "reachable, no change signal",
@@ -355,7 +355,7 @@
     "ok": true
   },
   "japan-mod-missile-announcements": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "80418128d5f8db22",
     "detail": "last-modified Tue, 08 Dec 2026 09:34:49 GMT",
@@ -364,7 +364,7 @@
     "ok": true
   },
   "kinu-human-rights-whitepaper": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.kinu.or.kr/main/module/report/index.do",
     "detail": "reachable, no change signal",
@@ -373,7 +373,7 @@
     "ok": true
   },
   "mou-nk-human-rights-report": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "6f6a4e56098cfd9a",
     "detail": "reachable, no change signal",
@@ -382,7 +382,7 @@
     "ok": true
   },
   "ngii-nk-spatial-platform": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.ngii.go.kr/eng/content.do",
     "detail": "reachable, no change signal",
@@ -391,7 +391,7 @@
     "ok": true
   },
   "rok-jcs-missile-announcements": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "bb7d3e18d0146e75",
     "detail": "last-modified Tue, 08 Dec 2026 07:26:00 GMT",
@@ -400,27 +400,27 @@
     "ok": true
   },
   "nti-dprk-nuclear-facilities": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "nti-dprk-missile-facilities": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "stimson-38-north-imagery": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.38north.org/",
     "detail": "reachable, no change signal",
@@ -429,90 +429,91 @@
     "ok": true
   },
   "access-dprk-bogle": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "ba982086dcf573a1",
+    "fingerprint": "7b1602f2de81b35c",
     "detail": "216,655 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "rusi-dprk-russia-maritime-transfers": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "88479495b3c0610f",
+    "fingerprint": "082ffdf42301e553",
     "detail": "reachable, no change signal",
     "upstreamDate": "2026-11-30",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "car-missile-wreckage-ukraine": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "33d3584c5c8b5aa0",
-    "detail": "last-modified Tue, 15 Dec 2026 01:40:25 GMT",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "21cdd275ead0716e",
+    "detail": "last-modified Mon, 21 Dec 2026 15:18:09 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "gur-rok-nis-storm-corps-kursk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
-    "status": 200,
+    "checkedAt": "2026-12-21T15:16:06.497Z",
+    "status": 403,
     "fingerprint": "924bf774baacd877",
-    "detail": "last-modified Tue, 15 Dec 2026 00:56:56 GMT",
+    "detail": "HTTP 403 (first miss, rechecked next week)",
     "upstreamDate": "2026-12-15",
     "changedAt": "2026-12-15T01:38:32.937Z",
-    "ok": true
+    "ok": true,
+    "failStreak": 1
   },
   "kpaaf-airbases-dataset": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "b075c25aacb335d7",
+    "fingerprint": "cf805031780ab6f2",
     "detail": "16,384 bytes (redirected to https://nuke.fas.org/guide/dprk/facility/air_base.htm)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "kpn-naval-bases-submarines": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "77958f9dfe6e9681",
-    "detail": "last-modified Mon, 07 Dec 2026 21:15:41 GMT (redirected to https://www.hisutton.com/)",
-    "upstreamDate": "2026-12-07",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "f1eebca9ba8492f0",
+    "detail": "last-modified Sun, 20 Dec 2026 15:47:59 GMT (redirected to https://www.hisutton.com/)",
+    "upstreamDate": "2026-12-20",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "dmz-hardened-artillery-sites": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "75a718b88b4bb74f",
-    "detail": "last-modified Tue, 15 Dec 2026 01:34:40 GMT",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "9286b4861c4f6613",
+    "detail": "last-modified Mon, 21 Dec 2026 15:14:39 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "kpa-corps-order-of-battle": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "openstreetmap-dprk-military": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 502,
     "fingerprint": null,
     "detail": "HTTP 502",
     "upstreamDate": null,
     "changedAt": "2026-10-26T13:00:28.902Z",
     "ok": false,
-    "failStreak": 8
+    "failStreak": 9
   },
   "justin-meyers-dprk-boundaries": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "f86353a1b18e",
     "detail": "last commit 2017-04-10: upload admin 1s",
@@ -521,17 +522,17 @@
     "ok": true
   },
   "unfpa-cbs-2008-census-report": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
-    "fingerprint": "up:https://web.archive.org/web/20120710101736/http://unstats.un.org/unsd/demographic/sources/census/2010_PHC/North_Korea/North_Korea_more.htm",
-    "detail": "HTTP 429 (first miss, rechecked next week)",
+    "fingerprint": null,
+    "detail": "HTTP 429",
     "upstreamDate": null,
-    "changedAt": null,
-    "ok": true,
-    "failStreak": 1
+    "changedAt": "2026-12-21T15:16:06.497Z",
+    "ok": false,
+    "failStreak": 2
   },
   "worldpop-prk-100m-constrained": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://hub.worldpop.org/geodata/summary",
     "detail": "reachable, no change signal",
@@ -540,7 +541,7 @@
     "ok": true
   },
   "kontur-population-h3-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 202,
     "fingerprint": "5feceb66ffc86f38",
     "detail": "reachable, no change signal",
@@ -549,34 +550,34 @@
     "ok": true
   },
   "wfp-vam-subnational-rainfall": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "6e9cf2e1a958a1b3",
-    "detail": "4,115,873 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/40f285ff-54b2-4544-80a5-d1a79eb70935/prk-rainfall-subnat-5ytd.csv)",
+    "fingerprint": "dda54767a21547dc",
+    "detail": "4,139,386 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/40f285ff-54b2-4544-80a5-d1a79eb70935/prk-rainfall-subnat-5ytd.csv)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "wfp-vam-subnational-ndvi": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "0784dc452f5e34cb",
-    "detail": "2,093,148 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/090d39d3-0d87-48a9-ad3d-1d7aea2ebdc8/prk-ndvi-subnat-5ytd.csv)",
+    "fingerprint": "9bf792b471044bd2",
+    "detail": "2,117,063 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/090d39d3-0d87-48a9-ad3d-1d7aea2ebdc8/prk-ndvi-subnat-5ytd.csv)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "unicef-mics-2017-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "a44ed147408bc577",
-    "detail": "last-modified Mon, 14 Dec 2026 20:34:44 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "c1c5f12e83588653",
+    "detail": "last-modified Mon, 21 Dec 2026 06:01:39 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "kosis-bukhan-population-territory": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/bukhan/index.jsp",
     "detail": "reachable, no change signal",
@@ -585,7 +586,7 @@
     "ok": true
   },
   "kosis-bukhan-national-accounts": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/statisticsList/statisticsListIndex.do",
     "detail": "reachable, no change signal (redirected to https://kosis.kr/statisticsList/statisticsListIndex.do)",
@@ -594,7 +595,7 @@
     "ok": true
   },
   "kosis-bukhan-agriculture-food": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/statisticsList/statisticsListIndex.do",
     "detail": "reachable, no change signal (redirected to https://kosis.kr/statisticsList/statisticsListIndex.do)",
@@ -603,7 +604,7 @@
     "ok": true
   },
   "mou-nkinfo-nkmap-fastapi": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "7db24ea63cbf55a7",
     "detail": "7,826 bytes",
@@ -612,16 +613,16 @@
     "ok": true
   },
   "mou-data-go-kr-defectors-origin": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "25b0da96ce3ac874",
+    "fingerprint": "f98b5a66d4cd5b96",
     "detail": "188,184 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "rda-dprk-crop-production-estimates": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.rda.go.kr/main/mainPage.do",
     "detail": "reachable, no change signal (redirected to https://www.rda.go.kr/main/mainPage.do)",
@@ -630,55 +631,56 @@
     "ok": true
   },
   "nkdb-visual-atlas-glossary": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
     "fingerprint": null,
     "detail": "HTTP 429",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "korea-future-3d-models": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "c3465f45d76867ee",
+    "fingerprint": "fd61a6ee054436a7",
     "detail": "reachable, no change signal",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "tjwg-mapping-fate-of-dead": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
     "fingerprint": null,
     "detail": "HTTP 429",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "tjwg-mapping-executions-covid": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
     "fingerprint": null,
     "detail": "HTTP 429",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "jacob-bogle-accessdprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
-    "status": 200,
+    "checkedAt": "2026-12-21T15:16:06.497Z",
+    "status": 429,
     "fingerprint": "ba982086dcf573a1",
-    "detail": "216,655 bytes",
+    "detail": "HTTP 429 (redirected to https://www.google.com/sorry/index) (first miss, rechecked next week)",
     "upstreamDate": null,
     "changedAt": "2026-12-15T01:38:32.937Z",
-    "ok": true
+    "ok": true,
+    "failStreak": 1
   },
   "wikipedia-dprk-concentration-camps": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "7af6033caa244995",
     "detail": "145 bytes",
@@ -687,16 +689,17 @@
     "ok": true
   },
   "amnesty-kwanliso-satellite-imagery": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
-    "status": 200,
+    "checkedAt": "2026-12-21T15:16:06.497Z",
+    "status": 403,
     "fingerprint": "a0e520e4423714fd",
-    "detail": "last-modified Tue, 15 Dec 2026 01:41:57 GMT",
+    "detail": "HTTP 403 (first miss, rechecked next week)",
     "upstreamDate": "2026-12-15",
     "changedAt": "2026-12-15T01:38:32.937Z",
-    "ok": true
+    "ok": true,
+    "failStreak": 1
   },
   "csis-beyond-parallel-camp-labor": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://beyondparallel.csis.org/",
     "detail": "reachable, no change signal",
@@ -705,7 +708,7 @@
     "ok": true
   },
   "nhrck-prison-camp-survey": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "d52640dd8dcaf61e",
     "detail": "reachable, no change signal",
@@ -714,7 +717,7 @@
     "ok": true
   },
   "asiapress-rimjin-gang-penal": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "837a9b3151aad160",
     "detail": "last-modified Wed, 11 Nov 2026 06:16:49 GMT",
@@ -723,44 +726,44 @@
     "ok": true
   },
   "osm-geofabrik-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "ed47fcf5dc5c1208",
-    "detail": "last-modified Tue, 15 Dec 2026 01:31:05 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "2a4446decba81b96",
+    "detail": "last-modified Mon, 21 Dec 2026 15:15:25 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "namu-wiki-dprk-penal": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "hrw-dprk-pretrial-detention": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "f1d443ec251fadd2",
-    "detail": "last-modified Mon, 14 Dec 2026 23:53:25 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "b9c75617a07e3dd2",
+    "detail": "last-modified Mon, 21 Dec 2026 15:11:17 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "daily-nk-internal-security": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "up:https://www.dailynk.com/english/",
+    "fingerprint": "4c7130053d55bbed",
     "detail": "reachable, no change signal",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "nkdb-white-paper": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://nkdb.org/publication",
     "detail": "reachable, no change signal",
@@ -769,16 +772,16 @@
     "ok": true
   },
   "dailynk-korean-market-prices": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "433ab7bf74794777",
+    "fingerprint": "6f1bca25c821bec3",
     "detail": "312,440 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "asiapress-rimjin-gang-prices": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "d4d1098204970197",
     "detail": "last-modified Thu, 17 Sep 2026 06:12:55 GMT",
@@ -787,17 +790,17 @@
     "ok": true
   },
   "gacc-china-customs-bulletin": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
-    "status": 412,
+    "checkedAt": "2026-12-21T15:16:06.497Z",
+    "status": 0,
     "fingerprint": null,
-    "detail": "HTTP 412",
+    "detail": "error: fetch failed",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 10
+    "failStreak": 11
   },
   "kosis-north-korea-trade-portal": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/bukhan/",
     "detail": "reachable, no change signal (redirected to https://kosis.kr/bukhan/)",
@@ -806,7 +809,7 @@
     "ok": true
   },
   "bank-of-korea-dprk-gdp": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.bok.or.kr/portal/main/main.do",
     "detail": "reachable, no change signal (redirected to https://www.bok.or.kr/portal/main/main.do)",
@@ -815,25 +818,25 @@
     "ok": true
   },
   "uk-fcdo-sanctions-list": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "7ab0453aa2c319be",
-    "detail": "last-modified Mon, 14 Dec 2026 06:56:17 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "7e6fd0cfcf4e9529",
+    "detail": "last-modified Thu, 17 Dec 2026 14:14:13 GMT",
+    "upstreamDate": "2026-12-17",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "eu-fsf-dprk-sanctions": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "ad8913315ce712ce",
-    "detail": "last-modified Thu, 10 Dec 2026 15:00:14 GMT",
-    "upstreamDate": "2026-12-10",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "869ccd100882dc00",
+    "detail": "last-modified Wed, 16 Dec 2026 17:00:58 GMT",
+    "upstreamDate": "2026-12-16",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "japan-mof-meti-sanctions": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "4e9320208ab9fd0a",
     "detail": "last-modified Thu, 19 Nov 2026 08:00:14 GMT",
@@ -842,7 +845,7 @@
     "ok": true
   },
   "un-panel-of-experts-reports": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 202,
     "fingerprint": "5feceb66ffc86f38",
     "detail": "reachable, no change signal (redirected to https://main.un.org/securitycouncil/sanctions/1718/panel_experts/reports)",
@@ -851,16 +854,16 @@
     "ok": true
   },
   "global-fishing-watch-dark-fleet": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "c7a60f22ae0366d5",
-    "detail": "223,668 bytes",
+    "fingerprint": "913db9399bbc2ac0",
+    "detail": "223,504 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "fbi-lazarus-crypto-alerts": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.fbi.gov/investigate/cyber",
     "detail": "reachable, no change signal",
@@ -869,52 +872,52 @@
     "ok": true
   },
   "zachxbt-onchain-investigations": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "80a2bdca54307122",
+    "fingerprint": "574edebbf3f5ef3a",
     "detail": "reachable, no change signal",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "usgs-minerals-yearbook-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "a32e4027aac62b33",
-    "detail": "last-modified Tue, 15 Dec 2026 01:42:27 GMT",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "c6c99a3996f641a2",
+    "detail": "last-modified Mon, 21 Dec 2026 15:20:18 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "mou-special-economic-zones": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "2ff9a4e91befd38c",
-    "detail": "last-modified Fri, 22 Dec 2023 11:22:59 GMT",
+    "fingerprint": "f98023e599e349df",
+    "detail": "last-modified Fri, 22 Dec 2023 11:22:30 GMT",
     "upstreamDate": "2023-12-22",
-    "changedAt": "2026-11-23T18:05:36.860Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "rachi-cabinet-secretariat-database": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "931d4a99f12ffb4f",
-    "detail": "last-modified Mon, 14 Dec 2026 02:19:10 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "18802416411ac6f1",
+    "detail": "last-modified Fri, 18 Dec 2026 09:03:14 GMT",
+    "upstreamDate": "2026-12-18",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "npa-abduction-suspects-icpo": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "up:https://www.npa.go.jp/bureau/security/abduct/index.html",
-    "detail": "reachable, no change signal",
+    "fingerprint": "6800bf0fe04a2b7e",
+    "detail": "last-modified Mon, 07 Apr 2025 02:27:33 GMT",
     "upstreamDate": "2025-04-07",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "japan-mod-sedori-surveillance": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "67e3ce24e4a8dd4c",
     "detail": "last-modified Thu, 19 Nov 2026 08:11:25 GMT",
@@ -923,16 +926,16 @@
     "ok": true
   },
   "kaiho-ghost-ships-stats": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "b703ce0d50eb5b1c",
-    "detail": "last-modified Fri, 11 Dec 2026 09:25:21 GMT",
-    "upstreamDate": "2026-12-11",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "8ad630bfdb97689e",
+    "detail": "last-modified Fri, 18 Dec 2026 09:47:12 GMT",
+    "upstreamDate": "2026-12-18",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "chongryon-uri-hakkyo-directory": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "435e28cc624d2985",
     "detail": "last-modified Fri, 07 Aug 2026 06:41:11 GMT",
@@ -941,7 +944,7 @@
     "ok": true
   },
   "kinu-nkhr-platform": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.kinu.or.kr/nkhr/index.do",
     "detail": "reachable, no change signal",
@@ -950,16 +953,16 @@
     "ok": true
   },
   "data-go-kr-nk-weather": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "43aad4e161f4bff3",
+    "fingerprint": "f3ceddeccaf81b6a",
     "detail": "159,468 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "kma-nk-synoptic-weather": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.weather.go.kr/w/wnk/n-korea.do",
     "detail": "reachable, no change signal",
@@ -968,35 +971,35 @@
     "ok": true
   },
   "data-go-kr-nk-elites": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "6ab4cb0dcc84b050",
+    "fingerprint": "9270784bf59fa359",
     "detail": "191,303 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "data-go-kr-nk-chronicle": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "743f0e0444c5fe44",
+    "fingerprint": "a2fb93f52d7baa18",
     "detail": "191,386 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "unibook-nk-materials-center": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": "2026-12-15T01:38:32.937Z",
     "ok": false,
-    "failStreak": 2
+    "failStreak": 3
   },
   "kbs-nambook-window": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://news.kbs.co.kr/news/pc/program/program.do",
     "detail": "reachable, no change signal",
@@ -1005,7 +1008,7 @@
     "ok": true
   },
   "github-justinelliotmeyers-dprk-boundaries": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "f86353a1b18e",
     "detail": "last commit 2017-04-10: upload admin 1s",
@@ -1014,7 +1017,7 @@
     "ok": true
   },
   "github-kp-to-ko": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "086d2ca05c81",
     "detail": "last commit 2026-06-27: docs: set jsDelivr CDN path to july0785",
@@ -1023,83 +1026,83 @@
     "ok": true
   },
   "cns-nti-missile-test-database": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "ja-wikipedia-missile-tests": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "0141576463dfc0be",
-    "detail": "last-modified Mon, 30 Nov 2026 15:45:30 GMT",
-    "upstreamDate": "2026-11-30",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "b0045c0d3c438699",
+    "detail": "last-modified Fri, 18 Dec 2026 02:14:49 GMT",
+    "upstreamDate": "2026-12-18",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "namu-wiki-missile-provocations": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": null,
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "en-wikipedia-missile-tests": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "0c6b819fb4d5b0a3",
-    "detail": "last-modified Thu, 10 Dec 2026 17:14:54 GMT",
-    "upstreamDate": "2026-12-10",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "48e6bf7db89b036e",
+    "detail": "last-modified Fri, 18 Dec 2026 00:34:50 GMT",
+    "upstreamDate": "2026-12-18",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "north-korea-uncovered-melvin": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
-    "fingerprint": "f394cf65c31e532a",
-    "detail": "HTTP 429 (first miss, rechecked next week)",
+    "fingerprint": null,
+    "detail": "HTTP 429",
     "upstreamDate": null,
-    "changedAt": "2026-11-15T11:30:10.364Z",
-    "ok": true,
-    "failStreak": 1
+    "changedAt": "2026-12-21T15:16:06.497Z",
+    "ok": false,
+    "failStreak": 2
   },
   "sipri-arms-transfers-db": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "aaa5f3e4c6f98db9",
-    "detail": "60,471 bytes (redirected to https://www.sipri.org/databases/armstransfers)",
+    "fingerprint": "f9f3a206a3ae5757",
+    "detail": "62,832 bytes (redirected to https://www.sipri.org/databases/armstransfers)",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "sipri-nuclear-forces-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "4a90b85919208a87",
-    "detail": "last-modified Mon, 14 Dec 2026 16:15:04 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "f52964b0e1ed586b",
+    "detail": "last-modified Mon, 21 Dec 2026 13:25:38 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "frontelligence-dprk-russia-rail": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
-    "fingerprint": "up:https://frontelligence.substack.com/",
-    "detail": "HTTP 403 (first miss, rechecked next week)",
+    "fingerprint": null,
+    "detail": "HTTP 403",
     "upstreamDate": null,
-    "changedAt": "2026-11-16T15:43:53.244Z",
-    "ok": true,
-    "failStreak": 1
+    "changedAt": "2026-12-21T15:16:06.497Z",
+    "ok": false,
+    "failStreak": 2
   },
   "csis-beyond-parallel-balloons": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://beyondparallel.csis.org/map-of-north-koreas-garbage-filled-balloons/",
     "detail": "reachable, no change signal",
@@ -1108,7 +1111,7 @@
     "ok": true
   },
   "rok-mnd-defense-white-paper": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "ea6c09d08857e71a",
     "detail": "last-modified Wed, 10 Jun 2026 05:26:46 GMT",
@@ -1117,7 +1120,7 @@
     "ok": true
   },
   "npec-dprk-nuclear-complex-map": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://npolicy.org/",
     "detail": "reachable, no change signal",
@@ -1126,7 +1129,7 @@
     "ok": true
   },
   "geoboundaries-prk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "4265ce501c4402a8",
     "detail": "1,694,102 bytes (redirected to https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09592ced973a3448cf66b6100b741b64c0d/releaseData/gbOpen/PRK/ADM2/geoBoundaries-PRK-ADM2.geojson)",
@@ -1135,26 +1138,26 @@
     "ok": true
   },
   "openstreetmap-overpass-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 0,
     "fingerprint": null,
     "detail": "error: The operation was aborted due to timeout",
     "upstreamDate": null,
     "changedAt": "2026-10-19T13:12:45.095Z",
     "ok": false,
-    "failStreak": 9
+    "failStreak": 10
   },
   "geofabrik-osm-north-korea": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "ed47fcf5dc5c1208",
-    "detail": "last-modified Tue, 15 Dec 2026 01:31:05 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "2a4446decba81b96",
+    "detail": "last-modified Mon, 21 Dec 2026 15:15:25 GMT (redirected to https://download.geofabrik.de/asia/north-korea/index.html)",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "un-wpp-2024-data-portal": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "31b20fc85339e2c2",
     "detail": "134 bytes",
@@ -1163,7 +1166,7 @@
     "ok": true
   },
   "un-wpp-2024-bulk-data": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "2da7768ae64f",
     "detail": "last commit 2025-06-24: local installation description added",
@@ -1172,16 +1175,16 @@
     "ok": true
   },
   "world-bank-wdi-prk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "bd29c67b228bb4bc",
+    "fingerprint": "010c4deff3b8fe70",
     "detail": "2,445 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-11-23T18:05:36.860Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "worldpop-prk-100m-unconstrained": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://hub.worldpop.org/geodata/summary",
     "detail": "reachable, no change signal",
@@ -1190,7 +1193,7 @@
     "ok": true
   },
   "worldpop-prk-age-sex-rasters": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://data.worldpop.org/GIS/AgeSex_structures/Global_2000_2020_Constrained/2020/PRK/",
     "detail": "reachable, no change signal",
@@ -1199,7 +1202,7 @@
     "ok": true
   },
   "eog-viirs-nighttime-lights": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "ecdbdfbf519cfa6b",
     "detail": "last-modified Tue, 03 Nov 2026 17:50:01 GMT",
@@ -1208,7 +1211,7 @@
     "ok": true
   },
   "fao-giews-country-brief-prk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.fao.org/giews/countrybrief/country.jsp",
     "detail": "reachable, no change signal",
@@ -1217,25 +1220,25 @@
     "ok": true
   },
   "who-gho-api-prk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "3ea6f012a29ba85f",
+    "fingerprint": "cfadc24acf07741f",
     "detail": "43,299 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "who-dprk-health-indicators-hdx": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "6a1b7726711c9f67",
-    "detail": "6,174,367 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/3251bbc5-c631-412f-a2c7-15d92efd99d0/world_health_statistics_indicators_prk.csv)",
+    "fingerprint": "c3d5c47ebc15b3de",
+    "detail": "5,997,298 bytes (redirected to https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/3251bbc5-c631-412f-a2c7-15d92efd99d0/world_health_statistics_indicators_prk.csv)",
     "upstreamDate": null,
-    "changedAt": "2026-11-23T18:05:36.860Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "kosis-bukhan-health-welfare": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/statisticsList/statisticsListIndex.do",
     "detail": "reachable, no change signal (redirected to https://kosis.kr/statisticsList/statisticsListIndex.do)",
@@ -1244,7 +1247,7 @@
     "ok": true
   },
   "kosis-bukhan-energy-infrastructure": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://kosis.kr/statisticsList/statisticsListIndex.do",
     "detail": "reachable, no change signal (redirected to https://kosis.kr/statisticsList/statisticsListIndex.do)",
@@ -1253,7 +1256,7 @@
     "ok": true
   },
   "bok-dprk-gdp-annual-releases": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.bok.or.kr/portal/main/main.do",
     "detail": "reachable, no change signal (redirected to https://www.bok.or.kr/portal/main/main.do)",
@@ -1262,7 +1265,7 @@
     "ok": true
   },
   "krei-north-korea-agricultural-trends": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.krei.re.kr/krei/index.do",
     "detail": "reachable, no change signal (redirected to https://www.krei.re.kr/krei/index.do)",
@@ -1271,7 +1274,7 @@
     "ok": true
   },
   "ngii-national-atlas-north-korea": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://nationalatlas.ngii.go.kr/",
     "detail": "reachable, no change signal (redirected to https://nationalatlas.ngii.go.kr/)",
@@ -1280,7 +1283,7 @@
     "ok": true
   },
   "jaxa-maff-jasmai-satellite-monitoring": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "a3b4f619337e9bf6",
     "detail": "reachable, no change signal",
@@ -1289,54 +1292,54 @@
     "ok": true
   },
   "sukuukai-abductee-camp-archive": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "5db7fa704b475a15",
+    "fingerprint": "7c1f689c149d16be",
     "detail": "reachable, no change signal",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "comjan-missing-persons-map": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "ed50aa5eaea84999",
+    "fingerprint": "ed12f17149c7e7b5",
     "detail": "reachable, no change signal",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "renk-camp-survivor-maps": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 429,
-    "fingerprint": "up:https://web.archive.org/web/20060207170207/http://www.bekkoame.ne.jp/ro/renk/",
-    "detail": "HTTP 429 (first miss, rechecked next week)",
+    "fingerprint": null,
+    "detail": "HTTP 429",
     "upstreamDate": null,
-    "changedAt": "2026-11-15T11:44:51.933Z",
-    "ok": true,
-    "failStreak": 1
+    "changedAt": "2026-12-21T15:16:06.497Z",
+    "ok": false,
+    "failStreak": 2
   },
   "nk-pro-dprk-economic-database": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "afc1f8bbdae38900",
-    "detail": "last-modified Mon, 14 Dec 2026 23:13:14 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "07162a231f876dc2",
+    "detail": "last-modified Mon, 21 Dec 2026 06:10:22 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "itc-trade-map-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
-    "fingerprint": "05e921c091cd303c",
-    "detail": "HTTP 403 (first miss, rechecked next week)",
+    "fingerprint": null,
+    "detail": "HTTP 403",
     "upstreamDate": "2026-11-20",
-    "changedAt": "2026-11-23T18:05:36.860Z",
-    "ok": true,
-    "failStreak": 1
+    "changedAt": "2026-12-21T15:16:06.497Z",
+    "ok": false,
+    "failStreak": 2
   },
   "kosti-rok-unilateral-sanctions": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.kosti.or.kr/main",
     "detail": "reachable, no change signal (redirected to https://www.kosti.or.kr/main)",
@@ -1345,16 +1348,16 @@
     "ok": true
   },
   "nk-pro-vessel-tracker": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "00f151baf2315709",
-    "detail": "last-modified Tue, 15 Dec 2026 01:45:28 GMT",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "d906733e6cd9052d",
+    "detail": "last-modified Mon, 21 Dec 2026 14:50:32 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "chongryon-prefectural-headquarters": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "471b9a8423cc3877",
     "detail": "last-modified Wed, 21 Aug 2024 01:58:40 GMT",
@@ -1363,16 +1366,16 @@
     "ok": true
   },
   "data-go-kr-kctv-schedule": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "2f03feff57d5fe07",
+    "fingerprint": "71540f83897b8b17",
     "detail": "192,659 bytes",
     "upstreamDate": null,
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "nars-nk-legislative-reports": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.nars.go.kr/index.do",
     "detail": "reachable, no change signal (redirected to https://www.nars.go.kr/index.do)",
@@ -1381,17 +1384,17 @@
     "ok": true
   },
   "iiss-military-balance-dprk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 403,
     "fingerprint": null,
     "detail": "HTTP 403",
     "upstreamDate": null,
     "changedAt": "2026-12-15T01:38:32.937Z",
     "ok": false,
-    "failStreak": 2
+    "failStreak": 3
   },
   "paulpogoda-osint-tools-nk": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "c518b948489f",
     "detail": "last commit 2026-10-19: Update README.md",
@@ -1400,7 +1403,7 @@
     "ok": true
   },
   "gadm-prk-boundaries": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "386fee448847e6cb",
     "detail": "last-modified Sun, 25 Oct 2026 16:12:02 GMT",
@@ -1409,25 +1412,25 @@
     "ok": true
   },
   "unfpa-dprk-planned-census": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "a2cd7f429f96b631",
-    "detail": "last-modified Mon, 14 Dec 2026 19:57:58 GMT",
-    "upstreamDate": "2026-12-14",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "d8b718d38fcacf2b",
+    "detail": "last-modified Mon, 21 Dec 2026 15:09:09 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "ide-jetro-dprk-studies": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "0495136f5c7decb2",
-    "detail": "last-modified Tue, 15 Dec 2026 01:16:42 GMT",
-    "upstreamDate": "2026-12-15",
-    "changedAt": "2026-12-15T01:38:32.937Z",
+    "fingerprint": "1327d3efed8aeb68",
+    "detail": "last-modified Mon, 21 Dec 2026 15:16:35 GMT",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "erina-unp-dprk-regional-economy": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://www.unii.ac.jp/erina-unp/",
     "detail": "reachable, no change signal",
@@ -1436,7 +1439,7 @@
     "ok": true
   },
   "mapping-north-korea": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "6a3436cfcf7f",
     "detail": "last commit 2025-07-28: Update README.md",
@@ -1445,16 +1448,16 @@
     "ok": true
   },
   "unicef-eap-reports": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
-    "fingerprint": "2d080d73057b570a",
-    "detail": "last-modified Tue, 15 Dec 2026 00:20:05 GMT (redirected to https://www.unicef.org/appeals/asia-pacific/situation-reports)",
-    "upstreamDate": "2026-12-15",
-    "changedAt": null,
+    "fingerprint": "35524a523c31fb58",
+    "detail": "last-modified Mon, 21 Dec 2026 12:57:18 GMT (redirected to https://www.unicef.org/appeals/asia-pacific/situation-reports)",
+    "upstreamDate": "2026-12-21",
+    "changedAt": "2026-12-21T15:16:06.497Z",
     "ok": true
   },
   "un-1718-humanitarian": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 202,
     "fingerprint": "5feceb66ffc86f38",
     "detail": "reachable, no change signal",
@@ -1463,7 +1466,7 @@
     "ok": true
   },
   "mou-family-reunions": {
-    "checkedAt": "2026-12-15T01:38:32.937Z",
+    "checkedAt": "2026-12-21T15:16:06.497Z",
     "status": 200,
     "fingerprint": "up:https://unikorea.go.kr/web/unikorea/contents/reunion_current",
     "detail": "reachable, no change signal",

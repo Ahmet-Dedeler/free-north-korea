@@ -1,4 +1,4 @@
-{"gfwId":"b38126827-7bc2-325f-1292-97202ea23dcc","imo":"7303803","name":"ANSAN1","flag":"PRK","mmsi":"445018000","first":"2012-05-16","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"b38126827-7bc2-325f-1292-97202ea23dcc","imo":"7303803","name":"ANSAN1","flag":"PRK","mmsi":"445018000","first":"2012-05-16","last":"2026-12-18","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"48768803d-dcb6-c7ad-7f36-6367f5af57cd","imo":"7303803","name":"AMUDARYIA","flag":"PRK","mmsi":"445632178","first":"2014-07-17","last":"2014-07-17","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"ff280c1d3-335e-e89c-a145-a32ecc8c5105","imo":"7389704","name":"DEGTYARSK","flag":"RUS","mmsi":"273445710","first":"2012-01-17","last":"2012-11-10","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"e1dffed6e-e25c-80b8-2dd8-adf241e8f9b4","imo":"7389704","name":"RYESONGGANG-1","flag":"PRK","mmsi":"445038000","first":"2013-03-26","last":"2017-06-10","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -18,7 +18,7 @@
 {"gfwId":"6d0f007d4-4aea-fd1a-8502-cd918d2a7dcb","imo":"8018912","name":"JON JIN2","flag":"PRK","mmsi":"445168000","first":"2012-10-16","last":"2014-09-25","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"ff23cb09e-e093-3565-f9bc-e550aed96049","imo":"8018912","name":"RYONG RIM","flag":"PRK","mmsi":"445110000","first":"2014-10-07","last":"2015-01-17","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"61ba90afe-e411-caf9-ed7b-e87b0266490d","imo":"8018912","name":"S P 9 .","flag":"PRK","mmsi":"445546000","first":"2019-12-07","last":"2024-03-09","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"cd02481c7-7b10-729d-3bce-69870801d745","imo":"8106496","name":"SAMMA2","flag":"PRK","mmsi":"445220000","first":"2012-10-27","last":"2026-11-28","firstFetched":"2026-10-12","updated":"2026-11-30"}
+{"gfwId":"cd02481c7-7b10-729d-3bce-69870801d745","imo":"8106496","name":"SAMMA2","flag":"PRK","mmsi":"445220000","first":"2012-10-27","last":"2026-12-14","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"372c8b070-0b77-bba1-f7a4-bbef202efb7d","imo":"8122347","name":"NAMSAN8","flag":"PRK","mmsi":"445145000","first":"2012-08-31","last":"2026-04-20","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"569ec28f2-2519-52cf-b698-9ca587d85fff","imo":"8126070","name":"LUCK GROW 888","flag":"MNG","mmsi":"457437000","first":"2012-04-29","last":"2015-09-25","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"d9eb18a5f-fcdc-81cb-1934-afd411db5b2a","imo":"8126070","name":"SHANG YUAN BAO","flag":"PAN","mmsi":"374287000","first":"2016-02-26","last":"2019-07-17","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -100,7 +100,7 @@
 {"gfwId":"61ee4bf14-49ff-8419-104a-4217aca89be4","imo":"8628597","name":"HAO FAN 6","flag":"KNA","mmsi":"341985000","first":"2017-05-09","last":"2017-12-18","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"020f2dca1-1305-c2c3-5cab-8097cb40a5a1","imo":"8658267","name":"SO BAEK SAN","flag":"PRK","mmsi":"445025000","first":"2012-12-10","last":"2025-07-28","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"dd7ab9f9e-eb19-77da-f506-613f1558eb25","imo":"8658267","name":"159","flag":"PRK","mmsi":"445843000","first":"2024-06-20","last":"2026-11-03","firstFetched":"2026-10-12","updated":"2026-11-09"}
-{"gfwId":"49928c865-58f8-2309-29e1-68a056bedf42","imo":"8660313","name":"CHON MA SAN","flag":"PRK","mmsi":"445082000","first":"2026-01-26","last":"2026-12-11","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"49928c865-58f8-2309-29e1-68a056bedf42","imo":"8660313","name":"CHON MA SAN","flag":"PRK","mmsi":"445082000","first":"2026-01-26","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"a6a8254b2-24f3-718d-845d-fda05ec39761","imo":"8660313","name":"CHONG SAN","flag":null,"mmsi":"111122000","first":"2026-07-19","last":"2026-07-20","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"52bd930a6-65bc-8a92-8cb9-bef0dd11e953","imo":"8661575","name":"TONGHUNG 1","flag":"PRK","mmsi":"445141100","first":"2013-06-10","last":"2013-07-12","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"97f83ef3e-e733-8e3c-3142-d6d7bf59a6cf","imo":"8661575","name":"TONG HUNG 1","flag":"PRK","mmsi":"445141000","first":"2013-07-21","last":"2016-03-05","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -116,7 +116,7 @@
 {"gfwId":"1aef98228-8e58-66e6-6548-4abffe8c2163","imo":"8691702","name":"U SUN","flag":"PLW","mmsi":"511329000","first":"2016-05-11","last":"2016-08-24","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"63fa00894-41b4-8b00-e462-c44c1953e343","imo":"8691702","name":"Y CHUN","flag":"TZA","mmsi":"677099900","first":"2016-08-24","last":"2017-01-09","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"e76ede1ed-dace-d109-0e69-df304251c9df","imo":"8691702","name":"Y CHUN","flag":"FJI","mmsi":"520377340","first":"2017-01-09","last":"2017-04-27","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"8ae00274e-eb5f-83d7-504e-3246437433ef","imo":"8691702","name":"YU SON","flag":"PRK","mmsi":"445604000","first":"2017-05-16","last":"2026-08-19","firstFetched":"2026-10-12","updated":"2026-10-12"}
+{"gfwId":"8ae00274e-eb5f-83d7-504e-3246437433ef","imo":"8691702","name":"YU SON","flag":"PRK","mmsi":"445604000","first":"2017-05-16","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"e251238be-eca2-f3fe-65eb-f9b1ff55e9f0","imo":"8703933","name":"DONG YOUNG","flag":"KOR","mmsi":"440375000","first":"2012-03-02","last":"2013-11-28","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"431f8d40f-fc85-ca37-8f6c-e21f27c20933","imo":"8703933","name":"BO DA","flag":"KHM","mmsi":"514205000","first":"2013-11-28","last":"2016-05-16","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"6e9203c23-3931-f44f-6d5e-9a4b74e76483","imo":"8703933","name":"PU HUNG 1","flag":"PRK","mmsi":"445075000","first":"2014-06-14","last":"2017-12-02","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -137,7 +137,7 @@
 {"gfwId":"b6e318b7d-d141-d7df-05c3-845d04d1dc77","imo":"8739396","name":"ZHONG LIAN9","flag":"KHM","mmsi":"514311000","first":"2012-01-01","last":"2015-12-25","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"a518b5eda-ae59-5acf-5338-89037439a413","imo":"8739396","name":"ZHONWLIAN9","flag":"KHM","mmsi":"515359576","first":"2015-05-10","last":"2015-05-10","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"8b853a207-7ad8-18b1-f1d5-99d42b828b6d","imo":"8739396","name":"ZHONG LIAN9","flag":"SLE","mmsi":"667001483","first":"2015-11-16","last":"2016-07-20","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"5afa1e229-9aee-8c93-c283-8568fcac49fb","imo":"8739396","name":"KUM SONG 7","flag":"PRK","mmsi":"445208000","first":"2016-07-25","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"5afa1e229-9aee-8c93-c283-8568fcac49fb","imo":"8739396","name":"KUM SONG 7","flag":"PRK","mmsi":"445208000","first":"2016-07-25","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"839a48c91-1ad5-24be-e9de-a82a1b986774","imo":"8747604","name":"HAO FAN 2","flag":"KIR","mmsi":"529375000","first":"2012-01-01","last":"2015-04-29","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"1987f1b96-6970-fd0d-bc8a-85831a9d4630","imo":"8747604","name":"HAO FAN 2","flag":"NIU","mmsi":"542169110","first":"2015-05-01","last":"2016-11-04","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"eff42c83b-bc5a-39f7-e5a5-318a9ac540ac","imo":"8747604","name":"HAO FAN 2","flag":null,"mmsi":"452000025","first":"2016-11-04","last":"2016-11-05","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -167,7 +167,7 @@
 {"gfwId":"b914d380a-ae8e-2c30-7ef4-eb47f0cfdc12","imo":"8848276","name":"M/T.EROS","flag":"SLE","mmsi":"667001504","first":"2016-02-03","last":"2016-04-10","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"98d05a565-5583-cd92-d6c0-220fa20364c1","imo":"8848276","name":"EROS","flag":"TZA","mmsi":"677090600","first":"2016-06-18","last":"2016-11-07","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"76277a618-8da2-cc04-d575-bc61f591024e","imo":"8848276","name":"ZEBRA","flag":"FJI","mmsi":"520377261","first":"2016-11-12","last":"2017-03-14","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"95d9ec967-78a7-bd79-3669-719e932ab253","imo":"8848276","name":"TONGBAEK","flag":"PRK","mmsi":"445206000","first":"2017-05-07","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"95d9ec967-78a7-bd79-3669-719e932ab253","imo":"8848276","name":"TONG BAK","flag":"PRK","mmsi":"445206000","first":"2017-05-07","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"4a92a234c-cbed-31cf-932a-b1364c864ecc","imo":"8848276","name":"T.B","flag":"HKG","mmsi":"477927500","first":"2026-01-22","last":"2026-01-30","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"bc87f41f1-1700-a22e-e967-72f003d2a840","imo":"8898738","name":"ZARYOK2","flag":"PRK","mmsi":"445020000","first":"2012-08-26","last":"2015-01-23","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"a9077415e-e1dc-380c-3a7b-bddb3e9db3bf","imo":"8898738","name":"YUSONG2","flag":"PRK","mmsi":"445817000","first":"2023-04-19","last":"2023-11-04","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -181,7 +181,7 @@
 {"gfwId":"dedc06ffd-d20d-30bd-5514-83d3ecf8773b","imo":"8909915","name":"ELEANOR SUN","flag":"SLE","mmsi":"667001378","first":"2015-05-28","last":"2016-09-02","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"6271badbb-b353-dce7-817c-20433e8408b3","imo":"8909915","name":"ELEANOR SUN","flag":"TZA","mmsi":"677096800","first":"2016-09-08","last":"2017-01-05","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"f8618216a-a1b0-0f44-3b56-f92f54ef9190","imo":"8909915","name":"ELEANOR SUN","flag":"SLE","mmsi":"667096800","first":"2016-09-20","last":"2016-11-04","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"02caff9c4-46b9-aeed-9768-080bffac0ab8","imo":"8909915","name":"EUGENE1HO","flag":"KOR","mmsi":"440000450","first":"2016-10-14","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"02caff9c4-46b9-aeed-9768-080bffac0ab8","imo":"8909915","name":"EUGENE1HO","flag":"KOR","mmsi":"440000450","first":"2016-10-14","last":"2026-12-16","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"48f3054a0-08d5-6758-da21-8734f53edb56","imo":"8909915","name":"ELEANOR SUN","flag":null,"mmsi":"67709688","first":"2016-11-09","last":"2016-11-13","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"2af6d0a03-3086-eda7-35f6-889291e8130a","imo":"8909915","name":"EVER GLORY","flag":"COM","mmsi":"620231000","first":"2017-01-05","last":"2017-03-15","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"391d24af3-38de-dc3e-d553-cd6dea6a4b31","imo":"8909915","name":"PK@@@@@@@@@@@@@@@@@L","flag":null,"mmsi":"45441864","first":"2022-08-09","last":"2023-01-13","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -244,11 +244,11 @@
 {"gfwId":"d026f8a1f-f545-6e5a-0782-7cafee613d66","imo":"9030591","name":"YUK TUNG","flag":"DMA","mmsi":"325823000","first":"2017-05-24","last":"2018-05-29","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"2565b0c59-901f-20b8-9c20-3cae6ac4ac18","imo":"9041552","name":"FU HAI NO.10","flag":"BLZ","mmsi":"312575000","first":"2012-01-01","last":"2013-01-17","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"a792d491b-bf05-152a-9f10-b57284acc5c8","imo":"9041552","name":"WANGJAESAN 2","flag":"PRK","mmsi":"445039000","first":"2013-01-17","last":"2014-09-22","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"7fac3be20-0078-2ef7-6fef-3a3ebefcc06b","imo":"9041552","name":"HOE RYONG","flag":"PRK","mmsi":"445150000","first":"2014-09-29","last":"2026-09-24","firstFetched":"2026-10-12","updated":"2026-10-12"}
+{"gfwId":"7fac3be20-0078-2ef7-6fef-3a3ebefcc06b","imo":"9041552","name":"HOE RYONG","flag":"PRK","mmsi":"445150000","first":"2014-09-29","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"bb6e3004b-bf2f-e005-fc24-78fba2d5cc80","imo":"9041552","name":"FU HAI 77","flag":"HKG","mmsi":"477036100","first":"2023-11-26","last":"2023-11-26","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"2a697eac5-57f4-d9b7-474e-c9d94cc23e04","imo":"9041552","name":"FU HAI 77","flag":"HKG","mmsi":"477036200","first":"2023-12-02","last":"2023-12-16","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"254192503-3992-b57c-f261-dd7ace6c28dd","imo":"9066540","name":"XIN HONG","flag":"KHM","mmsi":"515160000","first":"2012-01-16","last":"2013-02-02","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"df5523926-66d4-286b-9183-caa235fec9cf","imo":"9066540","name":"HAPJANGGANG6","flag":"PRK","mmsi":"445045000","first":"2014-04-28","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"df5523926-66d4-286b-9183-caa235fec9cf","imo":"9066540","name":"HAPJANGGANG6","flag":"PRK","mmsi":"445045000","first":"2014-04-28","last":"2026-12-18","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"63dc47103-36dd-45c7-2367-27c6191c9fd0","imo":"9066978","name":"ROYAL MIRACLE","flag":"PAN","mmsi":"352184000","first":"2012-08-07","last":"2016-07-02","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"a832672b6-6c17-6f85-74be-5ec2c822fa55","imo":"9066978","name":"ROYAL MIRACLE","flag":"TZA","mmsi":"677090200","first":"2016-06-03","last":"2016-12-25","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"71a510052-26d9-2969-3f45-083f1a386cd3","imo":"9066978","name":"PAEK MA","flag":"PRK","mmsi":"445207000","first":"2017-01-20","last":"2023-10-31","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -257,12 +257,12 @@
 {"gfwId":"769d13e8a-aa71-f330-1b68-bb5f9695fef7","imo":"9078191","name":"B.P.P 501","flag":"THA","mmsi":"567002670","first":"2019-03-01","last":"2020-03-03","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"baa06d4bd-d390-5011-cb98-bb3d2408161d","imo":"9085730","name":"STELLANOVA","flag":"NLD","mmsi":"245781000","first":"2012-01-01","last":"2015-11-03","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"c3a6b60e1-1abf-964b-2e51-9d9fb26474c8","imo":"9085730","name":"AFRICAN EXPRESS","flag":"PLW","mmsi":"511260000","first":"2015-11-03","last":"2016-10-11","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"2e52296a2-2d00-9251-938b-ea81515c4e3e","imo":"9085730","name":"SAKHALIN","flag":"RUS","mmsi":"273390290","first":"2016-10-15","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"2e52296a2-2d00-9251-938b-ea81515c4e3e","imo":"9085730","name":"SAKHALIN","flag":"RUS","mmsi":"273390290","first":"2016-10-15","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"8f2ae357f-f942-efe2-81c1-164da0c8ddcf","imo":"9096791","name":"YU SONG 12","flag":"PRK","mmsi":"445458000","first":"2012-07-14","last":"2016-11-30","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"371153687-722e-c250-7bbc-eaa631ab745f","imo":"9110236","name":"DAWNLIGHT","flag":"PAN","mmsi":"370442000","first":"2012-01-01","last":"2014-05-08","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"315a22e39-9f9c-0a35-0fdd-276d4d914a6b","imo":"9110236","name":"DAWNLIGHT","flag":"MNG","mmsi":"457097000","first":"2014-06-21","last":"2016-03-11","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"472670529-9ddc-ab02-eaad-b1819c8bdb6c","imo":"9110236","name":"FIRSTGLEAM","flag":"TZA","mmsi":"677085200","first":"2016-02-19","last":"2016-12-21","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"782264aab-b2ca-bc2d-5790-8224a427999d","imo":"9110236","name":"KOSAN","flag":"PRK","mmsi":"445529000","first":"2017-01-29","last":"2026-10-30","firstFetched":"2026-10-12","updated":"2026-11-02"}
+{"gfwId":"782264aab-b2ca-bc2d-5790-8224a427999d","imo":"9110236","name":"KOSAN","flag":"PRK","mmsi":"445529000","first":"2017-01-29","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"af8ce586b-b7e6-dd74-848e-12a332b4de33","imo":"9113020","name":"ASTA","flag":"LTU","mmsi":"277063000","first":"2012-01-02","last":"2014-02-07","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"37161e052-210b-d82d-d4d2-0da597f86d67","imo":"9113020","name":"ST. OLGA","flag":"KNA","mmsi":"341187000","first":"2014-02-07","last":"2015-01-20","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"299b71717-75f1-2ac3-460e-76cf32542321","imo":"9113020","name":"ST.OLGA","flag":"KNA","mmsi":"341885000","first":"2015-01-20","last":"2015-03-25","firstFetched":"2026-10-12","updated":"2026-10-12"}
@@ -277,7 +277,7 @@
 {"gfwId":"40db2821e-ef0c-ba91-ba95-da73375c6fae","imo":"9115028","name":"SIN HAE","flag":"PRK","mmsi":"445058000","first":"2022-08-24","last":"2026-12-04","firstFetched":"2026-10-12","updated":"2026-12-15"}
 {"gfwId":"6b728c9af-f9e5-200c-1aed-4a35d229c077","imo":"9138680","name":"FREE IMPALA","flag":"BHS","mmsi":"311902000","first":"2012-01-02","last":"2012-10-10","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"da9d1b863-3345-a154-a498-97a036396b72","imo":"9138680","name":"SOUTH HILL 5","flag":"PLW","mmsi":"511086000","first":"2014-10-13","last":"2016-03-03","firstFetched":"2026-10-12","updated":"2026-10-12"}
-{"gfwId":"db44ae1d4-4d89-88dc-14f4-ec5ed45171c4","imo":"9138680","name":"NAMDAECHON","flag":"PRK","mmsi":"445590000","first":"2016-12-10","last":"2026-12-12","firstFetched":"2026-10-12","updated":"2026-12-15"}
+{"gfwId":"db44ae1d4-4d89-88dc-14f4-ec5ed45171c4","imo":"9138680","name":"NAMDAECHON","flag":"PRK","mmsi":"445590000","first":"2016-12-10","last":"2026-12-19","firstFetched":"2026-10-12","updated":"2026-12-21"}
 {"gfwId":"b0768ed4c-cd0e-cc3f-de33-4831d110d14e","imo":"9159787","name":"WONSAN 2","flag":"PRK","mmsi":"445309000","first":"2012-03-11","last":"2017-03-24","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"5cf2d5864-4f95-1e00-045b-acde3f9b9954","imo":"9159787","name":"P,O","flag":"PRK","mmsi":"445060000","first":"2019-02-14","last":"2025-03-19","firstFetched":"2026-10-12","updated":"2026-10-12"}
 {"gfwId":"3530c127a-adb2-2ef9-7c38-96c061eb0342","imo":"9163154","name":"JIN TAI","flag":"PAN","mmsi":"351641000","first":"2012-01-11","last":"2014-08-04","firstFetched":"2026-10-12","updated":"2026-10-12"}
