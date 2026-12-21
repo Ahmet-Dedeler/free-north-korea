@@ -1,16 +1,33 @@
 {
- "fetched": "2026-12-19",
- "oldestListed": "2025-12-21",
+ "fetched": "2026-12-21",
+ "oldestListed": "2025-12-23",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-19"
+  "to": "2026-12-20"
  },
  "lastAppearance": {
-  "date": "2026-12-18",
-  "id": "6b73c6a97a61e9cd1481f6876d37a7d2",
-  "title": "Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea Convened"
+  "date": "2026-12-19",
+  "id": "27cc9671bb60180bf5cc54d2276880ed",
+  "title": "Second-day Sitting of Third Plenary Meeting of Ninth WPK Central Committee Held"
  },
  "records": [
+  {
+   "id": "27cc9671bb60180bf5cc54d2276880ed",
+   "url": "http://www.kcna.kp/en/article/detail/27cc9671bb60180bf5cc54d2276880ed",
+   "reportDate": "2026-12-20",
+   "title": "Second-day Sitting of Third Plenary Meeting of Ninth WPK Central Committee Held",
+   "eventDate": "2026-12-19",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "party",
+   "speech": false,
+   "subject": "Second-day Sitting of Third Plenary Meeting of Ninth WPK Central Committee Held",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "조선로동당 중앙위원회 제9기 제3차전원회의 2일회의 진행"
+  },
   {
    "id": "6b73c6a97a61e9cd1481f6876d37a7d2",
    "url": "http://www.kcna.kp/en/article/detail/6b73c6a97a61e9cd1481f6876d37a7d2",
