@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { RadioTower, Satellite } from 'lucide-react';
-import { Compare, DroneEvidenceGallery, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
+import { Compare, DroneEvidenceGallery, DroneFilm, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
 import en from '../north-korea-drone-activists';
 import type { Article } from '../types';
 
@@ -23,6 +23,8 @@ const article: Article = {
         했다는 일반이적죄는 기각했다. 내 생각에 이 이야기가 스티로폼 비행기 몇 대보다 훨씬 큰 이유는, 서울도 워싱턴도 답하고 싶어 하지
         않는 질문을 던지기 때문이다. 정부가 북한을 열지 않는다면, 시도하는 민간인에게는 무슨 일이 생기는가?
       </p>
+
+      <DroneFilm lang="ko" />
 
       <h2 id="flights">네 차례 비행, 두 차례 추락</h2>
       <p>

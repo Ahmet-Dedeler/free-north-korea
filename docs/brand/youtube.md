@@ -5,12 +5,20 @@ message as the X banner: the site's own numbers, the real domain, and nothing th
 
 | | |
 |---|---|
-| Channel | SaveNorthKorea.org |
+| Channel | The Blue Star, [@freenorthkorea-yt](https://www.youtube.com/@freenorthkorea-yt) (`YOUTUBE_URL` in `src/site/config.ts`, linked from the footer) |
 | Link on the channel | https://savenorthkorea.org |
 | Banner | `youtube-banner-2560x1440.png` |
 
 The account is the same "we" as the site: volunteers, no company, no government, no NGO, no money
 taken. No faces, no personal bios, no logo other than the site's (a white star on a blue disc).
+
+## Films
+
+| Date | Film | Where it's linked |
+|---|---|---|
+| 22 Dec 2026 | [Why Three South Koreans Flew Drones Into North Korea](https://youtu.be/7x3xsBulUns) (12:45, English) | `DroneFilm` on `/learn/north-korea-drone-activists`, all four languages |
+
+A film is linked with a picture card, never embedded: YouTube's player sets cookies and the site's footer promises none.
 
 ## Assets
 

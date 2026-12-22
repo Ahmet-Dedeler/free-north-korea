@@ -33,7 +33,7 @@ import { PLACE_CATEGORIES, PLACE_COLOR } from '@/content/places';
 import { PLACE_CATEGORY_TEXT, placeFields } from '@/content/placesI18n';
 import { person } from '@/entities';
 import testsRaw from '../../public/data/test.en.json';
-import { REPO_URL, SITE_NAME, SITE_URL, X_URL } from '@/site/config';
+import { REPO_URL, SITE_NAME, SITE_URL, X_URL, YOUTUBE_URL } from '@/site/config';
 import { LANG_TAG, jsonLd, type Lang } from '@/site/seo';
 import { latest } from '@/charts/data';
 import { dayLabel, getSatSite, imgSrc, latestSatSites, satCredit, type SatSite } from '@/content/satWatch';
@@ -331,7 +331,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             name: SITE_NAME,
             url: SITE_URL,
             logo: `${SITE_URL}/img/logo-512.png`,
-            sameAs: [X_URL, REPO_URL],
+            sameAs: [X_URL, YOUTUBE_URL, REPO_URL],
           },
         ])}
       />

@@ -184,6 +184,8 @@ before adding any page or article.
   2560x1440 source (the 1546x423 safe area), so everything that matters sits in that band and the rest of the
   canvas is the satellite texture. `docs/brand/crops/` holds what each device shows. `docs/brand/youtube.md`
   has the details.
+- The YouTube channel is The Blue Star, `@freenorthkorea-yt` (`YOUTUBE_URL` in `site/config.ts`, linked from the
+  footer). Link a film with a picture card like `DroneFilm` in `ArticleBlocks`, never an embedded player (it sets cookies).
 - The X account is `@freenorthkorea` (`X_URL` in `site/config.ts`, linked from the footer). It carries one post per
   poster and nothing else. `docs/brand/x.md` holds the account details, the assets, the post format (a title line,
   then the context, then the numbers; no hashtags, no emoji, no em dashes, no link) and the posts so far. Add a new

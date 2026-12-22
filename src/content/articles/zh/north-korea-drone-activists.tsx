@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { RadioTower, Satellite } from 'lucide-react';
-import { Compare, DroneEvidenceGallery, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
+import { Compare, DroneEvidenceGallery, DroneFilm, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
 import en from '../north-korea-drone-activists';
 import type { Article } from '../types';
 
@@ -19,6 +19,8 @@ const article: Article = {
       <p className="lede">
         2025年9月到2026年1月，三个韩国航空航天专业毕业生把便宜的固定翼无人机飞过边境、进入朝鲜，前后四次。他们拍了开城和一座铀精炼厂，丢了两架飞机，还谈过要拍政治犯收容所、把互联网路由器投进这个国家。2026年9月，首尔一家法院判他们有罪，但只是因为他们没有申报这架无人机。重得多的指控，也就是他们资助了敌人，被法院驳回了。我认为这个故事的分量远不止三个小伙子和几架泡沫飞机，因为它提出了一个首尔和华盛顿似乎都不想回答的问题：如果政府不打开朝鲜，那些自己去试的平民会怎么样？
       </p>
+
+      <DroneFilm lang="zh" />
 
       <h2 id="flights">四次飞行，两次坠毁</h2>
       <p>

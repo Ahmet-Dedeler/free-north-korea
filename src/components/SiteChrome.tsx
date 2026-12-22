@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Check, ChevronDown, Menu, X } from 'lucide-react';
 import { CHROME_TEXT, LANG_NAMES, basePath, langOf, localize } from '@/content/chrome';
 import type { Lang } from '@/site/seo';
-import { REPO_URL, REVIEWED, X_URL } from '../site/config';
+import { REPO_URL, REVIEWED, X_URL, YOUTUBE_URL } from '../site/config';
 import { BRAND_BLUE, LOGO_STAR } from '../site/brand';
 import { Ext } from './Ext';
 import Flag from './Flag';
@@ -235,6 +235,10 @@ export default function SiteChrome({ children }: { children: ReactNode }) {
                 <Ext href={X_URL} className="footer-x">
                   <SocialIcon kind="x" size={14} />
                   {t.xFollow}
+                </Ext>
+                <Ext href={YOUTUBE_URL} className="footer-x">
+                  <SocialIcon kind="youtube" size={16} />
+                  {t.youtube}
                 </Ext>
                 <Link href={to('/act')} className="cta">
                   {t.cta}

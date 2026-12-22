@@ -52,6 +52,7 @@ interface ChromeText {
   help_links: [string, string][];
   contribute: string;
   xFollow: string;
+  youtube: string;
   read: string;
   read_links: [string, string][];
   reviewed: (d: string) => string;
@@ -110,6 +111,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
     ],
     contribute: 'Contribute on GitHub',
     xFollow: 'Follow us on X',
+    youtube: 'Watch on YouTube',
     read: 'Read',
     read_links: [
       [LEARN.freed, 'How can North Korea be freed?'],
@@ -163,6 +165,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
     ],
     contribute: 'GitHub에서 참여하기',
     xFollow: 'X에서 팔로우',
+    youtube: '유튜브에서 보기',
     read: '읽기',
     read_links: [
       [LEARN.freed, '북한은 어떻게 자유로워질 수 있을까?'],
@@ -216,6 +219,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
     ],
     contribute: 'GitHubで参加する',
     xFollow: 'Xでフォロー',
+    youtube: 'YouTubeで見る',
     read: '読む',
     read_links: [
       [LEARN.freed, '北朝鮮はどうすれば自由になれるか'],
@@ -268,6 +272,7 @@ export const CHROME_TEXT: Record<Lang, ChromeText> = {
     ],
     contribute: '在 GitHub 上参与',
     xFollow: '在 X 上关注',
+    youtube: '在 YouTube 上观看',
     read: '阅读',
     read_links: [
       [LEARN.freed, '朝鲜怎样才能获得自由？'],

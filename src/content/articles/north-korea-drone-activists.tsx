@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { RadioTower, Satellite } from 'lucide-react';
-import { Compare, DroneEvidenceGallery, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
+import { Compare, DroneEvidenceGallery, DroneFilm, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
 import type { Article } from './types';
 
 const article: Article = {
@@ -22,6 +22,8 @@ const article: Article = {
         matters well beyond three guys and some foam planes, because it asks a question nobody in Seoul or Washington seems to want
         to answer: if governments will not open North Korea up, what happens to the civilians who try?
       </p>
+
+      <DroneFilm />
 
       <h2 id="flights">Four flights, two crashes</h2>
       <p>

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { RadioTower, Satellite } from 'lucide-react';
-import { Compare, DroneEvidenceGallery, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
+import { Compare, DroneEvidenceGallery, DroneFilm, DroneFrontSites, DroneRouteMap, DroneTrio, Stats, Timeline, Tldr } from '@/components/ArticleBlocks';
 import en from '../north-korea-drone-activists';
 import type { Article } from '../types';
 
@@ -19,6 +19,8 @@ const article: Article = {
       <p className="lede">
         2025年9月から2026年1月にかけて、韓国の航空宇宙工学の卒業生3人が、安い固定翼ドローンを国境の向こうの北朝鮮へ4回飛ばした。開城とウラン精錬工場を撮影し、機体を2機失い、政治犯収容所を撮ることやインターネットのルーターを国の中に落とすことを語っていた。2026年9月、ソウルの裁判所は有罪を言い渡したが、それはドローンの届け出をしなかったことについてだけだった。はるかに重い罪、敵を利したという一般利敵罪は退けた。この話が発泡スチロールの飛行機数機よりずっと大きいと思うのは、ソウルもワシントンも答えたがらない問いを投げかけるからだ。政府が北朝鮮を開かないなら、挑戦する民間人はどうなるのか。
       </p>
+
+      <DroneFilm lang="ja" />
 
       <h2 id="flights">4回の飛行、2回の墜落</h2>
       <p>

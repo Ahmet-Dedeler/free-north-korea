@@ -7,11 +7,12 @@
  */
 import type { CSSProperties, ReactNode } from 'react';
 import type { LucideIcon } from 'lucide-react';
-import { Building2, Footprints, Home, Landmark, Megaphone, Radio, Route, Scale, Search, ShieldOff, Usb, Waves } from 'lucide-react';
+import { Building2, Footprints, Home, Landmark, Megaphone, Play, Radio, Route, Scale, Search, ShieldOff, Usb, Waves } from 'lucide-react';
 import Avatar from './Avatar';
 import CampCard from './CampCard';
 import { Ext } from './Ext';
 import Locator from './Locator';
+import { SocialIcon } from './SocialIcon';
 import { StatTile } from './Visual';
 import { person } from '@/entities';
 import { CoverCard } from './Covers';
@@ -1048,6 +1049,59 @@ export function DroneEvidenceGallery({ lang = 'en' }: { lang?: Lang }) {
         </figure>
       ))}
     </div>
+  );
+}
+
+const DRONE_FILM_TEXT: Record<Lang, { kicker: string; title: string; note: string; alt: string }> = {
+  en: {
+    kicker: 'Watch the film',
+    title: 'Why Three South Koreans Flew Drones Into North Korea',
+    note: '12:45, opens on YouTube',
+    alt: 'Film thumbnail: the three men, the blue drone and a map of North Korea, with the words "They secretly filmed North Korea"',
+  },
+  ko: {
+    kicker: '영상으로 보기',
+    title: '한국인 세 명은 왜 북한에 드론을 날렸나',
+    note: '12분 45초, 영어 음성·자막, 유튜브로 열림',
+    alt: '영상 섬네일: 세 사람과 파란 드론, 북한 지도, "그들은 북한을 몰래 촬영했다"라는 영어 문구',
+  },
+  ja: {
+    kicker: '動画で見る',
+    title: '3人の韓国人はなぜ北朝鮮にドローンを飛ばしたのか',
+    note: '12分45秒、英語音声・字幕、YouTubeで開く',
+    alt: '動画のサムネイル：3人の男性と青いドローン、北朝鮮の地図、「彼らは北朝鮮をひそかに撮影した」という英語の文字',
+  },
+  zh: {
+    kicker: '观看影片',
+    title: '三名韩国人为何向朝鲜放飞无人机',
+    note: '12分45秒，英语配音和英语字幕，在 YouTube 上打开',
+    alt: '影片封面：三名男子、蓝色无人机和朝鲜地图，配有英文“他们秘密拍摄了朝鲜”',
+  },
+};
+
+/**
+ * Our own film about the case. A picture that links to YouTube, not an embedded player: the player sets cookies and the
+ * footer promises none.
+ */
+export function DroneFilm({ lang = 'en' }: { lang?: Lang }) {
+  const t = DRONE_FILM_TEXT[lang];
+  return (
+    <Ext href="https://youtu.be/7x3xsBulUns" className="film-card">
+      <span className="film-shot">
+        <img src="/img/articles/drone-film.jpg" alt={t.alt} width={1280} height={720} />
+        <span className="film-play" aria-hidden="true">
+          <Play size={28} fill="currentColor" strokeWidth={0} />
+        </span>
+      </span>
+      <span className="film-text">
+        <small>{t.kicker}</small>
+        <b>{t.title}</b>
+        <span>
+          <SocialIcon kind="youtube" size={16} />
+          {t.note}
+        </span>
+      </span>
+    </Ext>
   );
 }
 

@@ -10,6 +10,8 @@ export const REPO_URL = 'https://github.com/Ahmet-Dedeler/free-north-korea';
 /** The project's X account. The handle and the URL are the same everywhere, see docs/brand/x.md. */
 export const X_URL = 'https://x.com/freenorthkorea';
 export const X_HANDLE = '@freenorthkorea';
+/** The project's YouTube channel, see docs/brand/youtube.md. */
+export const YOUTUBE_URL = 'https://www.youtube.com/@freenorthkorea-yt';
 
 /** "Last reviewed" date shown on content pages. Bump it when facts are re-checked. */
 export const REVIEWED = '2026-12-13';
