@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-21",
+ "fetched": "2026-12-22",
  "oldestListed": "2025-12-23",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-20"
+  "to": "2026-12-22"
  },
  "lastAppearance": {
   "date": "2026-12-19",
@@ -27,6 +27,24 @@
    "daughter": false,
    "wife": false,
    "titleKo": "조선로동당 중앙위원회 제9기 제3차전원회의 2일회의 진행"
+  },
+  {
+   "id": "960ee2c8d9d679e1376df95bed030323",
+   "url": "http://www.kcna.kp/en/article/detail/960ee2c8d9d679e1376df95bed030323",
+   "reportDate": "2026-12-22",
+   "title": "Report on Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea",
+   "eventDate": "2026-12-18",
+   "eventDateEnd": "2026-12-21",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "party",
+   "speech": false,
+   "subject": "Report on Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의에 관한 보도"
   },
   {
    "id": "6b73c6a97a61e9cd1481f6876d37a7d2",

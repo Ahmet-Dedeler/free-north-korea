@@ -1,6 +1,11 @@
 {
  "category": [
   {
+   "id": "960ee2c8d9d679e1376df95bed030323",
+   "title": "Report on Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea",
+   "date": "2026-12-22"
+  },
+  {
    "id": "27cc9671bb60180bf5cc54d2276880ed",
    "title": "Second-day Sitting of Third Plenary Meeting of Ninth WPK Central Committee Held",
    "date": "2026-12-20"
@@ -8068,7 +8073,7 @@
    "date": "2025-10-10"
   }
  ],
- "categoryFetched": "2026-12-21",
+ "categoryFetched": "2026-12-22",
  "oldestListed": "2025-12-23",
  "searchFetched": "2026-12-15",
  "titlesKo": {
@@ -8335,6 +8340,7 @@
   "6b73c6a97a61e9cd1481f6876d37a7d2": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의 소집",
   "e9b790c14f9783221e7219541cc95728": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행",
   "ef6e0ec2f2dd09e6066c3275505f9025": "경애하는 김정은동지께서 우리 당과 국가,인민의 최대의 추모의 날에 즈음하여 금수산태양궁전을 찾으시였다",
-  "27cc9671bb60180bf5cc54d2276880ed": "조선로동당 중앙위원회 제9기 제3차전원회의 2일회의 진행"
+  "27cc9671bb60180bf5cc54d2276880ed": "조선로동당 중앙위원회 제9기 제3차전원회의 2일회의 진행",
+  "960ee2c8d9d679e1376df95bed030323": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의에 관한 보도"
  }
 }
