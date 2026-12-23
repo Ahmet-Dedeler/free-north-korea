@@ -98,7 +98,8 @@ or [get the dated evidence as JSON](https://savenorthkorea.org/water.json). The 
       <a href="https://savenorthkorea.org"><img src="docs/readme/home.jpg" alt="Home"></a>
       <h3>🙋 Learn & act</h3>
       Sourced explainers on the questions people actually search for, a directory of 26 groups doing rescue,
-      information and resettlement work, and things you can do in 10 minutes.
+      information and resettlement work, and things you can do today, including a
+      ready-made letter to your representative.
     </td>
   </tr>
   <tr>

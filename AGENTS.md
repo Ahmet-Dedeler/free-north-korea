@@ -142,7 +142,8 @@ before adding any page or article.
   scale band (one giant number, four smaller, the night photo in an arch) and a closing "Ten minutes is enough to
   start" banner. Section heads are title left, "see all" pill right
   (`.band-head`). On the home page the top bar wears the hero's navy until you scroll (`over-night` in `SiteChrome.tsx`). The
-  map tours its own dots (`components/HomeMapTour.tsx`): every 6 s the next dot gets a card with our newest Sentinel-2
+  map draws camps reported closed (`campIsClosed` in `content/camps.ts`) as hollow dots and tours its own dots
+  (`components/HomeMapTour.tsx`): every 6 s the next dot gets a card with our newest Sentinel-2
   chip (Camp Watch sites first) or an Esri aerial labelled undated, its kind and one line from its note. Hover or focus
   holds it and shows that dot; reduced motion stops it. The card is placed inside the map box clear of its dot (no
   pause button, nothing over the key or the Open button, which sit in a row under the map); on phones it docks under

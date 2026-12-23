@@ -12,6 +12,8 @@ export default function CopyText({ text, label, done, failed }: { text: string; 
     try {
       await navigator.clipboard.writeText(text);
     } catch {
+      clearTimeout(timer.current);
+      setCopied(false);
       setBlocked(true);
       return;
     }
