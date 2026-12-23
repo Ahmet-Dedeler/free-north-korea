@@ -182,5 +182,87 @@
         "source_url": "https://www.wikidata.org/wiki/Q25035961"
       }
     ]
+  },
+  "no-kwang-chol": {
+    "roles": [
+      {
+        "title": "Minister of National Defence",
+        "org_id": "mnd",
+        "start": "2024-10-08",
+        "end": "2026-08-29",
+        "source_url": "https://en.wikipedia.org/wiki/No_Kwang-chol"
+      },
+      {
+        "title": "Minister of People's Armed Forces",
+        "org_id": "mnd",
+        "start": "2018-06-04",
+        "end": "2019-12-21",
+        "source_url": "https://en.wikipedia.org/wiki/No_Kwang-chol"
+      },
+      {
+        "title": "member of the Supreme People's Assembly",
+        "org_id": null,
+        "start": null,
+        "end": null,
+        "source_url": "https://www.wikidata.org/wiki/Q12594098"
+      }
+    ]
+  },
+  "kang-sun-nam": {
+    "roles": [
+      {
+        "title": "Minister of National Defence",
+        "org_id": "mnd",
+        "start": "2022-12-31",
+        "end": "2024-10-08",
+        "source_url": "https://en.wikipedia.org/wiki/Kang_Sun-nam"
+      }
+    ]
+  },
+  "ri-yong-gil": {
+    "roles": [
+      {
+        "title": "Chief of General Staff of the Korean People's Army",
+        "org_id": null,
+        "start": "2023-08-10",
+        "end": null,
+        "source_url": "https://en.wikipedia.org/wiki/Ri_Yong-gil"
+      },
+      {
+        "title": "Vice Chairman of the Central Military Commission",
+        "org_id": null,
+        "start": "2022-12-31",
+        "end": null,
+        "source_url": "https://en.wikipedia.org/wiki/Ri_Yong-gil"
+      },
+      {
+        "title": "Minister of National Defence",
+        "org_id": "mnd",
+        "start": "2021-09",
+        "end": "2022-12-31",
+        "source_url": "https://en.wikipedia.org/wiki/Ri_Yong-gil"
+      },
+      {
+        "title": "Minister of Social Security",
+        "org_id": null,
+        "start": "2021-01",
+        "end": "2021-07",
+        "source_url": "https://en.wikipedia.org/wiki/Ri_Yong-gil"
+      },
+      {
+        "title": "Chief of General Staff of the Korean People's Army",
+        "org_id": null,
+        "start": "2018-06-04",
+        "end": "2019-09-06",
+        "source_url": "https://en.wikipedia.org/wiki/Ri_Yong-gil"
+      },
+      {
+        "title": "Chief of General Staff of the Korean People's Army",
+        "org_id": null,
+        "start": "2013-08",
+        "end": "2016-01",
+        "source_url": "https://en.wikipedia.org/wiki/Ri_Yong-gil"
+      }
+    ]
   }
 }

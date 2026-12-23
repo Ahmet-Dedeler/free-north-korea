@@ -2701,6 +2701,12 @@ a.card:hover {
   color: var(--ink-3);
 }
 
+/* keep the credits clear of the basemap switch when the map is narrow (sidebar open on a tablet or small laptop) */
+@media (min-width: 801px) and (max-width: 1200px) {
+  .stage:has(.basemap) .maplibregl-ctrl-attrib {
+    max-width: calc(100vw - 360px - 140px);
+  }
+}
 @media (min-width: 801px) {
   .stage:has(.detail) .maplibregl-ctrl-bottom-right {
     right: 392px;
@@ -2721,8 +2727,9 @@ a.card:hover {
     height: 56px;
   }
   /* MapLibre's credits run the full width of a phone screen */
+  /* the credits wrap to two lines there, so clear both */
   .basemap {
-    bottom: 34px;
+    bottom: 62px;
   }
   /* the bottom sheet covers this corner */
   .stage:has(.detail) .basemap,
@@ -2736,7 +2743,7 @@ a.card:hover {
     width: auto;
     transform: none;
     /* above the basemap switch, which sits over MapLibre's credits */
-    bottom: 100px;
+    bottom: 126px;
   }
   .tp-key {
     width: 64px;

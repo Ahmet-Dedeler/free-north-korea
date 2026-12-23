@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import { personLanguages, roleTitle, summaryOf } from '@/content/peopleI18n';
-import { currentRole, person } from '@/entities';
+import { personLanguages, roleText, summaryOf } from '@/content/peopleI18n';
+import { currentRole, isDead, person } from '@/entities';
 import type { Person } from '@/entities/types';
 import { clip, pageMeta, type Lang } from '@/site/seo';
 
@@ -34,7 +34,7 @@ export function personMetadata(id: string, lang: Lang): Metadata {
   const path = personLanguages(p.id)[lang];
   const local = localName(p, lang);
   const name = local ? `${local} (${p.name_en})` : p.name_en;
-  const what = role ? roleTitle(role.title, lang) : NO_ROLE[lang][p.tags.includes('family') ? 'family' : 'other'];
+  const what = role ? roleText(role, isDead(p), lang) : NO_ROLE[lang][p.tags.includes('family') ? 'family' : 'other'];
   return pageMeta({
     title: `${name}: ${what}`,
     description: clip(summaryOf(p.id, lang, p.summary)),

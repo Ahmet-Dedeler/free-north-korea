@@ -34,20 +34,22 @@ interface Spot {
 
 /**
  * Where to put a w x h card in a W x H box so it stays inside the box and keeps the dot at (x, y) uncovered: of every
- * position on an 8px grid, the one whose centre is nearest the dot without overlapping the clear zone around it. If no
- * position keeps the dot clear (a tiny box), the one covering the least of it.
+ * position on an 8px grid that keeps the clear zone around the dot free, the one that hides the fewest other dots
+ * (the empty corners off the coast and in China win), then the one nearest the dot. If no position keeps the dot
+ * clear (a tiny box), the one covering the least of it.
  */
-function placeCard(x: number, y: number, w: number, h: number, W: number, H: number): { left: number; top: number } {
+function placeCard(x: number, y: number, w: number, h: number, W: number, H: number, dots: [number, number][]): { left: number; top: number } {
   const maxL = Math.max(EDGE, W - w - EDGE);
   const maxT = Math.max(EDGE, H - h - EDGE);
-  let best = { left: EDGE, top: EDGE, cover: Infinity, dist: Infinity };
+  let best = { left: EDGE, top: EDGE, cover: Infinity, hidden: Infinity, dist: Infinity };
   for (let top = EDGE; top <= maxT + 0.5; top += 8) {
     for (let left = EDGE; left <= maxL + 0.5; left += 8) {
       const ox = Math.max(0, Math.min(left + w, x + CLEAR) - Math.max(left, x - CLEAR));
       const oy = Math.max(0, Math.min(top + h, y + CLEAR) - Math.max(top, y - CLEAR));
       const cover = ox * oy;
+      const hidden = dots.filter(([dx, dy]) => dx > left - 6 && dx < left + w + 6 && dy > top - 6 && dy < top + h + 6).length;
       const dist = Math.hypot(left + w / 2 - x, top + h / 2 - y);
-      if (cover < best.cover || (cover === best.cover && dist < best.dist)) best = { left, top, cover, dist };
+      if (cover < best.cover || (cover === best.cover && (hidden < best.hidden || (hidden === best.hidden && dist < best.dist)))) best = { left, top, cover, hidden, dist };
     }
   }
   return { left: best.left, top: best.top };
@@ -125,7 +127,11 @@ export default function HomeMapTour({ stops, order, children }: { stops: TourSto
     const c = card.current;
     // on phones the card docks under the map (position: relative in visual.css) and needs no placing
     if (!c || getComputedStyle(c).position !== 'absolute') return setSpot({ x, y, left: 0, top: 0 });
-    setSpot({ x, y, ...placeCard(x, y, c.offsetWidth, c.offsetHeight, b.width, b.height) });
+    const dots = [...pins].map((p): [number, number] => {
+      const d = p.getBoundingClientRect();
+      return [d.left + d.width / 2 - b.left, d.top + d.height / 2 - b.top];
+    });
+    setSpot({ x, y, ...placeCard(x, y, c.offsetWidth, c.offsetHeight, b.width, b.height, dots) });
   }, [current]);
 
   // Place again whenever the map or the card changes size: the first measurement can come before the web font and the

@@ -337,3 +337,6 @@ export function getAllCampSlugs(): string[] {
   }
   return slugs;
 }
+
+/** HRNK or a later report says it shut (Yodok's closure is disputed; the status text says so). */
+export const campIsClosed = (c: Pick<Camp, 'status'>) => /closed/i.test(c.status);

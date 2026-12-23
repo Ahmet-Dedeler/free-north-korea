@@ -5,6 +5,7 @@ import {
   Building2,
   Footprints,
   Languages,
+  Mail,
   Map,
   Rocket,
   Satellite,
@@ -23,7 +24,7 @@ import { ARTICLES } from '@/content/articles';
 import { KO_ARTICLES } from '@/content/translations/ko';
 import { JA_ARTICLES } from '@/content/translations/ja';
 import { ZH_ARTICLES } from '@/content/translations/zh';
-import { getAllCamps } from '@/content/camps';
+import { campIsClosed, getAllCamps } from '@/content/camps';
 import { campFields } from '@/content/campsI18n';
 import { SHELVES } from '@/content/library';
 import { cover, media, orgLogo } from '@/content/media';
@@ -101,12 +102,14 @@ function MapPreview({ lang }: { lang: Lang }) {
 
   const camps = getAllCamps().map((c) => {
     const f = campFields(lang, c);
+    const closed = campIsClosed(c);
+    const kind = closed ? `${f.kindShort} · ${f.status}` : f.kindShort;
     const href = `${mapPath}#camps=${c.id}`;
     return {
-      pin: { lat: c.lat, lon: c.lon, title: c.name, color: '#dc2626', r: 7, href, tip: `${c.name}|${f.kindShort}` },
+      pin: { lat: c.lat, lon: c.lon, title: c.name, color: '#dc2626', r: closed ? 6 : 7, hollow: closed, href, tip: `${c.name}|${kind}` },
       stop: {
         name: c.name,
-        kind: f.kindShort,
+        kind,
         line: firstLine(f.summary || f.note) || f.status,
         color: '#dc2626',
         href,
@@ -264,8 +267,12 @@ export default function HomePage({ lang }: { lang: Lang }) {
   const fields = media('article:north-korea-songbun-caste-system');
   const placeCount = (c: string) => getAllPlaces().filter((p) => p.category === c).length;
 
-  const legend = [
-    { label: t.legendCamps, color: '#dc2626', n: getAllCamps().length },
+  const closedCamps = getAllCamps().filter(campIsClosed);
+  const newestClosed = closedCamps.find((c) => c.slug === newest?.id);
+
+  const legend: { label: string; color: string; n: number; hollow?: boolean }[] = [
+    { label: t.legendCamps, color: '#dc2626', n: getAllCamps().length - closedCamps.length },
+    { label: t.legendClosed, color: '#dc2626', n: closedCamps.length, hollow: true },
     ...PLACE_CATEGORIES.filter((c) => c.id !== 'camp' && placeCount(c.id) > 0).map((c) => ({
       label: catText[c.id].label,
       color: c.color,
@@ -368,7 +375,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
                 <SatStack sites={watched.slice(0, 4)} />
                 <span>
                   <b>{t.heroProof(watched.length)}</b>
-                  {t.heroProofNewest(newest.name, dayLabel(lang, newest.latest))}
+                  {t.heroProofNewest(newestClosed ? t.closedName(newest.name) : newest.name, dayLabel(lang, newest.latest))}
                 </span>
               </Link>
             )}
@@ -382,7 +389,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               <ul className="home-map-legend" aria-label={t.mapLegendKey}>
                 {legend.map((l) => (
                   <li key={l.label}>
-                    <i style={{ background: l.color }} /> {l.label} <span>{l.n}</span>
+                    <i className={l.hollow ? 'hollow' : undefined} style={l.hollow ? { ['--pin' as string]: l.color } : { background: l.color }} /> {l.label} <span>{l.n}</span>
                   </li>
                 ))}
               </ul>
@@ -415,29 +422,29 @@ export default function HomePage({ lang }: { lang: Lang }) {
           </Link>
         </div>
         <div className="quick-acts">
-          <a className="quick-act" href="https://flashdrivesforfreedom.org" target="_blank" rel="noopener noreferrer">
-            <span className="hl-logo">{flash ? <img src={flash.src} alt="" /> : <Usb />}</span>
-            <span className="qa-kicker ok">{t.quickActs[0].kicker}</span>
+          <a className="quick-act" href="https://libertyinnorthkorea.org/donate" target="_blank" rel="noopener noreferrer">
+            <span className="hl-logo">{link ? <img src={link.src} alt="" /> : <Footprints />}</span>
+            <span className="qa-kicker">{t.quickActs[0].kicker}</span>
             <b>{t.quickActs[0].title}</b>
             <span>{t.quickActs[0].desc}</span>
             <em>
               {t.quickActs[0].cta} <ArrowRight size={14} />
             </em>
           </a>
-          <a className="quick-act" href="https://libertyinnorthkorea.org/donate" target="_blank" rel="noopener noreferrer">
-            <span className="hl-logo">{link ? <img src={link.src} alt="" /> : <Footprints />}</span>
-            <span className="qa-kicker">{t.quickActs[1].kicker}</span>
+          <a className="quick-act" href="https://flashdrivesforfreedom.org" target="_blank" rel="noopener noreferrer">
+            <span className="hl-logo">{flash ? <img src={flash.src} alt="" /> : <Usb />}</span>
+            <span className="qa-kicker ok">{t.quickActs[1].kicker}</span>
             <b>{t.quickActs[1].title}</b>
             <span>{t.quickActs[1].desc}</span>
             <em>
               {t.quickActs[1].cta} <ArrowRight size={14} />
             </em>
           </a>
-          <Link className="quick-act" href={localize(lang, '/learn/information-into-north-korea')}>
+          <Link className="quick-act" href={`${localize(lang, '/act')}#write`}>
             <span className="hl-logo icon">
-              <Usb size={22} />
+              <Mail size={22} />
             </span>
-            <span className="qa-kicker warn">{t.quickActs[2].kicker}</span>
+            <span className="qa-kicker ok">{t.quickActs[2].kicker}</span>
             <b>{t.quickActs[2].title}</b>
             <span>{t.quickActs[2].desc}</span>
             <em>

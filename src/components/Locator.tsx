@@ -9,6 +9,8 @@ export interface Pin {
   /** CSS colour for the dot (defaults to muted grey). */
   color?: string;
   r?: number;
+  /** A ring instead of a filled dot: a place that has closed. */
+  hollow?: boolean;
   /** Hover card text, "name|kind" (shown by HomeMapTour around the map); without it the native <title> shows. */
   tip?: string;
 }
@@ -60,7 +62,7 @@ export default function Locator({
         {pins?.map((p) => {
           const [x, y] = project(p.lon, p.lat);
           const dot = (
-            <circle cx={x} cy={y} r={p.r ?? 5} className={p.color ? 'pin-dot' : 'pin-other'} style={p.color ? { fill: p.color } : undefined}>
+            <circle cx={x} cy={y} r={p.r ?? 5} className={p.color ? `pin-dot ${p.hollow ? 'hollow' : ''}` : 'pin-other'} style={p.color ? (p.hollow ? { ['--pin' as string]: p.color } : { fill: p.color }) : undefined}>
               {!p.tip && <title>{p.title}</title>}
             </circle>
           );

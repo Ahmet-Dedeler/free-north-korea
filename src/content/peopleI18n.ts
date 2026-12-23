@@ -95,7 +95,7 @@ export const PEOPLE_TEXT: Record<Lang, PeopleText> = {
     eyebrow: 'People',
     h1: 'Who runs North Korea',
     lede: (n) =>
-      `${n} people: the Kim family and the officials around them. Hover a name for a quick card, click for the full profile with family, positions, health reports and sanctions. Every fact links to its source.`,
+      `${n} people: the Kim family and the officials around them. Open a name for the full profile with family, positions, health reports and sanctions. Every fact links to its source.`,
     jsonCta: 'Get it all as JSON',
     afterJson: '. For everyone on the UN and US lists, see',
     sanctionsLink: 'sanctions',
@@ -170,7 +170,7 @@ export const PEOPLE_TEXT: Record<Lang, PeopleText> = {
     eyebrow: '인물',
     h1: '북한을 움직이는 사람들',
     lede: (n) =>
-      `${n}명입니다. 김씨 일가와 그 주변의 당국자들입니다. 이름 위에 마우스를 올리면 짧은 카드가 나오고, 클릭하면 가족, 직책, 건강 보도, 제재가 담긴 전체 프로필이 나옵니다. 모든 사실에는 출처가 연결되어 있습니다.`,
+      `${n}명입니다. 김씨 일가와 그 주변의 당국자들입니다. 이름을 누르면 가족, 직책, 건강 보도, 제재가 담긴 전체 프로필이 나옵니다. 모든 사실에는 출처가 연결되어 있습니다.`,
     jsonCta: '전체를 JSON으로 받기',
     afterJson: '. 유엔과 미국 명단에 오른 모든 사람은',
     sanctionsLink: '제재',
@@ -255,7 +255,7 @@ export const PEOPLE_TEXT: Record<Lang, PeopleText> = {
     eyebrow: '人物',
     h1: '北朝鮮を動かす人々',
     lede: (n) =>
-      `${n}人です。金一族と、その周囲の当局者です。名前にカーソルを置くと短いカードが出て、クリックすると家族、役職、健康に関する報道、制裁まで入ったプロフィールが開きます。どの事実にも出典がついています。`,
+      `${n}人です。金一族と、その周囲の当局者です。名前を選ぶと家族、役職、健康に関する報道、制裁まで入ったプロフィールが開きます。どの事実にも出典がついています。`,
     jsonCta: 'すべてをJSONで取得',
     afterJson: '。国連と米国のリストに載っている人は',
     sanctionsLink: '制裁',
@@ -339,7 +339,7 @@ export const PEOPLE_TEXT: Record<Lang, PeopleText> = {
     eyebrow: '人物',
     h1: '谁在掌管朝鲜',
     lede: (n) =>
-      `共${n}人，包括金氏家族和他们身边的官员。把光标放在名字上会弹出简卡，点开则是含家人、职务、健康报道和制裁的完整档案。每条事实都链到出处。`,
+      `共${n}人，包括金氏家族和他们身边的官员。点开名字，就是含家人、职务、健康报道和制裁的完整档案。每条事实都链到出处。`,
     jsonCta: '以 JSON 获取全部',
     afterJson: '。联合国和美国名单上的所有人见',
     sanctionsLink: '制裁',
@@ -770,6 +770,19 @@ function pick(table: Record<string, Quad>, key: string, lang: Lang): string {
 
 export function roleTitle(title: string, lang: Lang): string {
   return pick(ROLE_TITLES, title, lang);
+}
+
+const FORMER: Record<Lang, (t: string) => string> = {
+  en: (t) => `Former ${t}`,
+  ko: (t) => `전 ${t}`,
+  ja: (t) => `元${t}`,
+  zh: (t) => `前${t}`,
+};
+
+/** A role for a card or profile: "Former …" once it ended or the person died, so a past post never reads as current. */
+export function roleText(role: { title: string; end?: string | null }, past: boolean, lang: Lang): string {
+  const t = roleTitle(role.title, lang);
+  return role.end || past ? FORMER[lang](t) : t.replace(/^[a-z]/, (c) => c.toUpperCase());
 }
 
 export function summaryOf(id: string, lang: Lang, fallback: string): string {

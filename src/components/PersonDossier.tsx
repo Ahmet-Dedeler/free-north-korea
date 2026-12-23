@@ -14,6 +14,7 @@ import {
   personLanguages,
   placeName,
   rankText,
+  roleText,
   roleTitle,
   statusLabel,
   summaryOf,
@@ -70,7 +71,7 @@ export default function PersonDossier({ lang, id }: { lang: Lang; id: string }) 
     alternateName: [p.name_ko, ...(p.aliases ?? [])].filter(Boolean),
     birthDate: p.born?.date ?? undefined,
     deathDate: p.died?.date ?? undefined,
-    jobTitle: role ? roleTitle(role.title, lang) : undefined,
+    jobTitle: role ? roleText(role, dead, lang) : undefined,
     description: summary,
     inLanguage: LANG_TAG[lang],
     url: absolute(paths[lang]),
@@ -92,7 +93,7 @@ export default function PersonDossier({ lang, id }: { lang: Lang; id: string }) 
           <h1>
             <span lang={lang === 'en' ? undefined : 'en'}>{p.name_en}</span> {p.name_ko && <span className="ko" lang="ko">{p.name_ko}</span>}
           </h1>
-          {role && <p className="dossier-role">{roleTitle(role.title, lang)}</p>}
+          {role && <p className="dossier-role">{roleText(role, dead, lang)}</p>}
           <p className="dossier-badges">
             <span className={`badge ${dead ? 'badge-dead' : 'badge-alive'}`}>
               {p.status?.value ? statusLabel(p.status.value, lang) : dead ? t.statusDead : t.statusAlive}

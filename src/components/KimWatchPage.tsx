@@ -80,6 +80,8 @@ function YearCalendar({ days, today, lang }: { days: AppearanceDay[]; today: str
   cells.forEach((c, i) => {
     if (c.date.endsWith('-01') || i === 0) months.set(Math.floor(i / 7), monthLabel(c.date.slice(0, 7), lang));
   });
+  // the first month is usually cut off; drop its label when the next one starts too close and would print over it
+  if ([1, 2].some((w) => months.has(w))) months.delete(0);
   return (
     <div className="kw-cal-wrap">
       <div className="kw-cal-months" aria-hidden="true">
@@ -135,7 +137,7 @@ export default function KimWatchPage({ lang }: { lang: Lang }) {
   const locale = LOCALE[lang];
   const fmt = (d: string) => formatAsOf(d, locale);
   const today = buildDay();
-  const { records, messages, coverage, fetched, oldestListed, lastAppearance } = KIM_WATCH;
+  const { records, messages, coverage, fetched, lastAppearance } = KIM_WATCH;
   const days = appearanceDays(records);
   const since = daysSinceLastSeen(today);
   const lastRecord = lastAppearance && records.find((r) => r.id === lastAppearance.id);
@@ -143,7 +145,8 @@ export default function KimWatchPage({ lang }: { lang: Lang }) {
   const appearanceReports = records.filter((r) => r.appearance);
   const received = messages.filter((m) => m.direction === 'received').length;
   const sent = messages.length - received;
-  const from = oldestListed ?? coverage.from;
+  // our own record, not KCNA's listing: the listing only reaches back a year, but we keep what dropped off it
+  const from = coverage.from;
 
   // monthly bars: every month from the first record to the build day
   const months = monthsBetween(from, today > coverage.to ? today : coverage.to).slice(-24);

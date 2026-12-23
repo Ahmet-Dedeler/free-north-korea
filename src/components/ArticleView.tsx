@@ -144,12 +144,12 @@ export default function ArticleView({ a, others }: { a: Article; others: Article
             </p>
           )}
         </div>
-        {credit && (
-          <a className="art-credit" lang="en" href={credit.sourceUrl} target={credit.sourceUrl.startsWith('/') ? undefined : '_blank'} rel="noopener noreferrer">
-            {credit.credit}
-          </a>
-        )}
       </header>
+      {credit && (
+        <a className="art-credit" lang="en" href={credit.sourceUrl} target={credit.sourceUrl.startsWith('/') ? undefined : '_blank'} rel="noopener noreferrer">
+          {credit.credit}
+        </a>
+      )}
       <div className="prose">
         {a.body()}
 

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Avatar from '@/components/Avatar';
-import { PEOPLE_PATHS, PEOPLE_TEXT, familyTreePath, roleTitle, statusLabel } from '@/content/peopleI18n';
+import { PEOPLE_PATHS, PEOPLE_TEXT, familyTreePath, roleText, statusLabel } from '@/content/peopleI18n';
 import { SANCTIONS_PATHS } from '@/content/sanctions';
 import { PEOPLE, age, currentRole, isDead, person } from '@/entities';
 import type { Person } from '@/entities/types';
@@ -20,7 +20,7 @@ function Card({ p, lang }: { p: Person; lang: Lang }) {
         {p.born?.date?.slice(0, 4) ?? '?'}
         {dead ? `–${p.died?.date?.slice(0, 4) ?? '?'}` : a !== null ? ` · ${a}` : ''}
       </span>
-      {role && <span className="pcard-role">{roleTitle(role.title, lang)}</span>}
+      {role && <span className="pcard-role">{roleText(role, dead, lang)}</span>}
       {flag && <span className="pcard-flag">{statusLabel(flag, lang)}</span>}
       {p.sanctions.length > 0 && <span className="pcard-flag sanction">{t.sanctioned}</span>}
     </Link>

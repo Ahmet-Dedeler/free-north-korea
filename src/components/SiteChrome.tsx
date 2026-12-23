@@ -254,19 +254,11 @@ export default function SiteChrome({ children }: { children: ReactNode }) {
                     <stop offset="0" stopColor="#fff" stopOpacity="0.22" />
                     <stop offset="1" stopColor="#fff" stopOpacity="0.03" />
                   </linearGradient>
-                  <filter id="mark-gray" x="-10%" y="-10%" width="120%" height="120%">
-                    <feColorMatrix type="saturate" values="0" />
-                    <feComponentTransfer>
-                      <feFuncR type="linear" slope="2.1" intercept="0" />
-                      <feFuncG type="linear" slope="2.1" intercept="0" />
-                      <feFuncB type="linear" slope="2.1" intercept="0" />
-                    </feComponentTransfer>
-                  </filter>
                   {/* the emoji is a colour bitmap glyph: fill and fill-opacity do not touch it, so its
                       fade has to come from a mask on its own <text> (a tspan cannot carry one either) */}
                   <linearGradient id="mark-emoji-fade" x1="0" y1="18" x2="0" y2="130" gradientUnits="userSpaceOnUse">
-                    <stop offset="0" stopColor="#fff" stopOpacity="0.25" />
-                    <stop offset="1" stopColor="#fff" stopOpacity="0.05" />
+                    <stop offset="0" stopColor="#fff" stopOpacity="0.75" />
+                    <stop offset="1" stopColor="#fff" stopOpacity="0.2" />
                   </linearGradient>
                   <mask id="mark-emoji-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="127">
                     <rect x="885" y="0" width="115" height="127" fill="url(#mark-emoji-fade)" />
@@ -275,8 +267,8 @@ export default function SiteChrome({ children }: { children: ReactNode }) {
                 <text x="0" y="121" fontSize="127" textLength="890" lengthAdjust="spacingAndGlyphs" fill="url(#mark-fade)">
                   {'Save North Korea\u00A0'}
                 </text>
-                <text x="892" y="121" fontSize="101" filter="url(#mark-gray)" mask="url(#mark-emoji-mask)">
-                  &#x1F601;
+                <text x="892" y="121" fontSize="101" mask="url(#mark-emoji-mask)">
+                  &#x1F499;
                 </text>
               </svg>
             </p>

@@ -38,6 +38,9 @@ export interface HomeText {
   mapOpen: string;
   mapLegendKey: string;
   legendCamps: string;
+  legendClosed: string;
+  /** "Camp 22, Hoeryong (closed)" */
+  closedName: (name: string) => string;
   ticker: {
     campsMapped: (n: number) => string;
     launchesSince1984: (n: number) => string;
@@ -102,6 +105,8 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
     mapOpen: 'Open the intel map',
     mapLegendKey: 'Map key',
     legendCamps: 'Prison camps',
+    legendClosed: 'Reported closed',
+    closedName: (name) => `${name} (closed)`,
     ticker: {
       campsMapped: (n) => `${n} prison camps and prisons mapped`,
       launchesSince1984: (n) => `${n} missile launches since 1984`,
@@ -110,26 +115,26 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
       booksAndFilms: (n) => `${n} books, films and reports`,
       languages: 'English, 한국어, 日本語, 中文',
     },
-    quickActsHeading: 'Do something in the next 10 minutes',
+    quickActsHeading: 'Pick one and do it today',
     quickActsAll: 'All the ways to help',
     quickActs: [
       {
-        kicker: 'Free',
-        title: 'Mail your old USB drives',
-        desc: 'HRF takes mail-in drives at its New York address, loads films and news, and sends them in via partners. 140,000+ donated or pledged.',
-        cta: 'Flash Drives for Freedom',
-      },
-      {
-        kicker: 'Refugee rescue',
+        kicker: '5 min',
         title: 'Support refugee rescues',
         desc: 'Liberty in North Korea has brought 1,400+ people from China to safety. LiNK gives $3,000 as an example rescue cost (costs vary by route).',
         cta: 'Donate to LiNK',
       },
       {
-        kicker: 'Context',
-        title: 'Know what changed since 2025',
-        desc: 'RFA Korean halted in July 2025 and resumed limited self-financed broadcasts in 2026 without federal transmitters; many NGOs still face cuts.',
-        cta: 'Read the explainer',
+        kicker: '1 hour · free',
+        title: 'Mail your old USB drives',
+        desc: 'HRF takes mail-in drives at its New York address, loads films and news, and sends them in via partners. 140,000+ donated or pledged.',
+        cta: 'Flash Drives for Freedom',
+      },
+      {
+        kicker: '1 hour · free',
+        title: 'Write to your representative',
+        desc: 'Ask them to fund Korean-language radio and press China to stop sending people back. The letter is written: add why it matters to you and send it.',
+        cta: 'Get the letter',
       },
     ],
     scaleKicker: 'The scale of it',
@@ -210,6 +215,8 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
     mapOpen: '인텔 지도 열기',
     mapLegendKey: '지도 범례',
     legendCamps: '정치범수용소',
+    legendClosed: '폐쇄 보고됨',
+    closedName: (name) => `${name} (폐쇄)`,
     ticker: {
       campsMapped: (n) => `${n}개 정치범수용소 및 교도소 지도화`,
       launchesSince1984: (n) => `1984년 이후 미사일 발사 ${n}회`,
@@ -218,26 +225,26 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
       booksAndFilms: (n) => `${n}권의 도서, 다큐멘터리 및 보고서`,
       languages: 'English, 한국어, 日本語, 中文',
     },
-    quickActsHeading: '앞으로 10분 동안 할 수 있는 일',
+    quickActsHeading: '하나를 골라 오늘 해 보세요',
     quickActsAll: '모든 실천 방법 보기',
     quickActs: [
       {
-        kicker: '무료',
-        title: '안 쓰는 USB 드라이브 보내기',
-        desc: 'HRF가 뉴욕 주소로 우편 접수를 받아 영화와 뉴스를 담아 협력 단체를 통해 보냅니다. 14만 개 이상 기부 또는 약정되었습니다.',
-        cta: 'Flash Drives for Freedom',
-      },
-      {
-        kicker: '탈북민 구출',
+        kicker: '5분',
         title: '탈북민 구출 후원하기',
         desc: 'LiNK(Liberty in North Korea)는 중국에서 1,400명 이상을 안전한 곳으로 구출했습니다. 예시 구출 비용은 3,000달러이며 경로에 따라 다릅니다.',
         cta: 'LiNK에 기부하기',
       },
       {
-        kicker: '배경',
-        title: '2025년 이후 무엇이 바뀌었는지 알아보기',
-        desc: '자유아시아방송(RFA) 한국어 서비스는 2025년 7월 중단된 뒤 2026년 연방 송신기 없이 제한적으로 재개됐고, 여러 인권 단체는 여전히 예산 삭감을 겪고 있습니다.',
-        cta: '해설 읽기',
+        kicker: '1시간 · 무료',
+        title: '안 쓰는 USB 드라이브 보내기',
+        desc: 'HRF가 뉴욕 주소로 우편 접수를 받아 영화와 뉴스를 담아 협력 단체를 통해 보냅니다. 14만 개 이상 기부 또는 약정되었습니다.',
+        cta: 'Flash Drives for Freedom',
+      },
+      {
+        kicker: '1시간 · 무료',
+        title: '의원에게 편지 쓰기',
+        desc: '한국어 대북 방송을 지원하고 중국에 강제송환 중단을 요구해 달라고 요청하세요. 편지는 써 두었으니 본인의 이유를 덧붙여 보내세요.',
+        cta: '편지 보기',
       },
     ],
     scaleKicker: '현실의 규모',
@@ -318,6 +325,8 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
     mapOpen: 'インテル地図を開く',
     mapLegendKey: '地図の凡例',
     legendCamps: '政治犯収容所',
+    legendClosed: '閉鎖と報告',
+    closedName: (name) => `${name}（閉鎖）`,
     ticker: {
       campsMapped: (n) => `${n}か所の収容所・刑務所を地図化`,
       launchesSince1984: (n) => `1984年以降のミサイル発射${n}回`,
@@ -326,26 +335,26 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
       booksAndFilms: (n) => `${n}点の書籍・映像・報告書`,
       languages: 'English, 한국어, 日本語, 中文',
     },
-    quickActsHeading: '次の10分でできること',
+    quickActsHeading: '一つ選んで、今日やる',
     quickActsAll: 'すべての支援方法を見る',
     quickActs: [
       {
-        kicker: '無料',
-        title: '使わなくなったUSBメモリを送る',
-        desc: 'HRFがニューヨークの受付先で受け取り、映画やニュースを入れて協力団体を通じ北朝鮮へ送ります。14万本以上が寄付または寄付予定です。',
-        cta: 'Flash Drives for Freedom',
-      },
-      {
-        kicker: '脱北者救出',
+        kicker: '5分',
         title: '脱北者の救出を支援する',
         desc: 'LiNK（Liberty in North Korea）は中国から1,400人以上を安全な場所へ救出しました。救出費用の例は3,000ドルですが、ルートにより異なります。',
         cta: 'LiNKへ寄付',
       },
       {
-        kicker: '背景',
-        title: '2025年以降に何が変わったかを知る',
-        desc: '自由アジア放送（RFA）朝鮮語サービスは2025年7月に停止した後、2026年に連邦送信機なしで限定的に再開しました。多くの団体は今も資金難です。',
-        cta: '解説を読む',
+        kicker: '1時間・無料',
+        title: '使わなくなったUSBメモリを送る',
+        desc: 'HRFがニューヨークの受付先で受け取り、映画やニュースを入れて協力団体を通じ北朝鮮へ送ります。14万本以上が寄付または寄付予定です。',
+        cta: 'Flash Drives for Freedom',
+      },
+      {
+        kicker: '1時間・無料',
+        title: '議員に手紙を書く',
+        desc: '朝鮮語放送への支援と、中国に強制送還をやめるよう求めることを議員に頼みましょう。手紙は用意してあります。自分の理由を一言足して送ってください。',
+        cta: '手紙を見る',
       },
     ],
     scaleKicker: '実態の規模',
@@ -426,6 +435,8 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
     mapOpen: '打开情报地图',
     mapLegendKey: '地图图例',
     legendCamps: '政治犯收容所',
+    legendClosed: '据报已关闭',
+    closedName: (name) => `${name}（已关闭）`,
     ticker: {
       campsMapped: (n) => `${n}处政治犯收容所与监狱已收录地图`,
       launchesSince1984: (n) => `1984年以来导弹发射${n}次`,
@@ -434,26 +445,26 @@ export const HOME_TEXT: Record<Lang, HomeText> = {
       booksAndFilms: (n) => `${n}部著作、纪录片与调查报告`,
       languages: 'English, 한국어, 日本語, 中文',
     },
-    quickActsHeading: '接下来10分钟里能做的事',
+    quickActsHeading: '选一件，今天就做',
     quickActsAll: '所有行动方式',
     quickActs: [
       {
-        kicker: '免费',
-        title: '寄出闲置的U盘',
-        desc: 'HRF目前在纽约地址接收邮寄U盘，装入影视和新闻后通过合作团体送入朝鲜。已捐赠或承诺捐赠14万个以上。',
-        cta: 'Flash Drives for Freedom',
-      },
-      {
-        kicker: '难民营救',
+        kicker: '5分钟',
         title: '支持难民营救',
         desc: 'LiNK（Liberty in North Korea）已帮助1,400多名朝鲜难民从中国抵达安全地带。其给出的示例营救费用为3,000美元，实际费用因路线而异。',
         cta: '向LiNK捐款',
       },
       {
-        kicker: '背景',
-        title: '了解2025年以来的变化',
-        desc: '自由亚洲电台（RFA）韩语部在2025年7月停播后，于2026年在没有联邦发射台的条件下自筹资金有限恢复；多家非营利机构仍面临资助削减。',
-        cta: '阅读解读',
+        kicker: '1小时 · 免费',
+        title: '寄出闲置的U盘',
+        desc: 'HRF目前在纽约地址接收邮寄U盘，装入影视和新闻后通过合作团体送入朝鲜。已捐赠或承诺捐赠14万个以上。',
+        cta: 'Flash Drives for Freedom',
+      },
+      {
+        kicker: '1小时 · 免费',
+        title: '给议员写信',
+        desc: '请他们资助对朝韩语广播，并敦促中国停止强制遣返。信已经写好，加上你自己的理由就能寄出。',
+        cta: '查看信件',
       },
     ],
     scaleKicker: '严酷的规模',

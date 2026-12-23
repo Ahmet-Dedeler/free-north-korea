@@ -77,7 +77,7 @@ const article: Article = {
       </p>
 
       <h2 id="numbers">The numbers</h2>
-      <p>Hover a bar for the year. The COVID border closure basically stopped everything, and it never really recovered:</p>
+      <p>The COVID border closure basically stopped everything, and it never really recovered:</p>
       <ArrivalsChart />
 
       <Tldr

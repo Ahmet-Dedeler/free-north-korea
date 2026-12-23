@@ -31,11 +31,16 @@ export function age(p: Person, today = new Date()): number | null {
 
 export const isDead = (p: Person) => Boolean(p.died?.date) || /dead|executed|died/i.test(p.status?.value ?? '');
 
-/** The role a person is best known for right now (latest open role, else latest role). */
+/** A seat in the Supreme People's Assembly: nearly every official has one, so it says the least about them. */
+const isSeat = (title: string) => /^member of the Supreme People's Assembly$/i.test(title);
+
+/**
+ * The role a person is best known for: a post they still hold, else the last one they held, else just their Assembly
+ * seat. The dead hold nothing, whatever an undated Wikidata entry says. Show it with `roleText()`, which adds "Former".
+ */
 export function currentRole(p: Person) {
-  const open = p.roles.filter((r) => !r.end);
-  const pick = (open.length ? open : p.roles).slice().sort((a, b) => (b.start ?? '').localeCompare(a.start ?? ''))[0];
-  return pick ?? null;
+  const rank = (r: Person['roles'][number]) => (isSeat(r.title) ? 2 : r.end || isDead(p) ? 1 : 0);
+  return p.roles.slice().sort((a, b) => rank(a) - rank(b) || (b.start ?? '').localeCompare(a.start ?? ''))[0] ?? null;
 }
 
 /** If `other` says "p is my <rel>", what is `other` to p? */

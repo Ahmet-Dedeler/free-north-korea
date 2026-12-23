@@ -23,7 +23,7 @@ export const ACT_GROUPS: {
   {
     steps: [
       { href: 'https://flashdrivesforfreedom.org', ext: true, org: 'flash-drives-for-freedom' },
-      { href: '/learn/information-into-north-korea', icon: 'mail' },
+      { href: '#write', icon: 'mail' },
       { href: '/library', icon: 'book' },
     ],
   },
@@ -41,6 +41,17 @@ type GroupText = { time: string; intro: string; steps: [StepText, StepText, Step
 type SkillText = { who: string; what: string };
 type DontText = { title: string; text: string };
 
+/** Official "find your representative" pages, shown in this order. Names stay in the country's own language. */
+export const FIND_REP: { country: Record<Lang, string>; label: string; labelLang: string; href: string }[] = [
+  { country: { en: 'United States, House', ko: '미국 하원', ja: '米国 下院', zh: '美国众议院' }, label: 'house.gov', labelLang: 'en', href: 'https://www.house.gov/representatives/find-your-representative' },
+  { country: { en: 'United States, Senate', ko: '미국 상원', ja: '米国 上院', zh: '美国参议院' }, label: 'senate.gov', labelLang: 'en', href: 'https://www.senate.gov/senators/senators-contact.htm' },
+  { country: { en: 'United Kingdom', ko: '영국', ja: '英国', zh: '英国' }, label: 'parliament.uk', labelLang: 'en', href: 'https://members.parliament.uk/FindYourMP' },
+  { country: { en: 'Canada', ko: '캐나다', ja: 'カナダ', zh: '加拿大' }, label: 'ourcommons.ca', labelLang: 'en', href: 'https://www.ourcommons.ca/members/en/search' },
+  { country: { en: 'European Union', ko: '유럽연합', ja: 'EU', zh: '欧盟' }, label: 'europarl.europa.eu', labelLang: 'en', href: 'https://www.europarl.europa.eu/meps/en/home' },
+  { country: { en: 'South Korea', ko: '대한민국 국회', ja: '韓国', zh: '韩国' }, label: 'open.assembly.go.kr', labelLang: 'ko', href: 'https://open.assembly.go.kr/portal/assm/search/memberSchPage.do' },
+  { country: { en: 'Japan', ko: '일본', ja: '衆議院', zh: '日本' }, label: 'shugiin.go.jp', labelLang: 'ja', href: 'https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/syu/1giin.htm' },
+];
+
 export type ActText = {
   metaTitle: string;
   metaDescription: string;
@@ -48,6 +59,8 @@ export type ActText = {
   h1: string;
   lede: string;
   groups: [GroupText, GroupText, GroupText];
+  /** The ready-made letter to a legislator (#write). */
+  write: { title: string; intro: string; find: string; copy: string; copied: string; background: string; source: string; letter: string };
   skillsTitle: string;
   skillsIntro: string;
   skills: [SkillText, SkillText, SkillText, SkillText, SkillText, SkillText];
@@ -98,7 +111,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           {
             title: 'Write to your representatives',
             text: 'Ask them to restore funding for Korean-language broadcasting (RFA Korean halted in July 2025 and resumed reporting with limited self-financed shortwave in 2026 without federal transmitters), support groups that lost grants, and press China to stop forced returns.',
-            cta: 'Background to cite',
+            cta: 'Get the letter',
           },
           {
             title: 'Read one memoir or watch Beyond Utopia',
@@ -129,6 +142,34 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         ],
       },
     ],
+    write: {
+      title: 'A letter you can send',
+      intro: 'Copy it, fill in the brackets, and add a line about why you care. Personal letters get read more than identical ones.',
+      find: 'Find who represents you',
+      copy: 'Copy the letter',
+      copied: 'Copied',
+      background: 'Background to cite',
+      source: 'Source for the 1,076: Human Rights Watch, Oct 2025',
+      letter: `Subject: Please support broadcasting to North Korea and North Korean refugees
+
+Dear [name],
+
+I live in [town], and I am writing about North Korea, where about 26 million people live cut off from free information.
+
+I would like to ask you for three things:
+
+1. Fund independent Korean-language broadcasting into North Korea. Radio Free Asia's Korean service stopped in July 2025 and has only partly come back.
+2. Fund the groups that document abuses and help refugees. Many of them lost grants in 2025.
+3. Press China to stop sending North Koreans back. Human Rights Watch counted at least 1,076 forced returns from 2020 to October 2025. People who are returned face prison camps, torture and sometimes execution.
+
+[One or two sentences about why this matters to you.]
+
+Could you tell me what you plan to do on these points?
+
+Thank you,
+[your name]
+[your address or postcode]`,
+    },
     skillsTitle: 'If you have a specific skill',
     skillsIntro: 'These are the gaps.',
     skills: [
@@ -213,7 +254,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           {
             title: '의원에게 편지 쓰기',
             text: '한국어 대북 방송 예산 복원(자유아시아방송 한국어 서비스는 2025년 7월 중단된 뒤 2026년 연방 송신기 없이 자체 재원으로 제한적인 단파 방송과 보도를 재개했습니다), 지원금을 잃은 인권 단체 지원, 중국의 강제송환 중단 압박을 요청해 주세요.',
-            cta: '인용할 배경',
+            cta: '편지 보기',
           },
           {
             title: '회고록 한 권을 읽거나 Beyond Utopia 보기',
@@ -244,6 +285,33 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         ],
       },
     ],
+    write: {
+      title: '바로 보낼 수 있는 편지',
+      intro: '복사해서 괄호 안을 채우고, 왜 관심을 갖는지 한 줄 덧붙이세요. 똑같은 편지보다 직접 쓴 말이 있는 편지가 더 잘 읽힙니다.',
+      find: '내 지역 의원 찾기',
+      copy: '편지 복사',
+      copied: '복사됨',
+      background: '인용할 배경 자료',
+      source: '1,076명의 출처: 휴먼라이츠워치, 2025년 10월',
+      letter: `제목: 대북 방송과 탈북민 지원을 요청드립니다
+
+[이름] 의원님께
+
+저는 [지역]에 사는 [이름]입니다. 약 2,600만 명이 자유로운 정보와 단절된 채 살아가는 북한 문제로 편지를 드립니다.
+
+세 가지를 부탁드립니다.
+
+1. 북한으로 보내는 독립적인 한국어 방송을 지원해 주십시오. 자유아시아방송(RFA) 한국어 서비스는 2025년 7월 중단된 뒤 일부만 재개되었습니다.
+2. 인권 침해를 기록하고 탈북민을 돕는 단체를 지원해 주십시오. 많은 단체가 2025년에 지원금을 잃었습니다.
+3. 중국에 탈북민 강제송환을 중단하도록 요구해 주십시오. 휴먼라이츠워치는 2020년부터 2025년 10월까지 최소 1,076명이 강제송환되었다고 집계했습니다. 송환된 사람들은 수용소와 고문, 때로는 처형의 위험에 놓입니다.
+
+[이 문제가 본인에게 왜 중요한지 한두 문장]
+
+이 사안들에 대해 어떤 계획이 있으신지 알려 주시면 감사하겠습니다.
+
+[이름]
+[주소]`,
+    },
     skillsTitle: '특정한 기술이 있다면',
     skillsIntro: '비어 있는 자리입니다.',
     skills: [
@@ -331,7 +399,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           {
             title: '議員に手紙を書く',
             text: '朝鮮語放送の予算回復（自由アジア放送の朝鮮語サービスは2025年7月に停止し、2026年に連邦送信機なしで自己資金による限定的な短波放送と報道を再開しました）、助成金を失った人権団体の支援、中国への強制送還停止の圧力を頼んでください。',
-            cta: '引用できる背景',
+            cta: '手紙を見る',
           },
           {
             title: '回想録を一冊読むか、Beyond Utopiaを見る',
@@ -362,6 +430,33 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         ],
       },
     ],
+    write: {
+      title: 'そのまま送れる手紙',
+      intro: 'コピーして括弧の中を埋め、なぜ関心があるのかを一言足してください。同じ文面の手紙より、自分の言葉が入った手紙のほうが読まれます。',
+      find: '自分の選挙区の議員を探す',
+      copy: '手紙をコピー',
+      copied: 'コピーしました',
+      background: '引用できる背景資料',
+      source: '1,076人の出典：ヒューマン・ライツ・ウォッチ、2025年10月',
+      letter: `件名：北朝鮮向け放送と脱北者への支援のお願い
+
+[氏名]先生
+
+[地域]に住む[氏名]と申します。約2,600万人が自由な情報から切り離されて暮らす北朝鮮について、お手紙を差し上げます。
+
+次の三点をお願いいたします。
+
+1. 北朝鮮に向けた独立した朝鮮語放送を支援してください。自由アジア放送（RFA）の朝鮮語サービスは2025年7月に停止し、再開は一部にとどまっています。
+2. 人権侵害を記録し、脱北者を助ける団体を支援してください。多くの団体が2025年に助成金を失いました。
+3. 脱北者の強制送還をやめるよう中国に求めてください。ヒューマン・ライツ・ウォッチは、2020年から2025年10月までに少なくとも1,076人が強制送還されたと集計しています。送還された人は収容所や拷問、ときには処刑の危険にさらされます。
+
+[この問題が自分にとってなぜ大切か、一、二文]
+
+これらの点について、どのように取り組まれるお考えかお聞かせください。
+
+[氏名]
+[住所]`,
+    },
     skillsTitle: '特定のスキルがあるなら',
     skillsIntro: '足りていないところです。',
     skills: [
@@ -449,7 +544,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
           {
             title: '给议员写信',
             text: '请他们恢复韩语广播的经费（自由亚洲电台韩语部于2025年7月停播后，2026年在没有联邦发射台的条件下以自筹资金恢复了报道和有限的短波广播），支持失去拨款的人权机构，并敦促中国停止强制遣返。',
-            cta: '可引用的背景',
+            cta: '查看信件',
           },
           {
             title: '读一本回忆录，或看 Beyond Utopia',
@@ -480,6 +575,34 @@ export const ACT_TEXT: Record<Lang, ActText> = {
         ],
       },
     ],
+    write: {
+      title: '一封可以直接寄出的信',
+      intro: '复制下来，填好括号里的内容，再加一句你为什么关心。有自己话的信，比千篇一律的信更容易被读到。',
+      find: '查找代表你的议员',
+      copy: '复制信件',
+      copied: '已复制',
+      background: '可引用的背景',
+      source: '1,076人的来源：人权观察，2025年10月',
+      letter: `主题：请支持对朝广播和朝鲜难民
+
+尊敬的[姓名]：
+
+我住在[城市]，写信是为了朝鲜的事。那里约有2,600万人无法接触自由的信息。
+
+我想请您做三件事：
+
+1. 资助面向朝鲜的独立韩语广播。自由亚洲电台韩语部于2025年7月停播，至今只恢复了一部分。
+2. 资助记录侵权行为、帮助难民的机构。其中许多在2025年失去了拨款。
+3. 敦促中国停止遣返朝鲜人。人权观察统计，从2020年到2025年10月，至少有1,076人被强制遣返。被遣返的人面临收容所、酷刑，有时甚至是处决。
+
+[用一两句话说明这件事为什么对你重要。]
+
+能否告诉我，您打算在这些方面做些什么？
+
+谢谢。
+[你的姓名]
+[你的地址或邮编]`,
+    },
     skillsTitle: '如果你有一项具体的技能',
     skillsIntro: '这些是缺口。',
     skills: [

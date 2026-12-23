@@ -69,7 +69,7 @@ const article: Article = {
       </p>
 
       <h2 id="numbers">数字</h2>
-      <p>把鼠标移到柱子上可以看到年份。新冠期间封锁边境几乎让一切停了下来，之后再也没有真正恢复：</p>
+      <p>新冠期间封锁边境几乎让一切停了下来，之后再也没有真正恢复：</p>
       <ArrivalsChart lang="zh" />
 
       <Tldr

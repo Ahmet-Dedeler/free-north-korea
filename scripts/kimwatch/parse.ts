@@ -361,13 +361,16 @@ export function buildDataset(input: {
   for (const r of records) if (r.kind === 'message') messages.push({ id: r.id, url: r.url, date: r.reportDate, title: r.title, direction: 'sent' });
   messages.sort((x, y) => y.date.localeCompare(x.date) || x.id.localeCompare(y.id));
 
-  const last = records.find((r) => r.appearance);
+  // The latest day he was reported in public. Records are sorted by first day, so a report covering several days
+  // (a plenary, 18 to 21 Dec) can end later than the one on top. On a tie the first record wins.
+  const lastDay = (r: KimRecord) => r.eventDateEnd ?? r.eventDate;
+  const last = records.filter((r) => r.appearance).reduce<KimRecord | undefined>((best, r) => (!best || lastDay(r) > lastDay(best) ? r : best), undefined);
   const allDates = [...records.map((r) => r.reportDate), ...messages.map((m) => m.date)].sort();
   return {
     fetched: input.fetched,
     ...(input.oldestListed && { oldestListed: input.oldestListed }),
     coverage: { from: allDates[0] ?? input.fetched, to: allDates.at(-1) ?? input.fetched },
-    ...(last && { lastAppearance: { date: last.eventDateEnd ?? last.eventDate, id: last.id, title: last.title } }),
+    ...(last && { lastAppearance: { date: lastDay(last), id: last.id, title: last.title } }),
     records,
     messages,
   };

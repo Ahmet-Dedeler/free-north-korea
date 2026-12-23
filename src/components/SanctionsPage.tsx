@@ -22,7 +22,8 @@ import {
   type UnEntry,
 } from '@/content/sanctions';
 import { SHIPS_PATHS, SHIPS_TEXT } from '@/content/ships';
-import { ENTITY_ORGS, PEOPLE, currentRole } from '@/entities';
+import { roleText } from '@/content/peopleI18n';
+import { ENTITY_ORGS, PEOPLE, currentRole, isDead } from '@/entities';
 import { REVIEWED } from '@/site/config';
 import { LANG_TAG, absolute, jsonLd, type Lang } from '@/site/seo';
 
@@ -374,7 +375,7 @@ export default function SanctionsPage({ lang }: { lang: Lang }) {
             <Link key={p.id} href={`/people/${p.id}`} className="pcard">
               <Avatar person={p} size={64} />
               <b>{p.name_en}</b>
-              {currentRole(p) && <span className="pcard-role">{currentRole(p)!.title}</span>}
+              {currentRole(p) && <span className="pcard-role">{roleText(currentRole(p)!, isDead(p), 'en')}</span>}
               <span className="pcard-flag sanction">{[...new Set(p.sanctions.map((s) => s.list))].join(' + ')}</span>
             </Link>
           ))}

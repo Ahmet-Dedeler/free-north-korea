@@ -23,7 +23,8 @@ import {
   Wrench,
 } from 'lucide-react';
 import { Ext } from '@/components/Ext';
-import { ACT_GROUPS, ACT_TEXT, type ActStepIcon } from '@/content/act';
+import CopyText from '@/components/CopyText';
+import { ACT_GROUPS, ACT_TEXT, FIND_REP, type ActStepIcon } from '@/content/act';
 import { orgLogo } from '@/content/media';
 import { REPO_URL } from '@/site/config';
 import type { Lang } from '@/site/seo';
@@ -67,7 +68,7 @@ const DONT_ICONS: LucideIcon[] = [Plane, HandCoins, MessageCircleWarning];
 
 /** Home is '' | '/ko' | '/ja' | '/zh'. The missile explorer stays on the English URL. */
 function localizeHref(lang: Lang, href: string) {
-  if (/^https?:\/\//.test(href)) return href;
+  if (/^(https?:\/\/|#)/.test(href)) return href;
   const path = href.split(/[?#]/)[0];
   if (path === '/missiles') return href;
   if (href === '/') return ROOT[lang] || '/';
@@ -147,6 +148,37 @@ export default function ActPage({ lang }: { lang: Lang }) {
           </section>
         );
       })}
+
+      <section className="act-group" id="write">
+        <h2 className="act-h">
+          <span className="act-time">
+            <Mail size={18} /> {t.write.title}
+          </span>
+        </h2>
+        <p>{t.write.intro}</p>
+        <div className="act-letter">
+          <div className="act-letter-text">{t.write.letter}</div>
+          <div className="act-letter-side">
+            <CopyText text={t.write.letter} label={t.write.copy} done={t.write.copied} />
+            <h3>{t.write.find}</h3>
+            <ul>
+              {FIND_REP.map((r) => (
+                <li key={r.href}>
+                  {r.country[lang]}{' '}
+                  <Ext href={r.href} hrefLang={r.labelLang}>
+                    {r.label}
+                  </Ext>
+                </li>
+              ))}
+            </ul>
+            <p className="small">
+              <Link href={localizeHref(lang, '/learn/information-into-north-korea')}>{t.write.background}</Link>
+              <br />
+              <Ext href="https://www.hrw.org/news/2025/10/15/china-no-letup-in-forced-returns-to-north-korea">{t.write.source}</Ext>
+            </p>
+          </div>
+        </div>
+      </section>
 
       <section className="act-group">
         <h2 className="act-h">

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { age, currentRole, isDead, person } from '@/entities';
-import { PEOPLE_TEXT, personLanguages, roleTitle } from '@/content/peopleI18n';
+import { PEOPLE_TEXT, personLanguages, roleText } from '@/content/peopleI18n';
 import type { Lang } from '@/site/seo';
 import Avatar from './Avatar';
 
@@ -24,7 +24,7 @@ export default function PersonLink({ id, lang = 'en', children }: { id: string; 
         <span className="plink-body">
           <b lang={lang === 'en' ? undefined : 'en'}>{p.name_en}</b>
           {p.name_ko && <span className="ko" lang="ko">{p.name_ko}</span>}
-          {role && <span>{roleTitle(role.title, lang)}</span>}
+          {role && <span>{roleText(role, isDead(p), lang)}</span>}
           <span className="muted">
             {born}
             {a !== null ? ` · ${isDead(p) ? t.diedAged(a) : t.yearsOld(a)}` : ''}

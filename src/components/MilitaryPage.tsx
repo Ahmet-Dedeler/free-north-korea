@@ -152,7 +152,7 @@ export default function MilitaryPage({ lang }: { lang: Lang }) {
             const Icon = ICONS[m.id];
             const max = m.range[1] ?? MAX_KM;
             return (
-              <div key={m.id} className="range-row" style={{ '--c': classColor(m.type) } as React.CSSProperties}>
+              <div key={m.id} className={`range-row ${m.range[1] != null && parseFloat(pos(max)) > 75 ? 'far' : ''}`} style={{ '--c': classColor(m.type) } as React.CSSProperties}>
                 <span className="range-name">
                   <Icon size={15} /> {text.cls}
                 </span>
