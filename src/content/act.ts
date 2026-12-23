@@ -60,7 +60,7 @@ export type ActText = {
   lede: string;
   groups: [GroupText, GroupText, GroupText];
   /** The ready-made letter to a legislator (#write). */
-  write: { title: string; intro: string; find: string; copy: string; copied: string; background: string; source: string; letter: string };
+  write: { title: string; intro: string; find: string; copy: string; copied: string; copyFailed: string; background: string; source: string; letter: string };
   skillsTitle: string;
   skillsIntro: string;
   skills: [SkillText, SkillText, SkillText, SkillText, SkillText, SkillText];
@@ -148,6 +148,7 @@ export const ACT_TEXT: Record<Lang, ActText> = {
       find: 'Find who represents you',
       copy: 'Copy the letter',
       copied: 'Copied',
+      copyFailed: 'Your browser blocked copying. Select the letter and copy it by hand.',
       background: 'Background to cite',
       source: 'Source for the 1,076: Human Rights Watch, Oct 2025',
       letter: `Subject: Please support broadcasting to North Korea and North Korean refugees
@@ -291,6 +292,7 @@ Thank you,
       find: '내 지역 의원 찾기',
       copy: '편지 복사',
       copied: '복사됨',
+      copyFailed: '브라우저가 복사를 막았습니다. 편지를 직접 선택해 복사하세요.',
       background: '인용할 배경 자료',
       source: '1,076명의 출처: 휴먼라이츠워치, 2025년 10월',
       letter: `제목: 대북 방송과 탈북민 지원을 요청드립니다
@@ -436,6 +438,7 @@ Thank you,
       find: '自分の選挙区の議員を探す',
       copy: '手紙をコピー',
       copied: 'コピーしました',
+      copyFailed: 'ブラウザがコピーをブロックしました。手紙を選択して手動でコピーしてください。',
       background: '引用できる背景資料',
       source: '1,076人の出典：ヒューマン・ライツ・ウォッチ、2025年10月',
       letter: `件名：北朝鮮向け放送と脱北者への支援のお願い
@@ -581,6 +584,7 @@ Thank you,
       find: '查找代表你的议员',
       copy: '复制信件',
       copied: '已复制',
+      copyFailed: '浏览器阻止了复制。请手动选中信件并复制。',
       background: '可引用的背景',
       source: '1,076人的来源：人权观察，2025年10月',
       letter: `主题：请支持对朝广播和朝鲜难民

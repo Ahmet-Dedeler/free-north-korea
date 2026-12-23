@@ -159,7 +159,7 @@ export default function ActPage({ lang }: { lang: Lang }) {
         <div className="act-letter">
           <div className="act-letter-text">{t.write.letter}</div>
           <div className="act-letter-side">
-            <CopyText text={t.write.letter} label={t.write.copy} done={t.write.copied} />
+            <CopyText text={t.write.letter} label={t.write.copy} done={t.write.copied} failed={t.write.copyFailed} />
             <h3>{t.write.find}</h3>
             <ul>
               {FIND_REP.map((r) => (

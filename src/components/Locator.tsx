@@ -62,7 +62,7 @@ export default function Locator({
         {pins?.map((p) => {
           const [x, y] = project(p.lon, p.lat);
           const dot = (
-            <circle cx={x} cy={y} r={p.r ?? 5} className={p.color ? `pin-dot ${p.hollow ? 'hollow' : ''}` : 'pin-other'} style={p.color ? (p.hollow ? { ['--pin' as string]: p.color } : { fill: p.color }) : undefined}>
+            <circle cx={x} cy={y} r={p.r ?? 5} className={p.hollow ? 'pin-dot hollow' : p.color ? 'pin-dot' : 'pin-other'} style={p.hollow ? { ['--pin' as string]: p.color ?? 'var(--ink-3)' } : p.color ? { fill: p.color } : undefined}>
               {!p.tip && <title>{p.title}</title>}
             </circle>
           );
