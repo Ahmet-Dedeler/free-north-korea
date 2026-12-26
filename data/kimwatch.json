@@ -1,16 +1,34 @@
 {
- "fetched": "2026-12-25",
- "oldestListed": "2025-12-26",
+ "fetched": "2026-12-26",
+ "oldestListed": "2025-12-28",
  "coverage": {
   "from": "2025-10-10",
-  "to": "2026-12-22"
+  "to": "2026-12-26"
  },
  "lastAppearance": {
-  "date": "2026-12-21",
-  "id": "960ee2c8d9d679e1376df95bed030323",
-  "title": "Report on Third Enlarged Plenary Meeting of Ninth Central Committee of Workers' Party of Korea"
+  "date": "2026-12-24",
+  "id": "50f4103501c57b659d9cc8bc265304df",
+  "title": "Inauguration Ceremony of Ski Resort in Area of Mt Pukphothae in Samjiyon City Splendidly Held"
  },
  "records": [
+  {
+   "id": "50f4103501c57b659d9cc8bc265304df",
+   "url": "http://www.kcna.kp/en/article/detail/50f4103501c57b659d9cc8bc265304df",
+   "reportDate": "2026-12-26",
+   "title": "Inauguration Ceremony of Ski Resort in Area of Mt Pukphothae in Samjiyon City Splendidly Held",
+   "eventDate": "2026-12-24",
+   "eventDateFrom": "text",
+   "appearance": true,
+   "kind": "economy",
+   "speech": false,
+   "subject": "Inauguration Ceremony of Ski Resort in Area of Mt Pukphothae in Samjiyon City Splendidly Held",
+   "region": "Ryanggang",
+   "companions": [],
+   "present": [],
+   "daughter": false,
+   "wife": false,
+   "titleKo": "삼지연시 북포태산지구 스키문화휴양지 준공식 성대히 진행"
+  },
   {
    "id": "27cc9671bb60180bf5cc54d2276880ed",
    "url": "http://www.kcna.kp/en/article/detail/27cc9671bb60180bf5cc54d2276880ed",
